@@ -47,7 +47,7 @@ const projects: Project[] = [
     imageClass: "project-image--cover",
     background: "#e6e6e6",
     thumbs: thumbs("la-plata"),
-    href: "/la-plata",
+    href: "/functional-skills",
   },
   {
     name: "Pinpoint",

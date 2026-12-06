@@ -3,7 +3,7 @@ import ReactDOM from "react-dom/client";
 import AboutPage from "./AboutPage";
 import App from "./App";
 import CaseStudySchoolJam from "./CaseStudySchoolJam";
-import CaseStudyLaPlata from "./CaseStudyLaPlata";
+import CaseStudyTemplate from "./CaseStudyTemplate";
 import CaseStudyPinpoint from "./CaseStudyPinpoint";
 import CaseStudyMojuba from "./CaseStudyMojuba";
 import { MoonriderPage } from "./CaseStudyMoonriderMobile";
@@ -17,7 +17,7 @@ const routes: Record<string, () => React.JSX.Element> = {
   "/play": () => <PlayPage />,
   "/apprenticeships": () => <MoonriderPage />,
   "/school-jam": () => <CaseStudySchoolJam />,
-  "/la-plata": () => <CaseStudyLaPlata />,
+  "/functional-skills": () => <CaseStudyTemplate name="Functional Skills" />,
   "/pinpoint": () => <CaseStudyPinpoint />,
   "/mojuba": () => <CaseStudyMojuba />,
 };
