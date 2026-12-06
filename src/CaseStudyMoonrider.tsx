@@ -335,68 +335,6 @@ export default function CaseStudyMoonrider() {
               }}
               data-name="Container"
             >
-              <div
-                className="absolute content-stretch flex gap-[16px] h-[401px] items-center left-[443px] top-[111px] w-[792px]"
-                data-node-id="1:222"
-              >
-                <div
-                  className="h-[353px] relative rounded-[26px] shrink-0 w-[164px]"
-                  data-node-id="1:223"
-                  data-name="Screen Recording 2023-09-11 at 13.16.58 1"
-                >
-                  <img
-                    alt=""
-                    className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[26px] size-full"
-                    src={imgScreenRecording20230911At1316581}
-                  />
-                </div>
-                <div
-                  className="h-[353px] relative rounded-[26px] shrink-0 w-[164px]"
-                  data-node-id="1:224"
-                  data-name="Screen Recording 2023-09-11 at 13.16.58 2"
-                >
-                  <img
-                    alt=""
-                    className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[26px] size-full"
-                    src={imgScreenRecording20230911At1316582}
-                  />
-                </div>
-                <div
-                  className="h-[353px] relative rounded-[26px] shrink-0 w-[164px]"
-                  data-node-id="1:225"
-                  data-name="Screen Recording 2023-09-11 at 13.16.58 3"
-                >
-                  <img
-                    alt=""
-                    className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[26px] size-full"
-                    src={imgScreenRecording20230911At1316583}
-                  />
-                </div>
-                <div
-                  className="h-[353px] relative rounded-[26px] shrink-0 w-[164px]"
-                  data-node-id="1:226"
-                  data-name="Screen Recording 2023-09-11 at 13.16.58 4"
-                >
-                  <img
-                    alt=""
-                    className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[26px] size-full"
-                    src={imgScreenRecording20230911At1316584}
-                  />
-                </div>
-              </div>
-              <div
-                className="absolute h-[399px] left-[176px] top-[157px] w-[347px]"
-                data-node-id="1:227"
-                data-name="iPhone 14 Pro"
-              >
-                <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                  <img
-                    alt=""
-                    className="absolute h-[119.01%] left-[-40.7%] max-w-none top-[-9.7%] w-[182.62%]"
-                    src={imgIPhone14Pro}
-                  />
-                </div>
-              </div>
             </div>
           </div>
           <div
@@ -810,14 +748,6 @@ export default function CaseStudyMoonrider() {
               </div>
             </div>
           </div>
-          <PhoneVideoSequence
-            captionClassName="font-['Inter'] font-light text-[#dde3de] text-[18px]"
-            className="flex items-start justify-between relative shrink-0 w-[calc(100%-32px)]"
-            clips={onboardingClips}
-            figureClassName="gap-[16px]"
-            src={videoOnboarding}
-            videoClassName="h-[717px] rounded-[60px] w-[346px]"
-          />
           <div
             className="h-[158px] opacity-80 relative shrink-0 w-[533px]"
             data-node-id="1:278"
@@ -845,13 +775,13 @@ export default function CaseStudyMoonrider() {
             </div>
           </div>
           <div className="flex flex-col gap-[16px] px-[16px] w-full">
-            <img alt="Apprenticeships digital resource icons" className="apprenticeships-real w-full" src="/assets/apprenticeships/digital-icons.jpg" />
-            <img alt="Electrotechnical Installation and Maintenance handbooks, 3D mock-up" className="apprenticeships-real w-full" src="/assets/apprenticeships/book-mockup.jpg" />
+            <img alt="Apprenticeships digital resource icons" className="apprenticeships-real w-full" src="/assets/apprenticeships/digital-icons.webp" />
+            <img alt="Electrotechnical Installation and Maintenance handbooks, 3D mock-up" className="apprenticeships-real w-full" src="/assets/apprenticeships/book-mockup.webp" />
             <img alt="Electrotechnical Book A intro screen" className="apprenticeships-real w-full" src="/assets/apprenticeships/intro-screen.jpg" />
-            <img alt="Apprenticeships handbook covers" className="apprenticeships-real w-full" src="/assets/apprenticeships/covers.jpg" />
+            <img alt="Apprenticeships handbook covers" className="apprenticeships-real w-full" src="/assets/apprenticeships/covers.webp" />
             <div className="grid grid-cols-2 gap-[16px] w-full">
-              <img alt="Adult Care handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-adult-care.jpg" />
-              <img alt="Electrotechnical handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-electrotechnical.jpg" />
+              <img alt="Adult Care handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-adult-care.webp" />
+              <img alt="Electrotechnical handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-electrotechnical.webp" />
             </div>
           </div>
           <div
@@ -866,7 +796,7 @@ export default function CaseStudyMoonrider() {
               <p className="leading-[32px]">Functionalities</p>
             </div>
             <div
-              className="content-stretch flex h-[966px] items-start justify-between relative shrink-0 w-full"
+              className="content-stretch flex items-start justify-between relative shrink-0 w-full"
               data-node-id="1:283"
             >
               <ul
@@ -889,133 +819,6 @@ export default function CaseStudyMoonrider() {
                   <span className="leading-[31px]">Real time updates</span>
                 </li>
               </ul>
-              <div
-                className="content-stretch flex h-[851px] items-start justify-end relative shrink-0"
-                data-node-id="1:285"
-              >
-                <div
-                  className="content-stretch flex h-[851px] items-start relative shrink-0"
-                  data-node-id="1:286"
-                >
-                  <div
-                    className="content-stretch flex gap-[16px] h-[851px] items-start relative shrink-0"
-                    data-node-id="1:287"
-                  >
-                    <div
-                      className="h-[966px] relative rounded-[20px] shrink-0 w-[347px]"
-                      data-node-id="1:288"
-                      data-name="Home Assna"
-                    >
-                      <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[20px]">
-                        <img
-                          alt=""
-                          className="absolute h-[100.3%] left-0 max-w-none top-[-0.05%] w-full"
-                          src={imgHomeAssna}
-                        />
-                      </div>
-                    </div>
-                    <div
-                      className="h-[851px] relative rounded-[20px] shrink-0 w-[348px]"
-                      data-node-id="1:289"
-                      data-name="Parrilla-1"
-                    >
-                      <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[20px]">
-                        <img
-                          alt=""
-                          className="absolute h-[102.65%] left-0 max-w-none top-[-2.69%] w-full"
-                          src={imgParrilla1}
-                        />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div
-            className="content-stretch flex gap-[16px] items-start relative shrink-0"
-            data-node-id="1:290"
-          >
-            <div
-              className="h-[516px] relative rounded-[20px] shrink-0 w-[248px]"
-              data-node-id="1:291"
-              data-name="accesibilidad 6"
-            >
-              <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[20px]">
-                <img
-                  alt=""
-                  className="absolute h-[386.71%] left-0 max-w-none top-[-3.43%] w-full"
-                  src={imgAccesibilidad6}
-                />
-              </div>
-            </div>
-            <div
-              className="h-[336px] relative rounded-[20px] shrink-0 w-[248px]"
-              data-node-id="1:292"
-              data-name="accesibilidad 5"
-            >
-              <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[20px]">
-                <img
-                  alt=""
-                  className="absolute h-[593.88%] left-0 max-w-none top-[-158.85%] w-full"
-                  src={imgAccesibilidad6}
-                />
-              </div>
-            </div>
-            <div
-              className="h-[397px] relative rounded-[20px] shrink-0 w-[248px]"
-              data-node-id="1:293"
-              data-name="accesibilidad 4"
-            >
-              <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[20px]">
-                <img
-                  alt=""
-                  className="absolute h-[502.63%] left-0 max-w-none top-[-221.09%] w-full"
-                  src={imgAccesibilidad6}
-                />
-              </div>
-            </div>
-            <div
-              className="h-[442px] relative rounded-[20px] shrink-0 w-[251px]"
-              data-node-id="1:294"
-              data-name="accesibilidad 3"
-            >
-              <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[20px]">
-                <img
-                  alt=""
-                  className="absolute h-[451.46%] left-0 max-w-none top-[-289.3%] w-full"
-                  src={imgAccesibilidad6}
-                />
-              </div>
-            </div>
-            <div
-              className="h-[254px] relative rounded-[20px] shrink-0 w-[251px]"
-              data-node-id="1:295"
-              data-name="accesibilidad 7"
-            >
-              <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[20px]">
-                <img
-                  alt=""
-                  className="absolute h-[785.61%] left-0 max-w-none top-[-678.63%] w-full"
-                  src={imgAccesibilidad6}
-                />
-              </div>
-            </div>
-          </div>
-          <div
-            className="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0"
-            data-node-id="1:296"
-          >
-            <div
-              className="col-1 h-[719px] ml-0 mt-0 relative rounded-[60px] row-1 w-[347px]"
-              data-node-id="1:297"
-              data-name="Screen Recording 2023-07-03 at 17.32.35"
-            >
-              <PhoneVideo
-                className="absolute inset-0 size-full rounded-[60px]"
-                label="Navigating the Moonrider app: favourites, plans and challenges"
-                src={videoAppNavigation}
-              />
             </div>
           </div>
           <div
@@ -1603,131 +1406,6 @@ export default function CaseStudyMoonrider() {
                         <span className="leading-[31px]">Footprint optimization</span>
                       </li>
                     </ul>
-                    <div
-                      className="content-stretch flex h-[564px] items-center justify-end pl-[12px] pr-[9px] py-[12px] relative shrink-0 w-[256px]"
-                      data-node-id="1:418"
-                      data-name="Front"
-                    >
-                      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                        <img
-                          alt=""
-                          className="absolute left-0 max-w-none size-full top-0"
-                          src={imgFront}
-                        />
-                      </div>
-                      <div
-                        className="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0"
-                        data-node-id="1:419"
-                        data-name="Mockup"
-                      >
-                        <div
-                          className="col-1 grid-cols-[max-content] grid-rows-[max-content] inline-grid ml-0 mt-0 place-items-start relative row-1"
-                          data-node-id="1:420"
-                          data-name="Mask group"
-                        >
-                          <div
-                            className="col-1 h-[540px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[0.138px_9.076px] mask-size-[234.94px_539.767px] ml-0 mt-[-9.02px] relative row-1 w-[232px]"
-                            data-node-id="1:422"
-                            style={{ maskImage: `url("${imgDesign}")` }}
-                            data-name="Design"
-                          >
-                            <img
-                              alt=""
-                              className="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
-                              src={imgDesign1}
-                            />
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div
-                      className="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0"
-                      data-node-id="1:423"
-                      data-name="Front"
-                    >
-                      <div
-                        className="col-1 h-[563.592px] ml-0 mt-0 relative row-1 w-[256px]"
-                        data-node-id="1:424"
-                        data-name="iPhone-14-Pro"
-                      >
-                        <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                          <img
-                            alt=""
-                            className="absolute left-0 max-w-none size-full top-0"
-                            src={imgFront}
-                          />
-                        </div>
-                      </div>
-                      <div
-                        className="col-1 grid-cols-[max-content] grid-rows-[max-content] inline-grid ml-[13.43px] mt-[11.71px] place-items-start relative row-1"
-                        data-node-id="1:425"
-                        data-name="Mockup"
-                      >
-                        <div
-                          className="col-1 grid-cols-[max-content] grid-rows-[max-content] inline-grid ml-0 mt-0 place-items-start relative row-1"
-                          data-node-id="1:426"
-                          data-name="Mask group"
-                        >
-                          <div
-                            className="col-1 h-[502px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[1.433px_-28.083px] mask-size-[229.714px_539.845px] ml-[-1.43px] mt-[28.08px] relative row-1 w-[232px]"
-                            data-node-id="1:428"
-                            style={{ maskImage: `url("${imgDesign2}")` }}
-                            data-name="Design"
-                          >
-                            <img
-                              alt=""
-                              className="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
-                              src={imgDesign3}
-                            />
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div
-                      className="grid-cols-[max-content] grid-rows-[max-content] inline-grid leading-[0] place-items-start relative shrink-0"
-                      data-node-id="1:429"
-                      data-name="Front"
-                    >
-                      <div
-                        className="col-1 h-[563.592px] ml-0 mt-0 relative row-1 w-[256px]"
-                        data-node-id="1:430"
-                        data-name="iPhone-14-Pro"
-                      >
-                        <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                          <img
-                            alt=""
-                            className="absolute left-0 max-w-none size-full top-0"
-                            src={imgFront}
-                          />
-                        </div>
-                      </div>
-                      <div
-                        className="col-1 grid-cols-[max-content] grid-rows-[max-content] inline-grid ml-[13.43px] mt-[11.72px] place-items-start relative row-1"
-                        data-node-id="1:431"
-                        data-name="Mockup"
-                      >
-                        <div
-                          className="col-1 grid-cols-[max-content] grid-rows-[max-content] inline-grid ml-0 mt-0 place-items-start relative row-1"
-                          data-node-id="1:432"
-                          data-name="Mask group"
-                        >
-                          <div
-                            className="col-1 h-[527px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[5.434px_-0.284px] mask-size-[229.714px_539.845px] ml-[-5.43px] mt-[0.28px] relative row-1 w-[239px]"
-                            data-node-id="1:434"
-                            style={{ maskImage: `url("${imgDesign2}")` }}
-                            data-name="Design"
-                          >
-                            <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                              <img
-                                alt=""
-                                className="absolute h-[99.73%] left-0 max-w-none top-[0.33%] w-full"
-                                src={imgDesign4}
-                              />
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
                   </div>
                 </div>
               </div>
