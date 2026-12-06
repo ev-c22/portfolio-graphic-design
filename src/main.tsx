@@ -20,6 +20,7 @@ const routes: Record<string, () => React.JSX.Element> = {
   "/functional-skills": () => (
     <CaseStudyTemplate
       showPhones={false}
+      showFunctionalities={false}
       briefing="I was briefed to create the look and feel for a new series of resources for teachers and students, for both print and digital use. A key requirement was to present the information in manageable sections and to include graphic elements that would help prevent student frustration."
       brandingText="Style guidelines were created so external suppliers could fill in the final content confidently."
       branding={[

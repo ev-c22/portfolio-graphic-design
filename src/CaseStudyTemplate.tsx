@@ -106,6 +106,7 @@ export default function CaseStudyTemplate({
   branding,
   brandingText,
   briefing,
+  showFunctionalities = true,
 }: {
   name: string;
   heroVideo?: HeroVideo;
@@ -123,6 +124,8 @@ export default function CaseStudyTemplate({
   brandingText?: string;
   // Text that replaces the "Objectives and team" placeholder block under Briefing.
   briefing?: string;
+  // false removes the Functionalities heading and its list.
+  showFunctionalities?: boolean;
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -263,25 +266,27 @@ export default function CaseStudyTemplate({
           <section className="flex flex-col gap-10">
             <SectionTitle>DESIGN</SectionTitle>
 
-            <div className="flex flex-col gap-4">
-              <Subtitle>Functionalities</Subtitle>
-              <div className="grid gap-6 md:grid-cols-2 md:gap-16">
-                <Bullets items={loremList(5)} />
+            {showFunctionalities ? (
+              <div className="flex flex-col gap-4">
+                <Subtitle>Functionalities</Subtitle>
+                <div className="grid gap-6 md:grid-cols-2 md:gap-16">
+                  <Bullets items={loremList(5)} />
+                  {showPhones ? (
+                    <div className="grid grid-cols-2 gap-3 md:gap-4">
+                      <Placeholder className="aspect-[9/19] w-full rounded-[20px]" />
+                      <Placeholder className="aspect-[9/19] w-full rounded-[20px]" />
+                    </div>
+                  ) : null}
+                </div>
                 {showPhones ? (
-                  <div className="grid grid-cols-2 gap-3 md:gap-4">
-                    <Placeholder className="aspect-[9/19] w-full rounded-[20px]" />
-                    <Placeholder className="aspect-[9/19] w-full rounded-[20px]" />
+                  <div className="grid grid-cols-2 gap-3 md:grid-cols-5 md:gap-4">
+                    {[0, 1, 2, 3, 4].map((index) => (
+                      <Placeholder className="aspect-[1/2] w-full rounded-[16px]" key={index} />
+                    ))}
                   </div>
                 ) : null}
               </div>
-              {showPhones ? (
-                <div className="grid grid-cols-2 gap-3 md:grid-cols-5 md:gap-4">
-                  {[0, 1, 2, 3, 4].map((index) => (
-                    <Placeholder className="aspect-[1/2] w-full rounded-[16px]" key={index} />
-                  ))}
-                </div>
-              ) : null}
-            </div>
+            ) : null}
 
             {showPhones ? (
               <Placeholder className="mx-auto aspect-[346/717] w-[72%] rounded-[44px] md:w-[346px] md:rounded-[60px]" kind="video" />
