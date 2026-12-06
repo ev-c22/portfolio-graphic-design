@@ -414,7 +414,7 @@ export default function CaseStudyMoonrider() {
               data-node-id="1:230"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Industry</p>
-              <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">Accesibility</p>
+              <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">Accessibility</p>
             </div>
             <div
               className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] whitespace-nowrap"
@@ -842,6 +842,16 @@ export default function CaseStudyMoonrider() {
               style={{ fontVariationSettings: '"opsz" 6' }}
             >
               <p className="leading-[32px]">DESIGN</p>
+            </div>
+          </div>
+          <div className="flex flex-col gap-[16px] px-[16px] w-full">
+            <img alt="Apprenticeships digital resource icons" className="apprenticeships-real w-full" src="/assets/apprenticeships/digital-icons.jpg" />
+            <img alt="Electrotechnical Installation and Maintenance handbooks, 3D mock-up" className="apprenticeships-real w-full" src="/assets/apprenticeships/book-mockup.jpg" />
+            <img alt="Electrotechnical Book A intro screen" className="apprenticeships-real w-full" src="/assets/apprenticeships/intro-screen.jpg" />
+            <img alt="Apprenticeships handbook covers" className="apprenticeships-real w-full" src="/assets/apprenticeships/covers.jpg" />
+            <div className="grid grid-cols-2 gap-[16px] w-full">
+              <img alt="Adult Care handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-adult-care.jpg" />
+              <img alt="Electrotechnical handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-electrotechnical.jpg" />
             </div>
           </div>
           <div
