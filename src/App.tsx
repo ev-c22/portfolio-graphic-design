@@ -141,22 +141,12 @@ function ProjectRow({ project }: { project: Project }) {
   );
 }
 
-// The first 3 projects are case studies; the rest are other projects.
-const listGroups = [
-  { title: "Case studies", projects: projects.slice(0, 3) },
-  { title: "Other projects", projects: projects.slice(3) },
-];
-
+// All projects in one list, case studies first.
 function ProjectList() {
   return (
     <div className="project-list">
-      {listGroups.map((group) => (
-        <div key={group.title}>
-          <p className="project-list-header">{group.title}</p>
-          {group.projects.map((project) => (
-            <ProjectRow key={project.name} project={project} />
-          ))}
-        </div>
+      {projects.map((project) => (
+        <ProjectRow key={project.name} project={project} />
       ))}
     </div>
   );
@@ -266,16 +256,9 @@ export default function App() {
           </div>
 
           {view === "grid" ? (
-            <div className="project-groups">
-              {listGroups.map((group) => (
-                <div key={group.title}>
-                  <p className="project-list-header">{group.title}</p>
-                  <div className="projects projects--grid">
-                    {group.projects.map((project) => (
-                      <ProjectCard key={project.name} project={project} />
-                    ))}
-                  </div>
-                </div>
+            <div className="projects projects--grid">
+              {projects.map((project) => (
+                <ProjectCard key={project.name} project={project} />
               ))}
             </div>
           ) : (
