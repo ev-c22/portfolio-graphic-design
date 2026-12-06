@@ -52,7 +52,7 @@ const projects: Project[] = [
   {
     name: "Pinpoint",
     discipline: "Branding & Product",
-    image: "/assets/cards/pinpoint-hero.jpg",
+    image: "/assets/cards/pinpoint-style-guide.jpg",
     imageClass: "project-image--cover",
     background: "#e6e6e6",
     thumbs: thumbs("pinpoint"),
