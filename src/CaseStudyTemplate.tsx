@@ -184,7 +184,7 @@ export default function CaseStudyTemplate({
 
           {/* Overview */}
           <section className="flex flex-col gap-6 md:gap-10">
-            <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-[#dde3de] py-4 text-[15px] md:grid-cols-5 md:text-[24px]">
+            <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-[#dde3de] py-4 text-[15px] md:flex md:justify-between md:text-[24px]">
               {metaLabels.map((label) => (
                 <div key={label}>
                   <dt className="text-[#dde3de]/60">{label}</dt>
