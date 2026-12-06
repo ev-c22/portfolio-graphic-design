@@ -79,7 +79,7 @@ const navLink = "rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 
 export default function CaseStudyTemplate({ name }: { name: string }) {
   return (
-    <div className="min-h-screen bg-white font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#0e0d0d] md:text-[24px] md:leading-[1.3]">
+    <div className="min-h-screen bg-[#fff04e] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#0e0d0d] md:text-[24px] md:leading-[1.3]">
       <div className="mx-auto max-w-[1440px]">
         <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:flex-row md:items-center md:justify-between">
           <a

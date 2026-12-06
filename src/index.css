@@ -60,7 +60,7 @@
 
 :root {
   color: #121212;
-  background: #ffffff;
+  background: #fff04e;
   font-family: "Inter:Regular", Arial, sans-serif;
   font-synthesis: none;
 }
@@ -73,7 +73,7 @@ html {
   body {
     min-width: 320px;
     min-height: 100dvh;
-    background: #ffffff;
+    background: #fff04e;
   }
 
   button,

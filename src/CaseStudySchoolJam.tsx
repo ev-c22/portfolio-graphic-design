@@ -124,7 +124,7 @@ const heroPieces: { file: string; alt: string; box: CSSProperties; crop: CropBox
 
 export default function CaseStudySchoolJam() {
   return (
-    <div className="min-h-screen bg-white font-['Inter:Regular'] text-black">
+    <div className="min-h-screen bg-[#fff04e] font-['Inter:Regular'] text-black">
       <div className="mx-auto max-w-[1440px] overflow-x-clip">
         <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:h-[66px] md:flex-row md:items-center md:justify-between md:px-[14px] md:pb-[14px] md:pt-3">
           <a

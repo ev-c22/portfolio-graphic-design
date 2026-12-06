@@ -163,7 +163,7 @@ const navLink ="rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 
 export default function AboutPage() {
   return (
-    <div className="min-h-screen bg-white font-['Inter:Regular'] text-[#121212]">
+    <div className="min-h-screen bg-[#fff04e] font-['Inter:Regular'] text-[#121212]">
       <div className="mx-auto max-w-[1440px]">
         <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:flex-row md:items-center md:justify-between md:px-[14px]">
           <a

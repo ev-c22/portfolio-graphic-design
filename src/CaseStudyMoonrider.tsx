@@ -238,12 +238,12 @@ export default function CaseStudyMoonrider() {
     <>
     <div
       id="top"
-      className="moonrider-page bg-white content-stretch flex min-h-screen w-full flex-col items-start relative"
+      className="moonrider-page bg-[#fff04e] content-stretch flex min-h-screen w-full flex-col items-start relative"
       data-node-id="1:205"
       data-name="Case Study-Moonrider"
     >
       <div
-        className="bg-white content-stretch flex w-full max-w-[1440px] mx-auto flex-col items-start relative shrink-0"
+        className="bg-[#fff04e] content-stretch flex w-full max-w-[1440px] mx-auto flex-col items-start relative shrink-0"
         data-node-id="1:206"
         data-name="Container"
       >
