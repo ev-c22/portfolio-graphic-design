@@ -15,7 +15,7 @@ import "./index.css";
 const routes: Record<string, () => React.JSX.Element> = {
   "/about": () => <AboutPage />,
   "/play": () => <PlayPage />,
-  "/moonrider": () => <MoonriderPage />,
+  "/apprenticeships": () => <MoonriderPage />,
   "/school-jam": () => <CaseStudySchoolJam />,
   "/la-plata": () => <CaseStudyLaPlata />,
   "/pinpoint": () => <CaseStudyPinpoint />,

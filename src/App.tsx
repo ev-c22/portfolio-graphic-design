@@ -29,7 +29,7 @@ const projects: Project[] = [
     imageClass: "project-image--cover",
     background: "#9a948c",
     thumbs: thumbs("moonrider"),
-    href: "/moonrider",
+    href: "/apprenticeships",
   },
   {
     name: "School Jam",
