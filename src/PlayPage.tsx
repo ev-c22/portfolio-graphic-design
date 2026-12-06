@@ -244,7 +244,7 @@ export default function PlayPage() {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[31px]">
       <div className="mx-auto max-w-[1440px]">
-        <header className="flex flex-col gap-3 border-b border-[#dde3de] px-4 py-3 md:flex-row md:items-center md:justify-between md:px-[14px]">
+        <header className="flex flex-col gap-3 border-b border-[#dde3de] mx-4 py-3 md:flex-row md:items-center md:justify-between md:mx-[14px]">
           <a
             aria-label="Eva Caldas, back to home"
             className={`${jaro} text-[44px] leading-[1] text-[#dde3de] md:text-[52px]`}
@@ -269,7 +269,7 @@ export default function PlayPage() {
         </header>
 
         <main className="flex flex-col px-4 pb-16 md:px-[14px] md:pb-8">
-          <div className="relative mt-2.5 flex aspect-[4/3] items-center justify-center overflow-hidden rounded md:mt-0 md:aspect-auto md:h-[634px]">
+          <div className="relative mt-4 flex aspect-[4/3] items-center justify-center overflow-hidden rounded md:mt-[14px] md:aspect-auto md:h-[634px]">
             <img
               alt=""
               className="absolute inset-0 size-full object-cover"

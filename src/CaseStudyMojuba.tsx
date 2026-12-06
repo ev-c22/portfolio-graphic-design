@@ -62,7 +62,7 @@ export default function CaseStudyMojuba() {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[#dde3de]">
       <div className="mx-auto max-w-[1440px] overflow-x-clip">
-        <header className="flex flex-col gap-3 border-b border-[#dde3de] px-4 py-3 md:h-[66px] md:flex-row md:items-center md:justify-between md:px-[14px] md:pb-[14px] md:pt-3">
+        <header className="flex flex-col gap-3 border-b border-[#dde3de] mx-4 py-3 md:h-[66px] md:flex-row md:items-center md:justify-between md:mx-[14px] md:pb-[14px] md:pt-3">
           <a
             aria-label="Eva Caldas, back to home"
             className={`${jaro} text-[44px] leading-[1] text-[#dde3de] md:text-[52px]`}
@@ -88,7 +88,7 @@ export default function CaseStudyMojuba() {
 
         <main className="flex flex-col">
           {/* Hero: pale grey watercolour paper with three capoeira illustrations. */}
-          <div className="relative mx-4 mt-4 aspect-[1412/634] rounded bg-[#d6d6d8] bg-[url(/assets/mojuba/hero-paper.jpg)] bg-cover bg-center md:mx-[14px] md:mt-0">
+          <div className="relative mx-4 mt-4 aspect-[1412/634] rounded bg-[#d6d6d8] bg-[url(/assets/mojuba/hero-paper.jpg)] bg-cover bg-center md:mx-[14px] md:mt-[14px]">
             <div className="absolute" style={{ left: "30.52%", top: "4.57%", width: "36.05%" }}>
               <Crop
                 alt="Capoeira player illustration"

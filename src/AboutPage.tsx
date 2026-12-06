@@ -165,7 +165,7 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[#dde3de]">
       <div className="mx-auto max-w-[1440px]">
-        <header className="flex flex-col gap-3 border-b border-[#dde3de] px-4 py-3 md:flex-row md:items-center md:justify-between md:px-[14px]">
+        <header className="flex flex-col gap-3 border-b border-[#dde3de] mx-4 py-3 md:flex-row md:items-center md:justify-between md:mx-[14px]">
           <a
             aria-label="Eva Caldas, back to home"
             className={`${jaro} text-[44px] leading-[1] text-[#dde3de] md:text-[52px]`}
@@ -191,7 +191,7 @@ export default function AboutPage() {
 
         <main>
           {/* Photo mosaic */}
-          <div className="grid grid-flow-dense auto-rows-[44vw] grid-cols-2 gap-2.5 px-4 pt-2.5 md:auto-rows-[min(21.4vw,308px)] md:grid-cols-6 md:gap-x-[17px] md:gap-y-[18px] md:px-[14px] md:pt-0">
+          <div className="grid grid-flow-dense auto-rows-[44vw] grid-cols-2 gap-2.5 px-4 pt-4 md:auto-rows-[min(21.4vw,308px)] md:grid-cols-6 md:gap-x-[17px] md:gap-y-[18px] md:px-[14px] md:pt-[14px]">
             {tiles.map((tile, index) => (
               <div
                 className={`relative overflow-hidden rounded ${tile.desktop} ${

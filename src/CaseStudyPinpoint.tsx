@@ -129,7 +129,7 @@ export default function CaseStudyPinpoint() {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[#dde3de]">
       <div className="mx-auto max-w-[1440px] overflow-x-clip">
-        <header className="flex flex-col gap-3 border-b border-[#dde3de] px-4 py-3 md:h-[66px] md:flex-row md:items-center md:justify-between md:px-[14px] md:pb-[14px] md:pt-3">
+        <header className="flex flex-col gap-3 border-b border-[#dde3de] mx-4 py-3 md:h-[66px] md:flex-row md:items-center md:justify-between md:mx-[14px] md:pb-[14px] md:pt-3">
           <a
             aria-label="Eva Caldas, back to home"
             className={`${jaro} text-[44px] leading-[1] text-[#dde3de] md:text-[52px]`}
@@ -156,7 +156,7 @@ export default function CaseStudyPinpoint() {
         <main className="flex flex-col">
           {/* Hero: teal panel with the tablet mock-up and two characters. */}
           <div
-            className="relative mx-4 mt-4 aspect-[1412/634] overflow-hidden rounded bg-[#2c4d56] md:mx-[14px] md:mt-0"
+            className="relative mx-4 mt-4 aspect-[1412/634] overflow-hidden rounded bg-[#2c4d56] md:mx-[14px] md:mt-[14px]"
             style={{ backgroundImage: heroBackground, backgroundSize: "100% 100%" }}
           >
             <div className="absolute overflow-hidden" style={{ left: "32.58%", top: "0.79%", width: "36.26%", height: "92.59%" }}>
