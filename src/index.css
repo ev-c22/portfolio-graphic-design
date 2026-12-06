@@ -1,10 +1,10 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;700&family=Jaro&family=Poppins:wght@400&display=swap");
 @import "tailwindcss";
 
-/* Amoria by Gunastudio, used for the home page title. */
+/* Rosalia by Storytype Studio, used for the home page title. */
 @font-face {
-  font-family: "Amoria";
-  src: url("/fonts/AMORIA.otf") format("opentype");
+  font-family: "Rosalia";
+  src: url("/fonts/Rosalia.otf") format("opentype");
   font-style: normal;
   font-weight: 400;
   font-display: swap;
@@ -116,8 +116,8 @@ html {
 .site-header h1 {
   height: 241px;
   overflow: hidden;
-  padding: 17px 14px 0;
-  font-family: "Amoria", "Jaro", "Jaro:Regular", Impact, sans-serif;
+  padding: 18px 14px 0;
+  font-family: "Rosalia", "Jaro", "Jaro:Regular", Impact, sans-serif;
   font-size: var(--title-size, clamp(60px, 15vw, 298px));
   font-weight: 400;
   line-height: 238px;
