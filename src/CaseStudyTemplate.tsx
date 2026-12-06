@@ -105,6 +105,7 @@ export default function CaseStudyTemplate({
   intro,
   branding,
   brandingText,
+  briefing,
 }: {
   name: string;
   heroVideo?: HeroVideo;
@@ -120,6 +121,8 @@ export default function CaseStudyTemplate({
   branding?: { src: string; alt: string }[];
   // Paragraph under the Branding heading.
   brandingText?: string;
+  // Text that replaces the "Objectives and team" placeholder block under Briefing.
+  briefing?: string;
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -190,20 +193,24 @@ export default function CaseStudyTemplate({
           <section className="flex flex-col gap-10">
             <SectionTitle>BRIEFING</SectionTitle>
 
-            <div className="flex flex-col gap-4">
-              <Subtitle>Objectives and team</Subtitle>
-              <div className="grid gap-6 md:grid-cols-2 md:gap-16">
-                <div className="flex flex-col gap-4">
-                  <Bullets items={loremList(5)} ordered />
-                  <p>{LOREM_LONG}</p>
-                </div>
-                <div className="flex gap-3">
-                  {[0, 1, 2].map((index) => (
-                    <Placeholder className="size-[72px] md:size-[100px]" key={index} />
-                  ))}
+            {briefing ? (
+              <p className="md:max-w-[700px]">{briefing}</p>
+            ) : (
+              <div className="flex flex-col gap-4">
+                <Subtitle>Objectives and team</Subtitle>
+                <div className="grid gap-6 md:grid-cols-2 md:gap-16">
+                  <div className="flex flex-col gap-4">
+                    <Bullets items={loremList(5)} ordered />
+                    <p>{LOREM_LONG}</p>
+                  </div>
+                  <div className="flex gap-3">
+                    {[0, 1, 2].map((index) => (
+                      <Placeholder className="size-[72px] md:size-[100px]" key={index} />
+                    ))}
+                  </div>
                 </div>
               </div>
-            </div>
+            )}
 
             <div className="flex flex-col gap-4">
               <Subtitle>{methods?.title ?? "Methods"}</Subtitle>
