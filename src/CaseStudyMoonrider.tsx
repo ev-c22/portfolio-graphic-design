@@ -410,28 +410,28 @@ export default function CaseStudyMoonrider() {
               </div>
             </div>
             <div
-              className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] w-[129px]"
+              className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] whitespace-nowrap"
               data-node-id="1:230"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Industry</p>
               <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">Accesibility</p>
             </div>
             <div
-              className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] w-[134px]"
+              className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] whitespace-nowrap"
               data-node-id="1:231"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Project type</p>
               <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">App</p>
             </div>
             <div
-              className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] w-[178px]"
+              className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] whitespace-nowrap"
               data-node-id="1:232"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Role</p>
               <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">UX/UI Designer</p>
             </div>
             <div
-              className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] w-[304px]"
+              className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] whitespace-nowrap"
               data-node-id="1:233"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Organisation</p>
@@ -441,7 +441,7 @@ export default function CaseStudyMoonrider() {
               </p>
             </div>
             <div
-              className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] w-[113px]"
+              className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] whitespace-nowrap"
               data-node-id="1:234"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Location</p>
