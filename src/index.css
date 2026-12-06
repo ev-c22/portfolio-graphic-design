@@ -115,7 +115,7 @@ html {
   padding: 0 14px;
   font-family: "norman-variable", "Jaro", "Jaro:Regular", Impact, sans-serif;
   font-size: var(--title-size, clamp(60px, 15vw, 298px));
-  font-weight: 400;
+  font-weight: 800;
   line-height: 1;
   letter-spacing: 10px;
   text-align: center;
