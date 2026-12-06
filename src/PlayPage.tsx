@@ -127,11 +127,11 @@ const methods = [
 ];
 
 function SectionTitle({ children }: { children: ReactNode }) {
-  return <h3 className={`${jaro} text-[44px] uppercase leading-[1] text-black md:text-[64px]`}>{children}</h3>;
+  return <h3 className={`${jaro} text-[44px] uppercase leading-[1] text-[#dde3de] md:text-[64px]`}>{children}</h3>;
 }
 
 function Subtitle({ children }: { children: ReactNode }) {
-  return <h4 className={`${jaro} text-[30px] leading-[1.1] text-black md:text-[52px]`}>{children}</h4>;
+  return <h4 className={`${jaro} text-[30px] leading-[1.1] text-[#dde3de] md:text-[52px]`}>{children}</h4>;
 }
 
 // A grid image with a second view: clicking or tapping switches between the photo
@@ -170,7 +170,7 @@ function ProjectBlock({ project }: { project: PlayProject }) {
   return (
     <article aria-label={project.name.replace("\n", " ")} className="flex flex-col pb-16 not-first:pt-16 md:pb-[120px] md:not-first:pt-[120px]">
       <div className="flex flex-col gap-6 md:flex-row md:justify-between md:gap-10">
-        <h2 className={`${jaro} whitespace-pre-line text-[56px] uppercase leading-[0.9] text-black md:text-[96px]`}>{project.name}</h2>
+        <h2 className={`${jaro} whitespace-pre-line text-[56px] uppercase leading-[0.9] text-[#dde3de] md:text-[96px]`}>{project.name}</h2>
         {/* md:mt-[9px] lines the intro's capitals up with the top of the title's letters. */}
         <p className="indent-10 text-[18px] leading-[1.4] md:mt-[9px] md:w-[454px] md:shrink-0 md:indent-[166px] md:text-justify md:text-[26px] md:leading-[31px]">
           {project.intro ?? intro}
@@ -242,27 +242,27 @@ const navLink = "rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 
 export default function PlayPage() {
   return (
-    <div className="min-h-screen bg-[#fff04e] font-['Inter:Regular'] text-[17px] leading-[1.45] text-black md:text-[24px] md:leading-[31px]">
+    <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[31px]">
       <div className="mx-auto max-w-[1440px]">
-        <header className="flex flex-col gap-3 border-b border-[#121212] px-4 py-3 md:flex-row md:items-center md:justify-between md:px-[14px]">
+        <header className="flex flex-col gap-3 border-b border-[#dde3de] px-4 py-3 md:flex-row md:items-center md:justify-between md:px-[14px]">
           <a
             aria-label="Eva Caldas, back to home"
-            className={`${jaro} text-[44px] leading-[1] text-black md:text-[52px]`}
+            className={`${jaro} text-[44px] leading-[1] text-[#dde3de] md:text-[52px]`}
             href="/"
           >
             EVA&nbsp;&nbsp;CALDAS
           </a>
           <nav aria-label="Primary navigation" className="flex flex-wrap gap-1.5 text-[16px] md:text-[21px]">
-            <a className={`${navLink} border-[#121212]`} href="/">
+            <a className={`${navLink} border-[#dde3de]`} href="/">
               Work
             </a>
-            <a aria-current="page" className={`${navLink} border-[#121212] bg-[#121212] text-white`} href="/play">
+            <a aria-current="page" className={`${navLink} border-[#dde3de] bg-[#dde3de] text-[#2d2327]`} href="/play">
               Play
             </a>
-            <a className={`${navLink} border-[#121212]`} href="/about">
+            <a className={`${navLink} border-[#dde3de]`} href="/about">
               About
             </a>
-            <a className={`${navLink} border-[#121212]`} href="#contact">
+            <a className={`${navLink} border-[#dde3de]`} href="#contact">
               Contact
             </a>
           </nav>
@@ -281,7 +281,7 @@ export default function PlayPage() {
             </h1>
           </div>
 
-          <div className="mt-8 flex flex-col divide-y divide-[#121212] md:mt-[56px]">
+          <div className="mt-8 flex flex-col divide-y divide-[#dde3de] md:mt-[56px]">
             {projects.map((project) => (
               <ProjectBlock key={project.name} project={project} />
             ))}

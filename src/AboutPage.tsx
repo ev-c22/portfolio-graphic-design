@@ -163,27 +163,27 @@ const navLink ="rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 
 export default function AboutPage() {
   return (
-    <div className="min-h-screen bg-[#fff04e] font-['Inter:Regular'] text-[#121212]">
+    <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[#dde3de]">
       <div className="mx-auto max-w-[1440px]">
-        <header className="flex flex-col gap-3 border-b border-[#121212] px-4 py-3 md:flex-row md:items-center md:justify-between md:px-[14px]">
+        <header className="flex flex-col gap-3 border-b border-[#dde3de] px-4 py-3 md:flex-row md:items-center md:justify-between md:px-[14px]">
           <a
             aria-label="Eva Caldas, back to home"
-            className={`${jaro} text-[44px] leading-[1] text-black md:text-[52px]`}
+            className={`${jaro} text-[44px] leading-[1] text-[#dde3de] md:text-[52px]`}
             href="/"
           >
             EVA&nbsp;&nbsp;CALDAS
           </a>
           <nav aria-label="Primary navigation" className="flex flex-wrap gap-1.5 text-[16px] md:text-[21px]">
-            <a className={`${navLink} border-[#121212]`} href="/">
+            <a className={`${navLink} border-[#dde3de]`} href="/">
               Work
             </a>
-            <a className={`${navLink} border-[#121212]`} href="/play">
+            <a className={`${navLink} border-[#dde3de]`} href="/play">
               Play
             </a>
-            <a aria-current="page" className={`${navLink} border-[#121212] bg-[#121212] text-white`} href="/about">
+            <a aria-current="page" className={`${navLink} border-[#dde3de] bg-[#dde3de] text-[#2d2327]`} href="/about">
               About
             </a>
-            <a className={`${navLink} border-[#121212]`} href="#contact">
+            <a className={`${navLink} border-[#dde3de]`} href="#contact">
               Contact
             </a>
           </nav>
@@ -211,7 +211,7 @@ export default function AboutPage() {
             aria-labelledby="about-title"
             className="flex flex-col gap-6 px-4 pb-20 pt-16 md:flex-row md:justify-between md:gap-10 md:px-[20px] md:pb-[110px] md:pt-[176px]"
           >
-            <h1 className={`${jaro} text-[64px] leading-[0.9] text-black md:text-[90px]`} id="about-title">
+            <h1 className={`${jaro} text-[64px] leading-[0.9] text-[#dde3de] md:text-[90px]`} id="about-title">
               ABOUT
             </h1>
             <div className="text-[18px] leading-[1.45] md:w-[871px] md:shrink-0 md:text-justify md:text-[26px] md:leading-[31px]">

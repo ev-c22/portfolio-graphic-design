@@ -57,11 +57,11 @@ function Placeholder({
 }
 
 function SectionTitle({ children }: { children: ReactNode }) {
-  return <h2 className={`${jaro} text-[44px] leading-[1] text-black md:text-[64px]`}>{children}</h2>;
+  return <h2 className={`${jaro} text-[44px] leading-[1] text-[#dde3de] md:text-[64px]`}>{children}</h2>;
 }
 
 function Subtitle({ children }: { children: ReactNode }) {
-  return <h3 className={`${jaro} text-[30px] leading-[1.1] text-black md:text-[52px]`}>{children}</h3>;
+  return <h3 className={`${jaro} text-[30px] leading-[1.1] text-[#dde3de] md:text-[52px]`}>{children}</h3>;
 }
 
 function Bullets({ items, ordered = false }: { items: string[]; ordered?: boolean }) {
@@ -79,27 +79,27 @@ const navLink = "rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 
 export default function CaseStudyTemplate({ name }: { name: string }) {
   return (
-    <div className="min-h-screen bg-[#fff04e] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#0e0d0d] md:text-[24px] md:leading-[1.3]">
+    <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
       <div className="mx-auto max-w-[1440px]">
-        <header className="flex flex-col gap-3 border-b border-[#121212] px-4 py-3 md:flex-row md:items-center md:justify-between">
+        <header className="flex flex-col gap-3 border-b border-[#dde3de] px-4 py-3 md:flex-row md:items-center md:justify-between">
           <a
             aria-label="Eva Caldas, back to home"
-            className={`${jaro} text-[44px] leading-[1] text-black md:text-[52px]`}
+            className={`${jaro} text-[44px] leading-[1] text-[#dde3de] md:text-[52px]`}
             href="/"
           >
             EVA&nbsp;&nbsp;CALDAS
           </a>
           <nav aria-label="Primary navigation" className="flex flex-wrap gap-1.5 text-[16px] md:text-[21px]">
-            <a aria-current="page" className={`${navLink} border-[#121212] bg-[#121212] text-white`} href="/">
+            <a aria-current="page" className={`${navLink} border-[#dde3de] bg-[#dde3de] text-[#2d2327]`} href="/">
               Work
             </a>
-            <a className={`${navLink} border-[#121212]`} href="/play">
+            <a className={`${navLink} border-[#dde3de]`} href="/play">
               Play
             </a>
-            <a className={`${navLink} border-[#121212]`} href="/about">
+            <a className={`${navLink} border-[#dde3de]`} href="/about">
               About
             </a>
-            <a className={`${navLink} border-[#121212]`} href="#contact">
+            <a className={`${navLink} border-[#dde3de]`} href="#contact">
               Contact
             </a>
           </nav>
@@ -111,16 +111,16 @@ export default function CaseStudyTemplate({ name }: { name: string }) {
 
           {/* Overview */}
           <section className="flex flex-col gap-6 md:gap-10">
-            <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-[#121212] py-4 text-[15px] md:grid-cols-5 md:text-[24px]">
+            <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-[#dde3de] py-4 text-[15px] md:grid-cols-5 md:text-[24px]">
               {metaLabels.map((label) => (
                 <div key={label}>
-                  <dt className="text-black/50">{label}</dt>
+                  <dt className="text-[#dde3de]/60">{label}</dt>
                   <dd className="font-[Arial,sans-serif] font-bold">Lorem ipsum</dd>
                 </div>
               ))}
             </dl>
             <div className="flex flex-col gap-6 md:flex-row md:justify-between">
-              <h1 className={`${jaro} text-[56px] uppercase leading-[0.9] text-black md:text-[96px]`}>{name}</h1>
+              <h1 className={`${jaro} text-[56px] uppercase leading-[0.9] text-[#dde3de] md:text-[96px]`}>{name}</h1>
               <p className="text-[19px] leading-[1.4] md:max-w-[620px] md:text-[24px]">{LOREM_LONG}</p>
             </div>
           </section>

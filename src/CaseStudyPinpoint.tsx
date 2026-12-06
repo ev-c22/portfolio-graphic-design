@@ -9,7 +9,7 @@ const asset = (file: string) => `/assets/pinpoint/${file}`;
 const jaro = "font-['Jaro:Regular'] [font-variation-settings:'opsz'_6]";
 const avenir = "font-[Avenir,'Avenir_Next',Inter,Arial,sans-serif]";
 const bodyText = "text-[17px] leading-[1.45] tracking-[-0.53px] md:text-[24px] md:leading-[31px]";
-const captionText = "font-[Avenir,'Inter'] font-light text-[14px] leading-[1.2] text-black md:text-[16px]";
+const captionText = "font-[Avenir,'Inter'] font-light text-[14px] leading-[1.2] text-[#dde3de] md:text-[16px]";
 const navLink = "rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 
 // Diamond gradient behind the hero, exported from Figma.
@@ -92,7 +92,7 @@ function AppVideos() {
     <div className="mt-2 grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 md:mt-4 md:grid-cols-5 md:gap-6" ref={rowRef}>
       {appVideos.map(([src, label], index) => (
         <figure className="flex flex-col gap-3" key={src}>
-          <div className="overflow-hidden rounded-[20px] border border-black">
+          <div className="overflow-hidden rounded-[20px] border border-[#dde3de]">
             <video
               aria-label={`Pinpoint Play app: ${label.toLowerCase()}`}
               className="block aspect-[360/640] w-full bg-[#00566b] object-cover"
@@ -115,39 +115,39 @@ function AppVideos() {
 
 function SectionTitle({ children }: { children: ReactNode }) {
   return (
-    <h2 className={`${jaro} px-4 pb-4 pt-10 text-[44px] leading-[1] text-black md:pt-16 md:text-[64px] md:leading-[84px]`}>
+    <h2 className={`${jaro} px-4 pb-4 pt-10 text-[44px] leading-[1] text-[#dde3de] md:pt-16 md:text-[64px] md:leading-[84px]`}>
       {children}
     </h2>
   );
 }
 
 function Subtitle({ children }: { children: ReactNode }) {
-  return <h3 className={`${jaro} text-[30px] leading-[1.1] text-black md:text-[52px] md:leading-[84px]`}>{children}</h3>;
+  return <h3 className={`${jaro} text-[30px] leading-[1.1] text-[#dde3de] md:text-[52px] md:leading-[84px]`}>{children}</h3>;
 }
 
 export default function CaseStudyPinpoint() {
   return (
-    <div className="min-h-screen bg-[#fff04e] font-['Inter:Regular'] text-black">
+    <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[#dde3de]">
       <div className="mx-auto max-w-[1440px] overflow-x-clip">
-        <header className="flex flex-col gap-3 border-b border-[#121212] px-4 py-3 md:h-[66px] md:flex-row md:items-center md:justify-between md:px-[14px] md:pb-[14px] md:pt-3">
+        <header className="flex flex-col gap-3 border-b border-[#dde3de] px-4 py-3 md:h-[66px] md:flex-row md:items-center md:justify-between md:px-[14px] md:pb-[14px] md:pt-3">
           <a
             aria-label="Eva Caldas, back to home"
-            className={`${jaro} text-[44px] leading-[1] text-black md:text-[52px]`}
+            className={`${jaro} text-[44px] leading-[1] text-[#dde3de] md:text-[52px]`}
             href="/"
           >
             EVA&nbsp;&nbsp;CALDAS
           </a>
-          <nav aria-label="Primary navigation" className="flex flex-wrap gap-1.5 text-[16px] text-[#121212] md:text-[21px] md:leading-[32px]">
-            <a aria-current="page" className={`${navLink} border-[#121212] bg-[#121212] text-white`} href="/">
+          <nav aria-label="Primary navigation" className="flex flex-wrap gap-1.5 text-[16px] text-[#dde3de] md:text-[21px] md:leading-[32px]">
+            <a aria-current="page" className={`${navLink} border-[#dde3de] bg-[#dde3de] text-[#2d2327]`} href="/">
               Work
             </a>
-            <a className={`${navLink} border-[#121212]`} href="/play">
+            <a className={`${navLink} border-[#dde3de]`} href="/play">
               Play
             </a>
-            <a className={`${navLink} border-[#121212]`} href="/about">
+            <a className={`${navLink} border-[#dde3de]`} href="/about">
               About
             </a>
-            <a className={`${navLink} border-[#121212]`} href="#contact">
+            <a className={`${navLink} border-[#dde3de]`} href="#contact">
               Contact
             </a>
           </nav>
@@ -207,7 +207,7 @@ export default function CaseStudyPinpoint() {
                 Branding for primary school resources
               </p>
             </div>
-            <p className="font-['Inter:Medium'] text-[19px] font-medium leading-[1.35] tracking-[-0.53px] text-[#0e0d0d] md:w-[454px] md:text-justify md:text-[27px] md:leading-[31px] md:[text-indent:2.6em]">
+            <p className="font-['Inter:Medium'] text-[19px] font-medium leading-[1.35] tracking-[-0.53px] text-[#dde3de] md:w-[454px] md:text-justify md:text-[27px] md:leading-[31px] md:[text-indent:2.6em]">
               Visual identity for the new series of products for primary schools, Pinpoint, by Pearson. They are specific
               resources for teachers, starting with two subjects, English and Maths.
             </p>

@@ -145,11 +145,11 @@ const improvements = [
 const outcomeScreens = ["780f9.png", "d1c72.png", "f4b20.png"];
 
 function SectionTitle({ children }: { children: ReactNode }) {
-  return <h2 className={`${jaro} text-[44px] leading-[1] text-black`}>{children}</h2>;
+  return <h2 className={`${jaro} text-[44px] leading-[1] text-[#dde3de]`}>{children}</h2>;
 }
 
 function Subtitle({ children }: { children: ReactNode }) {
-  return <h3 className={`${jaro} text-[30px] leading-[1.1] text-black`}>{children}</h3>;
+  return <h3 className={`${jaro} text-[30px] leading-[1.1] text-[#dde3de]`}>{children}</h3>;
 }
 
 function Bullets({ items, ordered = false }: { items: ReactNode[]; ordered?: boolean }) {
@@ -173,31 +173,31 @@ function ScrollStrip({ children }: { children: ReactNode }) {
 }
 
 function BrandingLabel({ children }: { children: ReactNode }) {
-  return <p className={`${sofia} text-[36px] leading-[1] text-black`}>{children}</p>;
+  return <p className={`${sofia} text-[36px] leading-[1] text-[#dde3de]`}>{children}</p>;
 }
 
 function CaseStudyMoonriderMobile() {
   return (
-    <div className="moonrider-page min-h-screen bg-[#fff04e] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#0e0d0d]">
-      <header className="flex flex-col gap-3 border-b border-[#121212] px-4 pb-3 pt-3">
+    <div className="moonrider-page min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de]">
+      <header className="flex flex-col gap-3 border-b border-[#dde3de] px-4 pb-3 pt-3">
         <a
           aria-label="Eva Caldas, back to home"
-          className={`${jaro} text-[44px] leading-[1] text-black`}
+          className={`${jaro} text-[44px] leading-[1] text-[#dde3de]`}
           href="/"
         >
           EVA&nbsp;&nbsp;CALDAS
         </a>
         <nav aria-label="Primary navigation" className="flex flex-wrap gap-1.5 text-[16px]">
-          <a aria-current="page" className="rounded border border-[#121212] bg-[#121212] px-2 py-0.5 text-white" href="/">
+          <a aria-current="page" className="rounded border border-[#dde3de] bg-[#dde3de] px-2 py-0.5 text-[#2d2327]" href="/">
             Work
           </a>
-          <a className="rounded border border-[#121212] px-2 py-0.5" href="/play">
+          <a className="rounded border border-[#dde3de] px-2 py-0.5" href="/play">
             Play
           </a>
-          <a className="rounded border border-[#121212] px-2 py-0.5" href="/about">
+          <a className="rounded border border-[#dde3de] px-2 py-0.5" href="/about">
             About
           </a>
-          <a className="rounded border border-[#121212] px-2 py-0.5" href="#contact">
+          <a className="rounded border border-[#dde3de] px-2 py-0.5" href="#contact">
             Contact
           </a>
         </nav>
@@ -223,15 +223,15 @@ function CaseStudyMoonriderMobile() {
 
         {/* Overview */}
         <section className="flex flex-col gap-6">
-          <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-[#121212] py-4 text-[15px]">
+          <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-[#dde3de] py-4 text-[15px]">
             {meta.map(([label, value]) => (
               <div key={label}>
-                <dt className="text-black/50">{label}</dt>
+                <dt className="text-[#dde3de]/60">{label}</dt>
                 <dd className="font-[Arial,sans-serif] font-bold">{value}</dd>
               </div>
             ))}
           </dl>
-          <h1 className={`${jaro} text-[48px] leading-[0.9] text-black`}>APPRENTICESHIPS</h1>
+          <h1 className={`${jaro} text-[48px] leading-[0.9] text-[#dde3de]`}>APPRENTICESHIPS</h1>
           <p className="text-[19px] leading-[1.4]">
             Our app helps young wheelchair users enjoy the nightlife in Barcelona in a comfortable, safe and
             efficient way, allowing them to integrate with other young people and be free and independent.
@@ -251,7 +251,7 @@ function CaseStudyMoonriderMobile() {
               interactions and visual design.
             </p>
             <div className="flex flex-col gap-2">
-              <p className="text-black/50">Sustainable Development Goals (SDGs)</p>
+              <p className="text-[#dde3de]/60">Sustainable Development Goals (SDGs)</p>
               <div className="flex gap-3">
                 {["c0374.png", "aaa9b.png", "77c3d.png"].map((file, index) => (
                   <img
@@ -274,7 +274,7 @@ function CaseStudyMoonriderMobile() {
             {researchBoards.map(({ file, alt, intro, title }) => (
               <Fragment key={file}>
                 {intro && <p className="pt-3">{intro}</p>}
-                <a className="relative block overflow-hidden rounded border border-[#121212] [container-type:inline-size]" href={asset(file)} target="_blank" rel="noreferrer">
+                <a className="relative block overflow-hidden rounded border border-[#dde3de] [container-type:inline-size]" href={asset(file)} target="_blank" rel="noreferrer">
                   <img alt={alt} className="w-full" src={asset(file)} />
                   {title && (
                     <p className="absolute left-[3.56cqw] top-[3.61cqw] font-['Sofia_Sans_Extra_Condensed:ExtraBold'] font-extrabold leading-none pointer-events-none text-[3.69cqw] text-black uppercase whitespace-nowrap">
@@ -284,7 +284,7 @@ function CaseStudyMoonriderMobile() {
                 </a>
               </Fragment>
             ))}
-            <p className="text-[14px] text-black/50">Tap an image to see it full size.</p>
+            <p className="text-[14px] text-[#dde3de]/60">Tap an image to see it full size.</p>
           </div>
 
           <div className="flex flex-col gap-4">
@@ -354,7 +354,7 @@ function CaseStudyMoonriderMobile() {
               experience. Concepts: rebellion and juvenile spontaneity.
             </p>
 
-            <div className="flex flex-col gap-10 rounded bg-[#e6e6e6] px-5 py-8">
+            <div className="flex flex-col gap-10 rounded bg-[#e6e6e6] px-5 py-8 text-[#121212]">
               <div className="flex flex-col gap-3">
                 <BrandingLabel>Tipografía</BrandingLabel>
                 <div>
