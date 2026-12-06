@@ -104,6 +104,7 @@ export default function CaseStudyTemplate({
   digitalAssets,
   intro,
   branding,
+  brandingText,
 }: {
   name: string;
   heroVideo?: HeroVideo;
@@ -117,6 +118,8 @@ export default function CaseStudyTemplate({
   intro?: string;
   // Full-width images that replace the Branding placeholders.
   branding?: { src: string; alt: string }[];
+  // Paragraph under the Branding heading.
+  brandingText?: string;
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -279,7 +282,7 @@ export default function CaseStudyTemplate({
 
             <div className="flex flex-col gap-4">
               <Subtitle>Branding</Subtitle>
-              <p className="md:max-w-[700px]">{LOREM}</p>
+              <p className="md:max-w-[700px]">{brandingText ?? LOREM}</p>
               {branding ? (
                 <div className="flex flex-col gap-3 md:gap-4">
                   {branding.map((image) => (
