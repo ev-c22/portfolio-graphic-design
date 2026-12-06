@@ -243,7 +243,6 @@ function CaseStudyMoonriderMobile() {
           <SectionTitle>BRIEFING</SectionTitle>
 
           <div className="flex flex-col gap-4">
-            <Subtitle>Objectives and team</Subtitle>
             <Bullets items={objectives} ordered />
             <p>
               We were a team of four designers with different levels of expertise. Each one took one of two research
@@ -266,7 +265,6 @@ function CaseStudyMoonriderMobile() {
           </div>
 
           <div className="flex flex-col gap-4">
-            <Subtitle>Methods</Subtitle>
             <Bullets items={methods} />
           </div>
 
@@ -288,7 +286,6 @@ function CaseStudyMoonriderMobile() {
           </div>
 
           <div className="flex flex-col gap-4">
-            <Subtitle>Insights</Subtitle>
             <Bullets items={insights} />
             <p className="font-['Inter:Medium'] font-medium">
               There is a need to design and develop better apps and improve awareness and empathy towards wheelchair
@@ -443,7 +440,6 @@ function CaseStudyMoonriderMobile() {
             young wheelchair users when successfully introduced to the market. It got us 9/10.
           </p>
           <div className="flex flex-col gap-4">
-            <Subtitle>To improve</Subtitle>
             <Bullets items={improvements} />
           </div>
           <ScrollStrip>

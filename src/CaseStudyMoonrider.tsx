@@ -414,28 +414,28 @@ export default function CaseStudyMoonrider() {
               data-node-id="1:230"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Industry</p>
-              <p className="font-['Avenir:Heavy'] leading-[32px] text-[24px]">Accesibility</p>
+              <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">Accesibility</p>
             </div>
             <div
               className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] w-[134px]"
               data-node-id="1:231"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Project type</p>
-              <p className="font-['Avenir:Heavy'] leading-[32px] text-[24px]">App</p>
+              <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">App</p>
             </div>
             <div
               className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] w-[178px]"
               data-node-id="1:232"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Role</p>
-              <p className="font-['Avenir:Heavy'] leading-[32px] text-[24px]">UX/UI Designer</p>
+              <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">UX/UI Designer</p>
             </div>
             <div
               className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] w-[304px]"
               data-node-id="1:233"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Organisation</p>
-              <p className="text-[24px]">
+              <p className="font-bold text-[24px]">
                 <span className="[word-break:break-word] font-['Avenir:Heavy'] leading-[32px] not-italic">{`ELISAVA `}</span>
                 <span className="leading-[32px]">(University project)</span>
               </p>
@@ -445,7 +445,7 @@ export default function CaseStudyMoonrider() {
               data-node-id="1:234"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Location</p>
-              <p className="font-['Avenir:Heavy'] leading-[32px] text-[24px]">Barcelona</p>
+              <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">Barcelona</p>
             </div>
             <div className="h-0 relative shrink-0 w-full" data-node-id="1:235">
               <div className="absolute inset-[-0.5px_0]">
@@ -489,13 +489,6 @@ export default function CaseStudyMoonrider() {
             className="content-stretch flex flex-col gap-[16px] items-start px-[16px] relative shrink-0 w-full"
             data-node-id="1:241"
           >
-            <div
-              className="[word-break:break-word] flex flex-col font-['Jaro:Regular'] h-[84px] justify-center leading-[0] relative shrink-0 text-[52px] text-[#dde3de] w-full"
-              data-node-id="1:242"
-              style={{ fontVariationSettings: '"opsz" 6' }}
-            >
-              <p className="leading-[32px]">Objectives and team</p>
-            </div>
             <div
               className="content-stretch flex gap-[95px] h-[349px] items-start relative shrink-0 w-full"
               data-node-id="1:243"
@@ -600,13 +593,6 @@ export default function CaseStudyMoonrider() {
                   </div>
                 </div>
               </div>
-            </div>
-            <div
-              className="[word-break:break-word] flex flex-col font-['Jaro:Regular'] h-[84px] justify-center leading-[0] relative shrink-0 text-[52px] text-[#dde3de] w-full"
-              data-node-id="1:255"
-              style={{ fontVariationSettings: '"opsz" 6' }}
-            >
-              <p className="leading-[32px]">Methods</p>
             </div>
           </div>
           <div
@@ -777,13 +763,6 @@ export default function CaseStudyMoonrider() {
             className="content-stretch flex flex-col gap-[32px] items-center relative shrink-0 w-full"
             data-node-id="1:270"
           >
-            <div
-              className="[word-break:break-word] flex flex-col font-['Jaro:Regular'] h-[84px] justify-center leading-[0] relative shrink-0 text-[52px] text-[#dde3de] w-[calc(100%-32px)]"
-              data-node-id="1:271"
-              style={{ fontVariationSettings: '"opsz" 6' }}
-            >
-              <p className="leading-[32px]">Insights</p>
-            </div>
             <div
               className="content-stretch flex flex-col items-center relative shrink-0 w-[calc(100%-32px)]"
               data-node-id="1:272"
@@ -1564,13 +1543,6 @@ export default function CaseStudyMoonrider() {
               positive impact on young wheelchair users when successfully introduced to the market.
               It got us 9/10.
             </p>
-            <div
-              className="[word-break:break-word] flex flex-col font-['Jaro:Regular'] h-[84px] justify-center leading-[0] min-w-full relative shrink-0 text-[52px] text-[#dde3de] w-[min-content]"
-              data-node-id="1:412"
-              style={{ fontVariationSettings: '"opsz" 6' }}
-            >
-              <p className="leading-[32px]">To improve</p>
-            </div>
             <div
               className="content-stretch flex flex-col h-[628px] items-start relative shrink-0 w-[calc(100%-28px)]"
               data-node-id="1:413"
