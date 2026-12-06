@@ -253,7 +253,7 @@ export default function CaseStudyMoonrider() {
           data-name="Container"
         >
           <div
-            className="border-[#e6e6e6] border-b border-solid content-stretch flex h-[66px] items-center justify-between pb-[14px] pt-[12px] px-[14px] relative shrink-0 w-full"
+            className="border-[#121212] border-b border-solid content-stretch flex h-[66px] items-center justify-between pb-[14px] pt-[12px] px-[14px] relative shrink-0 w-full"
             data-node-id="1:208"
             data-name="Container"
           >
@@ -284,7 +284,7 @@ export default function CaseStudyMoonrider() {
                 </div>
               </a>
               <a href="/play"
-                className="border border-[#e6e6e6] border-solid content-stretch flex flex-col items-start px-[11px] py-[4px] relative rounded-[4px] shrink-0"
+                className="border border-[#121212] border-solid content-stretch flex flex-col items-start px-[11px] py-[4px] relative rounded-[4px] shrink-0"
                 data-node-id="1:213"
                 data-name="Container"
               >
@@ -296,7 +296,7 @@ export default function CaseStudyMoonrider() {
                 </div>
               </a>
               <a href="/about"
-                className="border border-[#e6e6e6] border-solid content-stretch flex flex-col items-start px-[11px] py-[4px] relative rounded-[4px] shrink-0"
+                className="border border-[#121212] border-solid content-stretch flex flex-col items-start px-[11px] py-[4px] relative rounded-[4px] shrink-0"
                 data-node-id="1:215"
                 data-name="Container"
               >
@@ -308,7 +308,7 @@ export default function CaseStudyMoonrider() {
                 </div>
               </a>
               <a href="#contact"
-                className="border border-[#e6e6e6] border-solid content-stretch flex flex-col items-start px-[11px] py-[4px] relative rounded-[4px] shrink-0"
+                className="border border-[#121212] border-solid content-stretch flex flex-col items-start px-[11px] py-[4px] relative rounded-[4px] shrink-0"
                 data-node-id="1:217"
                 data-name="Container"
               >

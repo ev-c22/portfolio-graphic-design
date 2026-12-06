@@ -81,7 +81,7 @@ export default function CaseStudyTemplate({ name }: { name: string }) {
   return (
     <div className="min-h-screen bg-[#fff04e] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#0e0d0d] md:text-[24px] md:leading-[1.3]">
       <div className="mx-auto max-w-[1440px]">
-        <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:flex-row md:items-center md:justify-between">
+        <header className="flex flex-col gap-3 border-b border-[#121212] px-4 py-3 md:flex-row md:items-center md:justify-between">
           <a
             aria-label="Eva Caldas, back to home"
             className={`${jaro} text-[44px] leading-[1] text-black md:text-[52px]`}
@@ -93,13 +93,13 @@ export default function CaseStudyTemplate({ name }: { name: string }) {
             <a aria-current="page" className={`${navLink} border-[#121212] bg-[#121212] text-white`} href="/">
               Work
             </a>
-            <a className={`${navLink} border-[#e6e6e6]`} href="/play">
+            <a className={`${navLink} border-[#121212]`} href="/play">
               Play
             </a>
-            <a className={`${navLink} border-[#e6e6e6]`} href="/about">
+            <a className={`${navLink} border-[#121212]`} href="/about">
               About
             </a>
-            <a className={`${navLink} border-[#e6e6e6]`} href="#contact">
+            <a className={`${navLink} border-[#121212]`} href="#contact">
               Contact
             </a>
           </nav>
@@ -111,7 +111,7 @@ export default function CaseStudyTemplate({ name }: { name: string }) {
 
           {/* Overview */}
           <section className="flex flex-col gap-6 md:gap-10">
-            <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-[#e6e6e6] py-4 text-[15px] md:grid-cols-5 md:text-[24px]">
+            <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-[#121212] py-4 text-[15px] md:grid-cols-5 md:text-[24px]">
               {metaLabels.map((label) => (
                 <div key={label}>
                   <dt className="text-black/50">{label}</dt>

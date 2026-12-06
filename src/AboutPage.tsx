@@ -165,7 +165,7 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-[#fff04e] font-['Inter:Regular'] text-[#121212]">
       <div className="mx-auto max-w-[1440px]">
-        <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:flex-row md:items-center md:justify-between md:px-[14px]">
+        <header className="flex flex-col gap-3 border-b border-[#121212] px-4 py-3 md:flex-row md:items-center md:justify-between md:px-[14px]">
           <a
             aria-label="Eva Caldas, back to home"
             className={`${jaro} text-[44px] leading-[1] text-black md:text-[52px]`}
@@ -174,16 +174,16 @@ export default function AboutPage() {
             EVA&nbsp;&nbsp;CALDAS
           </a>
           <nav aria-label="Primary navigation" className="flex flex-wrap gap-1.5 text-[16px] md:text-[21px]">
-            <a className={`${navLink} border-[#e6e6e6]`} href="/">
+            <a className={`${navLink} border-[#121212]`} href="/">
               Work
             </a>
-            <a className={`${navLink} border-[#e6e6e6]`} href="/play">
+            <a className={`${navLink} border-[#121212]`} href="/play">
               Play
             </a>
             <a aria-current="page" className={`${navLink} border-[#121212] bg-[#121212] text-white`} href="/about">
               About
             </a>
-            <a className={`${navLink} border-[#e6e6e6]`} href="#contact">
+            <a className={`${navLink} border-[#121212]`} href="#contact">
               Contact
             </a>
           </nav>

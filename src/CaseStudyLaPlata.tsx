@@ -229,7 +229,7 @@ export default function CaseStudyLaPlata() {
   return (
     <div className="min-h-screen bg-[#fff04e] font-['Inter:Regular'] text-black">
       <div className="mx-auto max-w-[1440px] overflow-x-clip">
-        <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:h-[66px] md:flex-row md:items-center md:justify-between md:px-[14px] md:pb-[14px] md:pt-3">
+        <header className="flex flex-col gap-3 border-b border-[#121212] px-4 py-3 md:h-[66px] md:flex-row md:items-center md:justify-between md:px-[14px] md:pb-[14px] md:pt-3">
           <a
             aria-label="Eva Caldas, back to home"
             className={`${jaro} text-[44px] leading-[1] text-black md:text-[52px]`}
@@ -241,13 +241,13 @@ export default function CaseStudyLaPlata() {
             <a aria-current="page" className={`${navLink} border-[#121212] bg-[#121212] text-white`} href="/">
               Work
             </a>
-            <a className={`${navLink} border-[#e6e6e6]`} href="/play">
+            <a className={`${navLink} border-[#121212]`} href="/play">
               Play
             </a>
-            <a className={`${navLink} border-[#e6e6e6]`} href="/about">
+            <a className={`${navLink} border-[#121212]`} href="/about">
               About
             </a>
-            <a className={`${navLink} border-[#e6e6e6]`} href="#contact">
+            <a className={`${navLink} border-[#121212]`} href="#contact">
               Contact
             </a>
           </nav>
@@ -355,7 +355,7 @@ export default function CaseStudyLaPlata() {
             </p>
             <Crop
               alt="Persona 1: Turista, John, with motivations, frustrations and user flow"
-              className="w-full border border-[#b1b1b3] bg-[#f6f5fe] md:w-[896px] md:self-center"
+              className="w-full border border-[#121212] bg-[#f6f5fe] md:w-[896px] md:self-center"
               crop={crop("102.5%", "100%", "-1.98%", "0%")}
               ratio="896 / 1095"
               src={asset("8dced.png")}
@@ -378,7 +378,7 @@ export default function CaseStudyLaPlata() {
                       <div className="min-w-0" key={screen.alt} style={{ flex: `${screen.width} 1 0`, maxWidth: screen.width }}>
                         <Crop
                           alt={screen.alt}
-                          className="border border-[#b1b1b3]"
+                          className="border border-[#121212]"
                           crop={screen.crop}
                           ratio={screen.ratio}
                           src={asset("d35e7.png")}
@@ -429,7 +429,7 @@ export default function CaseStudyLaPlata() {
                 <figure className="flex w-full flex-col gap-4 md:w-[619px]">
                   <img
                     alt="La Plata desktop home page"
-                    className="aspect-[858/4096] w-full border border-[#b1b1b3] object-cover"
+                    className="aspect-[858/4096] w-full border border-[#121212] object-cover"
                     loading="lazy"
                     src={asset("0bfa1.png")}
                   />

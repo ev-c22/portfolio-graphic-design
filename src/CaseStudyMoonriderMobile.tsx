@@ -179,7 +179,7 @@ function BrandingLabel({ children }: { children: ReactNode }) {
 function CaseStudyMoonriderMobile() {
   return (
     <div className="moonrider-page min-h-screen bg-[#fff04e] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#0e0d0d]">
-      <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 pb-3 pt-3">
+      <header className="flex flex-col gap-3 border-b border-[#121212] px-4 pb-3 pt-3">
         <a
           aria-label="Eva Caldas, back to home"
           className={`${jaro} text-[44px] leading-[1] text-black`}
@@ -191,13 +191,13 @@ function CaseStudyMoonriderMobile() {
           <a aria-current="page" className="rounded border border-[#121212] bg-[#121212] px-2 py-0.5 text-white" href="/">
             Work
           </a>
-          <a className="rounded border border-[#e6e6e6] px-2 py-0.5" href="/play">
+          <a className="rounded border border-[#121212] px-2 py-0.5" href="/play">
             Play
           </a>
-          <a className="rounded border border-[#e6e6e6] px-2 py-0.5" href="/about">
+          <a className="rounded border border-[#121212] px-2 py-0.5" href="/about">
             About
           </a>
-          <a className="rounded border border-[#e6e6e6] px-2 py-0.5" href="#contact">
+          <a className="rounded border border-[#121212] px-2 py-0.5" href="#contact">
             Contact
           </a>
         </nav>
@@ -223,7 +223,7 @@ function CaseStudyMoonriderMobile() {
 
         {/* Overview */}
         <section className="flex flex-col gap-6">
-          <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-[#e6e6e6] py-4 text-[15px]">
+          <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-[#121212] py-4 text-[15px]">
             {meta.map(([label, value]) => (
               <div key={label}>
                 <dt className="text-black/50">{label}</dt>
@@ -274,7 +274,7 @@ function CaseStudyMoonriderMobile() {
             {researchBoards.map(({ file, alt, intro, title }) => (
               <Fragment key={file}>
                 {intro && <p className="pt-3">{intro}</p>}
-                <a className="relative block overflow-hidden rounded border border-[#e6e6e6] [container-type:inline-size]" href={asset(file)} target="_blank" rel="noreferrer">
+                <a className="relative block overflow-hidden rounded border border-[#121212] [container-type:inline-size]" href={asset(file)} target="_blank" rel="noreferrer">
                   <img alt={alt} className="w-full" src={asset(file)} />
                   {title && (
                     <p className="absolute left-[3.56cqw] top-[3.61cqw] font-['Sofia_Sans_Extra_Condensed:ExtraBold'] font-extrabold leading-none pointer-events-none text-[3.69cqw] text-black uppercase whitespace-nowrap">

@@ -126,7 +126,7 @@ export default function CaseStudySchoolJam() {
   return (
     <div className="min-h-screen bg-[#fff04e] font-['Inter:Regular'] text-black">
       <div className="mx-auto max-w-[1440px] overflow-x-clip">
-        <header className="flex flex-col gap-3 border-b border-[#e6e6e6] px-4 py-3 md:h-[66px] md:flex-row md:items-center md:justify-between md:px-[14px] md:pb-[14px] md:pt-3">
+        <header className="flex flex-col gap-3 border-b border-[#121212] px-4 py-3 md:h-[66px] md:flex-row md:items-center md:justify-between md:px-[14px] md:pb-[14px] md:pt-3">
           <a
             aria-label="Eva Caldas, back to home"
             className={`${jaro} text-[44px] leading-[1] text-black md:text-[52px]`}
@@ -138,13 +138,13 @@ export default function CaseStudySchoolJam() {
             <a aria-current="page" className={`${navLink} border-[#121212] bg-[#121212] text-white`} href="/">
               Work
             </a>
-            <a className={`${navLink} border-[#e6e6e6]`} href="/play">
+            <a className={`${navLink} border-[#121212]`} href="/play">
               Play
             </a>
-            <a className={`${navLink} border-[#e6e6e6]`} href="/about">
+            <a className={`${navLink} border-[#121212]`} href="/about">
               About
             </a>
-            <a className={`${navLink} border-[#e6e6e6]`} href="#contact">
+            <a className={`${navLink} border-[#121212]`} href="#contact">
               Contact
             </a>
           </nav>
