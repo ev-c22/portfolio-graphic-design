@@ -27,6 +27,20 @@ const routes: Record<string, () => React.JSX.Element> = {
           { src: "/assets/functional-skills/layout-english.webp", alt: "Functional Skills English Level 1 worksheet on use of tenses, two pages" },
         ],
       }}
+      insights={{
+        title: "Covers",
+        images: [
+          { src: "/assets/functional-skills/cover-maths.webp", alt: "Functional Skills Mathematics Entry Level 1 cover" },
+          { src: "/assets/functional-skills/cover-english.webp", alt: "Functional Skills English Level 1 and Level 2 specification cover" },
+        ],
+      }}
+      digitalAssets={{
+        title: "Digital Assets",
+        images: [
+          { src: "/assets/functional-skills/icon-english.webp", alt: "Functional Skills English app icon" },
+          { src: "/assets/functional-skills/icon-maths.webp", alt: "Functional Skills Mathematics app icon" },
+        ],
+      }}
       heroVideo={{
         src: "/assets/functional-skills/hero.mp4",
         background: "#d8ede6",

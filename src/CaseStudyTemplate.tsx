@@ -75,6 +75,17 @@ function Bullets({ items, ordered = false }: { items: string[]; ordered?: boolea
   );
 }
 
+// Images shown side by side, two per row.
+function ImagePair({ images }: { images: { src: string; alt: string }[] }) {
+  return (
+    <div className="grid grid-cols-2 gap-3 md:gap-4">
+      {images.map((image) => (
+        <img alt={image.alt} className="block w-full rounded" key={image.src} loading="lazy" src={image.src} />
+      ))}
+    </div>
+  );
+}
+
 const navLink = "rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 
 // Optional hero animation; the area around it is filled with its background colour.
@@ -89,11 +100,17 @@ export default function CaseStudyTemplate({
   heroVideo,
   showPhones = true,
   methods,
+  insights,
+  digitalAssets,
 }: {
   name: string;
   heroVideo?: HeroVideo;
   showPhones?: boolean;
   methods?: MethodsBlock;
+  // Replaces the Insights heading and adds its images in two columns.
+  insights?: MethodsBlock;
+  // Extra block after Insights: heading and images in two columns.
+  digitalAssets?: MethodsBlock;
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -206,12 +223,20 @@ export default function CaseStudyTemplate({
             )}
 
             <div className="flex flex-col gap-4">
-              <Subtitle>Insights</Subtitle>
+              <Subtitle>{insights?.title ?? "Insights"}</Subtitle>
               <div className="grid gap-6 md:grid-cols-2 md:gap-16">
                 <Bullets items={loremList(5)} />
                 <p className="font-['Inter:Medium'] font-medium">{LOREM}</p>
               </div>
+              {insights ? <ImagePair images={insights.images} /> : null}
             </div>
+
+            {digitalAssets ? (
+              <div className="flex flex-col gap-4">
+                <Subtitle>{digitalAssets.title}</Subtitle>
+                <ImagePair images={digitalAssets.images} />
+              </div>
+            ) : null}
 
             {showPhones ? (
               <Placeholder className="mx-auto aspect-[346/717] w-[72%] rounded-[44px] md:w-[346px] md:rounded-[60px]" kind="video" />
