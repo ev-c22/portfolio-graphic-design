@@ -22,6 +22,13 @@ const routes: Record<string, () => React.JSX.Element> = {
       showPhones={false}
       showFunctionalities={false}
       designFirst
+      meta={{
+        Industry: "Education",
+        "Project type": "Editorial",
+        Role: "Graphic Designer",
+        Organisation: "Pearson",
+        Location: "London",
+      }}
       briefing="I was briefed to create the look and feel for a new series of resources for teachers and students, for both print and digital use."
       brandingText="Style guidelines were created so external suppliers could fill in the final content confidently."
       branding={[

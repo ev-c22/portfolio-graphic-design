@@ -108,6 +108,7 @@ export default function CaseStudyTemplate({
   briefing,
   showFunctionalities = true,
   designFirst = false,
+  meta,
 }: {
   name: string;
   heroVideo?: HeroVideo;
@@ -129,6 +130,8 @@ export default function CaseStudyTemplate({
   showFunctionalities?: boolean;
   // true moves the DESIGN heading up, before the Page layout (methods) block.
   designFirst?: boolean;
+  // Values for the details row, keyed by label (Industry, Project type...).
+  meta?: Record<string, string>;
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -185,7 +188,7 @@ export default function CaseStudyTemplate({
               {metaLabels.map((label) => (
                 <div key={label}>
                   <dt className="text-[#dde3de]/60">{label}</dt>
-                  <dd className="font-[Arial,sans-serif] font-bold">Lorem ipsum</dd>
+                  <dd className="font-[Arial,sans-serif] font-bold">{meta?.[label] ?? "Lorem ipsum"}</dd>
                 </div>
               ))}
             </dl>
