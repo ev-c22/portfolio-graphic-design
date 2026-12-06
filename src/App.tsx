@@ -77,16 +77,19 @@ const projects: Project[] = [
     name: "High Life Magazine",
     discipline: "Graphic Design",
     background: "#e6e6e6",
+    href: "/high-life-magazine",
   },
   {
     name: "Mantra Lingua",
     discipline: "Graphic Design",
     background: "#e6e6e6",
+    href: "/mantra-lingua",
   },
   {
     name: "Other",
     discipline: "Graphic Design",
     background: "#e6e6e6",
+    href: "/other",
   },
 ];
 

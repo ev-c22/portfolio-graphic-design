@@ -21,6 +21,9 @@ const routes: Record<string, () => React.JSX.Element> = {
   "/pinpoint": () => <CaseStudyPinpoint />,
   "/mojuba": () => <CaseStudyMojuba />,
   "/dialogue": () => <CaseStudyTemplate name="Dialogue" />,
+  "/high-life-magazine": () => <CaseStudyTemplate name="High Life Magazine" />,
+  "/mantra-lingua": () => <CaseStudyTemplate name="Mantra Lingua" />,
+  "/other": () => <CaseStudyTemplate name="Other" />,
 };
 
 const path = window.location.pathname.replace(/\/+$/, "");
