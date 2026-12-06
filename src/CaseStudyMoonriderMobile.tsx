@@ -1,11 +1,6 @@
 import { Fragment, useEffect, useState, type ReactNode } from "react";
 import CaseStudyMoonrider, {
-  PhoneVideo,
-  PhoneVideoSequence,
   heroBackground,
-  onboardingClips,
-  videoAppNavigation,
-  videoOnboarding,
 } from "./CaseStudyMoonrider";
 import SiteFooter from "./SiteFooter";
 
@@ -206,19 +201,8 @@ function CaseStudyMoonriderMobile() {
       <main className="flex flex-col gap-14 px-4 pb-16 pt-4">
         {/* Hero */}
         <section aria-label="Moonrider app" className="flex flex-col gap-3">
-          <div className="overflow-hidden rounded" style={{ backgroundImage: heroBackground, backgroundSize: "cover" }}>
-            <img alt="Moonrider app on an iPhone" className="mx-auto w-[85%]" src={asset("18349.png")} />
+          <div className="aspect-[1412/634] overflow-hidden rounded" style={{ backgroundImage: heroBackground, backgroundSize: "cover" }}>
           </div>
-          <ScrollStrip>
-            {heroScreens.map((file, index) => (
-              <img
-                alt={`Moonrider onboarding screen ${index + 1}`}
-                className="w-[42%] shrink-0 snap-start rounded-[18px]"
-                key={file}
-                src={asset(file)}
-              />
-            ))}
-          </ScrollStrip>
         </section>
 
         {/* Overview */}
@@ -291,14 +275,6 @@ function CaseStudyMoonriderMobile() {
               There is a need to design and develop better apps and improve awareness and empathy towards wheelchair
               users.
             </p>
-            <PhoneVideoSequence
-              captionClassName="font-['Inter'] font-light text-[12px] text-center leading-tight"
-              className="mt-4 grid grid-cols-3 gap-3"
-              clips={onboardingClips}
-              figureClassName="gap-2"
-              src={videoOnboarding}
-              videoClassName="aspect-[346/717] w-full rounded-[18px]"
-            />
           </div>
 
           <div className="relative h-[90px] overflow-hidden opacity-80" aria-hidden="true">
@@ -315,44 +291,19 @@ function CaseStudyMoonriderMobile() {
           <SectionTitle>DESIGN</SectionTitle>
 
           <div className="flex flex-col gap-4">
-            <img alt="Apprenticeships digital resource icons" className="apprenticeships-real w-full" src="/assets/apprenticeships/digital-icons.jpg" />
-            <img alt="Electrotechnical Installation and Maintenance handbooks, 3D mock-up" className="apprenticeships-real w-full" src="/assets/apprenticeships/book-mockup.jpg" />
+            <img alt="Apprenticeships digital resource icons" className="apprenticeships-real w-full" src="/assets/apprenticeships/digital-icons.webp" />
+            <img alt="Electrotechnical Installation and Maintenance handbooks, 3D mock-up" className="apprenticeships-real w-full" src="/assets/apprenticeships/book-mockup.webp" />
             <img alt="Electrotechnical Book A intro screen" className="apprenticeships-real w-full" src="/assets/apprenticeships/intro-screen.jpg" />
-            <img alt="Apprenticeships handbook covers" className="apprenticeships-real w-full" src="/assets/apprenticeships/covers.jpg" />
+            <img alt="Apprenticeships handbook covers" className="apprenticeships-real w-full" src="/assets/apprenticeships/covers.webp" />
             <div className="grid grid-cols-2 gap-4">
-              <img alt="Adult Care handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-adult-care.jpg" />
-              <img alt="Electrotechnical handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-electrotechnical.jpg" />
+              <img alt="Adult Care handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-adult-care.webp" />
+              <img alt="Electrotechnical handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-electrotechnical.webp" />
             </div>
           </div>
 
           <div className="flex flex-col gap-4">
             <Subtitle>Functionalities</Subtitle>
             <Bullets items={functionalities} />
-            <ScrollStrip>
-              <img alt="Moonrider home screen" className="w-[62%] shrink-0 snap-start rounded-[20px]" src={asset("6fc2f.png")} />
-              <img alt="Moonrider venue list screen" className="w-[62%] shrink-0 snap-start rounded-[20px]" src={asset("cbb74.png")} />
-            </ScrollStrip>
-            <ScrollStrip>
-              {accessibilityCrops.map(({ ratio, height, top }, index) => (
-                <div
-                  className="relative w-[48%] shrink-0 snap-start overflow-hidden rounded-[16px]"
-                  key={index}
-                  style={{ aspectRatio: ratio }}
-                >
-                  <img
-                    alt={`Venue accessibility detail ${index + 1}`}
-                    className="absolute left-0 w-full max-w-none"
-                    src={asset("5b59d.png")}
-                    style={{ height, top }}
-                  />
-                </div>
-              ))}
-            </ScrollStrip>
-            <PhoneVideo
-              className="mx-auto mt-4 aspect-[346/717] w-[72%] rounded-[44px]"
-              label="Navigating the Moonrider app: favourites, plans and challenges"
-              src={videoAppNavigation}
-            />
           </div>
 
           <div className="flex flex-col gap-4">
@@ -453,16 +404,6 @@ function CaseStudyMoonriderMobile() {
           <div className="flex flex-col gap-4">
             <Bullets items={improvements} />
           </div>
-          <ScrollStrip>
-            {outcomeScreens.map((file, index) => (
-              <img
-                alt={`Moonrider final design screen ${index + 1}`}
-                className="w-[58%] shrink-0 snap-start rounded-[32px] border-[7px] border-[#1a1a1a]"
-                key={file}
-                src={asset(file)}
-              />
-            ))}
-          </ScrollStrip>
         </section>
       </main>
 
