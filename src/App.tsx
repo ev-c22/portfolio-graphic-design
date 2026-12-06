@@ -73,6 +73,21 @@ const projects: Project[] = [
     background: "#e6e6e6",
     href: "/dialogue",
   },
+  {
+    name: "High Life Magazine",
+    discipline: "Graphic Design",
+    background: "#e6e6e6",
+  },
+  {
+    name: "Mantra Lingua",
+    discipline: "Graphic Design",
+    background: "#e6e6e6",
+  },
+  {
+    name: "Other",
+    discipline: "Graphic Design",
+    background: "#e6e6e6",
+  },
 ];
 
 // Covers the whole card/row so any click opens the project page.
