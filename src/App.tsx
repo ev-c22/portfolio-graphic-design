@@ -23,7 +23,7 @@ const thumbs = (slug: string) => [1, 2, 3].map((n) => `/assets/thumbs/${slug}-${
 // Card images are the projects' hero images; each card shows a square crop of it.
 const projects: Project[] = [
   {
-    name: "Moonrider",
+    name: "Apprenticeships",
     discipline: "Product Design",
     image: "/assets/cards/moonrider-hero.jpg",
     imageClass: "project-image--cover",
@@ -41,7 +41,7 @@ const projects: Project[] = [
     href: "/school-jam",
   },
   {
-    name: "La Plata",
+    name: "Functional Skills",
     discipline: "Product Design",
     image: "/assets/cards/la-plata-hero.jpg",
     imageClass: "project-image--cover",
@@ -68,7 +68,7 @@ const projects: Project[] = [
     href: "/mojuba",
   },
   {
-    name: "COMING SOON",
+    name: "Dialogue",
     discipline: "Product Design",
     background: "#e6e6e6",
   },
