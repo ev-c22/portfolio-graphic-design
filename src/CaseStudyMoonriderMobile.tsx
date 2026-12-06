@@ -36,7 +36,7 @@ const sofia = "font-['Sofia_Sans_Extra_Condensed:Medium'] uppercase";
 const heroScreens = ["12f74.png", "32e3f.png", "d64c7.png", "6ee1d.png"];
 
 const meta = [
-  ["Industry", "Accesibility"],
+  ["Industry", "Accessibility"],
   ["Project type", "App"],
   ["Role", "UX/UI Designer"],
   ["Organisation", "ELISAVA (University project)"],
@@ -313,6 +313,17 @@ function CaseStudyMoonriderMobile() {
         {/* Design */}
         <section className="flex flex-col gap-8">
           <SectionTitle>DESIGN</SectionTitle>
+
+          <div className="flex flex-col gap-4">
+            <img alt="Apprenticeships digital resource icons" className="apprenticeships-real w-full" src="/assets/apprenticeships/digital-icons.jpg" />
+            <img alt="Electrotechnical Installation and Maintenance handbooks, 3D mock-up" className="apprenticeships-real w-full" src="/assets/apprenticeships/book-mockup.jpg" />
+            <img alt="Electrotechnical Book A intro screen" className="apprenticeships-real w-full" src="/assets/apprenticeships/intro-screen.jpg" />
+            <img alt="Apprenticeships handbook covers" className="apprenticeships-real w-full" src="/assets/apprenticeships/covers.jpg" />
+            <div className="grid grid-cols-2 gap-4">
+              <img alt="Adult Care handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-adult-care.jpg" />
+              <img alt="Electrotechnical handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-electrotechnical.jpg" />
+            </div>
+          </div>
 
           <div className="flex flex-col gap-4">
             <Subtitle>Functionalities</Subtitle>
