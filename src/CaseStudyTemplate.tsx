@@ -112,13 +112,14 @@ export default function CaseStudyTemplate({ name, heroVideo }: { name: string; h
           {/* Hero */}
           {heroVideo ? (
             <div
-              className="flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded md:aspect-auto md:h-[634px]"
+              className="flex aspect-video w-full items-center justify-center overflow-hidden rounded md:aspect-auto md:h-[634px]"
               style={{ backgroundColor: heroVideo.background }}
             >
+              {/* Slightly enlarged so the thin dark lines at the video's top and bottom edges are cropped off. */}
               <video
                 aria-label={heroVideo.label}
                 autoPlay
-                className="size-full object-contain"
+                className="size-full scale-[1.016] object-contain"
                 loop
                 muted
                 playsInline

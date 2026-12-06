@@ -21,7 +21,7 @@ const routes: Record<string, () => React.JSX.Element> = {
     <CaseStudyTemplate
       heroVideo={{
         src: "/assets/functional-skills/hero.mp4",
-        background: "#d8ede6",
+        background: "#d2eae2",
         label: "Pearson Edexcel Functional Skills title animation",
       }}
       name="Functional Skills"
