@@ -20,6 +20,7 @@ const routes: Record<string, () => React.JSX.Element> = {
   "/functional-skills": () => (
     <CaseStudyTemplate
       showPhones={false}
+      intro="Functional Skills are a series of learning resources aimed at adults who were not able to get adequate Maths and English skills during their school years."
       methods={{
         title: "Page layout",
         images: [

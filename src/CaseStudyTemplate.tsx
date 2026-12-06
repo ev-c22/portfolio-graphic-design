@@ -102,6 +102,7 @@ export default function CaseStudyTemplate({
   methods,
   insights,
   digitalAssets,
+  intro,
 }: {
   name: string;
   heroVideo?: HeroVideo;
@@ -111,6 +112,8 @@ export default function CaseStudyTemplate({
   insights?: MethodsBlock;
   // Extra block after Insights: heading and images in two columns.
   digitalAssets?: MethodsBlock;
+  // Intro paragraph next to the project title.
+  intro?: string;
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -173,7 +176,7 @@ export default function CaseStudyTemplate({
             </dl>
             <div className="flex flex-col gap-6 md:flex-row md:justify-between">
               <h1 className={`${jaro} text-[56px] uppercase leading-[0.9] text-[#dde3de] md:text-[96px]`}>{name}</h1>
-              <p className="text-[19px] leading-[1.4] md:max-w-[620px] md:text-[24px]">{LOREM_LONG}</p>
+              <p className="text-[19px] leading-[1.4] md:max-w-[620px] md:text-[24px]">{intro ?? LOREM_LONG}</p>
             </div>
           </section>
 
