@@ -92,7 +92,7 @@ const navLink = "rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 type HeroVideo = { src: string; background: string; label: string };
 
 // Optional replacement for the second Briefing block: its own heading and full-width images.
-type MethodsBlock = { title: string; images: { src: string; alt: string }[] };
+type MethodsBlock = { title: string; images: { src: string; alt: string }[]; text?: string };
 
 // showPhones: false drops the phone-screen placeholders (for projects that are not apps).
 export default function CaseStudyTemplate({
@@ -107,6 +107,7 @@ export default function CaseStudyTemplate({
   brandingText,
   briefing,
   showFunctionalities = true,
+  designFirst = false,
 }: {
   name: string;
   heroVideo?: HeroVideo;
@@ -126,6 +127,8 @@ export default function CaseStudyTemplate({
   briefing?: string;
   // false removes the Functionalities heading and its list.
   showFunctionalities?: boolean;
+  // true moves the DESIGN heading up, before the Page layout (methods) block.
+  designFirst?: boolean;
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -215,6 +218,12 @@ export default function CaseStudyTemplate({
               </div>
             )}
 
+            {designFirst ? (
+              <div className="mt-4 md:mt-10">
+                <SectionTitle>DESIGN</SectionTitle>
+              </div>
+            ) : null}
+
             <div className="flex flex-col gap-4">
               <Subtitle>{methods?.title ?? "Methods"}</Subtitle>
               <div className="grid gap-4 md:grid-cols-2 md:gap-16">
@@ -243,10 +252,14 @@ export default function CaseStudyTemplate({
 
             <div className="flex flex-col gap-4">
               <Subtitle>{insights?.title ?? "Insights"}</Subtitle>
-              <div className="grid gap-6 md:grid-cols-2 md:gap-16">
-                <Bullets items={loremList(5)} />
-                <p className="font-['Inter:Medium'] font-medium">{LOREM}</p>
-              </div>
+              {insights?.text ? (
+                <p className="md:max-w-[700px]">{insights.text}</p>
+              ) : (
+                <div className="grid gap-6 md:grid-cols-2 md:gap-16">
+                  <Bullets items={loremList(5)} />
+                  <p className="font-['Inter:Medium'] font-medium">{LOREM}</p>
+                </div>
+              )}
               {insights ? <ImagePair images={insights.images} /> : null}
             </div>
 
@@ -264,7 +277,7 @@ export default function CaseStudyTemplate({
 
           {/* Design */}
           <section className="flex flex-col gap-10">
-            <SectionTitle>DESIGN</SectionTitle>
+            {designFirst ? null : <SectionTitle>DESIGN</SectionTitle>}
 
             {showFunctionalities ? (
               <div className="flex flex-col gap-4">

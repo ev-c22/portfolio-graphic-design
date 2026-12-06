@@ -21,6 +21,7 @@ const routes: Record<string, () => React.JSX.Element> = {
     <CaseStudyTemplate
       showPhones={false}
       showFunctionalities={false}
+      designFirst
       briefing="I was briefed to create the look and feel for a new series of resources for teachers and students, for both print and digital use. A key requirement was to present the information in manageable sections and to include graphic elements that would help prevent student frustration."
       brandingText="Style guidelines were created so external suppliers could fill in the final content confidently."
       branding={[
@@ -37,6 +38,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       }}
       insights={{
         title: "Covers",
+        text: "Two subjects (English and Maths), 2 levels and 2 types of resources (Specifications and Sample Assessment Materials) to start with. I designed the look and feel and several templates, but the illustrations with the head were supplied by an external illustrator.",
         images: [
           { src: "/assets/functional-skills/cover-maths.webp", alt: "Functional Skills Mathematics Entry Level 1 cover" },
           { src: "/assets/functional-skills/cover-english.webp", alt: "Functional Skills English Level 1 and Level 2 specification cover" },
