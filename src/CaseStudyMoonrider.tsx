@@ -463,7 +463,7 @@ export default function CaseStudyMoonrider() {
               data-node-id="1:237"
               style={{ fontVariationSettings: '"opsz" 6' }}
             >
-              <p className="leading-[32px]">MOONRIDER</p>
+              <p className="leading-[32px]">APPRENTICESHIPS</p>
             </div>
             <div
               className="flex flex-col font-['Inter:Medium'] font-medium justify-center not-italic relative shrink-0 text-[#0e0d0d] text-[27px] text-justify tracking-[-0.53px] w-[454px]"
