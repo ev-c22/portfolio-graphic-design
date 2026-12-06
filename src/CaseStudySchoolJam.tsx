@@ -222,7 +222,7 @@ export default function CaseStudySchoolJam() {
 
           {/* Research */}
           <section className="mt-6 flex flex-col">
-            <SectionTitle>RESEARCH</SectionTitle>
+            <SectionTitle>BRIEFING</SectionTitle>
             <div className={`${bodyText} flex flex-col gap-4 px-4`}>
               <Subtitle>My Role</Subtitle>
               <div className="flex flex-col gap-6 md:grid md:grid-cols-[697fr_616fr] md:gap-[95px] md:pb-[31px]">
@@ -383,7 +383,7 @@ export default function CaseStudySchoolJam() {
 
           {/* Outcomes */}
           <section className="flex flex-col pb-16 md:pb-8">
-            <SectionTitle>OUTCOMES &amp; LEARNINGS</SectionTitle>
+            <SectionTitle>FINAL REFLECTIONS</SectionTitle>
             <div className={`${bodyText} flex flex-col gap-6 px-4 md:flex-row md:gap-[100px]`}>
               <p className="md:w-[604px]">
                 School Jam launched on iOS in 2019. Seven years on, it is still part of Pearson’s primary maths offer, sold

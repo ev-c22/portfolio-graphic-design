@@ -80,7 +80,16 @@ const navLink = "rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 // Optional hero animation; the area around it is filled with its background colour.
 type HeroVideo = { src: string; background: string; label: string };
 
-export default function CaseStudyTemplate({ name, heroVideo }: { name: string; heroVideo?: HeroVideo }) {
+// showPhones: false drops the phone-screen placeholders (for projects that are not apps).
+export default function CaseStudyTemplate({
+  name,
+  heroVideo,
+  showPhones = true,
+}: {
+  name: string;
+  heroVideo?: HeroVideo;
+  showPhones?: boolean;
+}) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
       <div className="mx-auto max-w-[1440px]">
@@ -148,7 +157,7 @@ export default function CaseStudyTemplate({ name, heroVideo }: { name: string; h
 
           {/* Research */}
           <section className="flex flex-col gap-10">
-            <SectionTitle>RESEARCH</SectionTitle>
+            <SectionTitle>BRIEFING</SectionTitle>
 
             <div className="flex flex-col gap-4">
               <Subtitle>Objectives and team</Subtitle>
@@ -191,7 +200,9 @@ export default function CaseStudyTemplate({ name, heroVideo }: { name: string; h
               </div>
             </div>
 
-            <Placeholder className="mx-auto aspect-[346/717] w-[72%] rounded-[44px] md:w-[346px] md:rounded-[60px]" kind="video" />
+            {showPhones ? (
+              <Placeholder className="mx-auto aspect-[346/717] w-[72%] rounded-[44px] md:w-[346px] md:rounded-[60px]" kind="video" />
+            ) : null}
           </section>
 
           {/* Design */}
@@ -202,19 +213,25 @@ export default function CaseStudyTemplate({ name, heroVideo }: { name: string; h
               <Subtitle>Functionalities</Subtitle>
               <div className="grid gap-6 md:grid-cols-2 md:gap-16">
                 <Bullets items={loremList(5)} />
-                <div className="grid grid-cols-2 gap-3 md:gap-4">
-                  <Placeholder className="aspect-[9/19] w-full rounded-[20px]" />
-                  <Placeholder className="aspect-[9/19] w-full rounded-[20px]" />
+                {showPhones ? (
+                  <div className="grid grid-cols-2 gap-3 md:gap-4">
+                    <Placeholder className="aspect-[9/19] w-full rounded-[20px]" />
+                    <Placeholder className="aspect-[9/19] w-full rounded-[20px]" />
+                  </div>
+                ) : null}
+              </div>
+              {showPhones ? (
+                <div className="grid grid-cols-2 gap-3 md:grid-cols-5 md:gap-4">
+                  {[0, 1, 2, 3, 4].map((index) => (
+                    <Placeholder className="aspect-[1/2] w-full rounded-[16px]" key={index} />
+                  ))}
                 </div>
-              </div>
-              <div className="grid grid-cols-2 gap-3 md:grid-cols-5 md:gap-4">
-                {[0, 1, 2, 3, 4].map((index) => (
-                  <Placeholder className="aspect-[1/2] w-full rounded-[16px]" key={index} />
-                ))}
-              </div>
+              ) : null}
             </div>
 
-            <Placeholder className="mx-auto aspect-[346/717] w-[72%] rounded-[44px] md:w-[346px] md:rounded-[60px]" kind="video" />
+            {showPhones ? (
+              <Placeholder className="mx-auto aspect-[346/717] w-[72%] rounded-[44px] md:w-[346px] md:rounded-[60px]" kind="video" />
+            ) : null}
 
             <div className="flex flex-col gap-4">
               <Subtitle>Branding</Subtitle>
@@ -238,16 +255,18 @@ export default function CaseStudyTemplate({ name, heroVideo }: { name: string; h
 
           {/* Outcomes */}
           <section className="flex flex-col gap-10">
-            <SectionTitle>OUTCOMES &amp; LEARNINGS</SectionTitle>
+            <SectionTitle>FINAL REFLECTIONS</SectionTitle>
             <div className="flex flex-col gap-4">
               <Subtitle>To improve</Subtitle>
               <div className="grid gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] md:gap-16">
                 <Bullets items={loremList(8)} />
-                <div className="grid grid-cols-3 gap-3 md:gap-6">
-                  {[0, 1, 2].map((index) => (
-                    <Placeholder className="aspect-[256/564] w-full rounded-[24px] md:rounded-[40px]" key={index} />
-                  ))}
-                </div>
+                {showPhones ? (
+                  <div className="grid grid-cols-3 gap-3 md:gap-6">
+                    {[0, 1, 2].map((index) => (
+                      <Placeholder className="aspect-[256/564] w-full rounded-[24px] md:rounded-[40px]" key={index} />
+                    ))}
+                  </div>
+                ) : null}
               </div>
             </div>
           </section>

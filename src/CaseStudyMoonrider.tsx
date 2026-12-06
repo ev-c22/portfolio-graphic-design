@@ -482,7 +482,7 @@ export default function CaseStudyMoonrider() {
               data-node-id="1:240"
               style={{ fontVariationSettings: '"opsz" 6' }}
             >
-              <p className="leading-[32px]">RESEARCH</p>
+              <p className="leading-[32px]">BRIEFING</p>
             </div>
           </div>
           <div
@@ -1552,7 +1552,7 @@ export default function CaseStudyMoonrider() {
               data-node-id="1:410"
               style={{ fontVariationSettings: '"opsz" 6' }}
             >
-              <p className="leading-[32px]">{`OUTCOMES & LEARNINGS`}</p>
+              <p className="leading-[32px]">{`FINAL REFLECTIONS`}</p>
             </div>
           </div>
           <div

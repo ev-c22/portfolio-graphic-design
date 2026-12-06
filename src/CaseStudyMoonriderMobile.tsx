@@ -240,7 +240,7 @@ function CaseStudyMoonriderMobile() {
 
         {/* Research */}
         <section className="flex flex-col gap-8">
-          <SectionTitle>RESEARCH</SectionTitle>
+          <SectionTitle>BRIEFING</SectionTitle>
 
           <div className="flex flex-col gap-4">
             <Subtitle>Objectives and team</Subtitle>
@@ -437,7 +437,7 @@ function CaseStudyMoonriderMobile() {
 
         {/* Outcomes */}
         <section className="flex flex-col gap-8">
-          <SectionTitle>OUTCOMES &amp; LEARNINGS</SectionTitle>
+          <SectionTitle>FINAL REFLECTIONS</SectionTitle>
           <p>
             It was a well received project in the class that the teachers believed could have a positive impact on
             young wheelchair users when successfully introduced to the market. It got us 9/10.

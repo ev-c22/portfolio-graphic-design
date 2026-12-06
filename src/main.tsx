@@ -19,6 +19,7 @@ const routes: Record<string, () => React.JSX.Element> = {
   "/school-jam": () => <CaseStudySchoolJam />,
   "/functional-skills": () => (
     <CaseStudyTemplate
+      showPhones={false}
       heroVideo={{
         src: "/assets/functional-skills/hero.mp4",
         background: "#d8ede6",
