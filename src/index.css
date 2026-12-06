@@ -598,7 +598,7 @@ footer {
 
 /* Apprenticeships (built on the Moonrider page): every image and video is
    shown as a grey placeholder of the same size until the real ones are added. */
-.moonrider-page img,
+.moonrider-page img:not(.apprenticeships-real),
 .moonrider-page video {
   background: #e6e6e6;
   object-position: -99999px 99999px;
