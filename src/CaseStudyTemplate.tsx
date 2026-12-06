@@ -80,15 +80,20 @@ const navLink = "rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 // Optional hero animation; the area around it is filled with its background colour.
 type HeroVideo = { src: string; background: string; label: string };
 
+// Optional replacement for the second Briefing block: its own heading and full-width images.
+type MethodsBlock = { title: string; images: { src: string; alt: string }[] };
+
 // showPhones: false drops the phone-screen placeholders (for projects that are not apps).
 export default function CaseStudyTemplate({
   name,
   heroVideo,
   showPhones = true,
+  methods,
 }: {
   name: string;
   heroVideo?: HeroVideo;
   showPhones?: boolean;
+  methods?: MethodsBlock;
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -175,22 +180,30 @@ export default function CaseStudyTemplate({
             </div>
 
             <div className="flex flex-col gap-4">
-              <Subtitle>Methods</Subtitle>
+              <Subtitle>{methods?.title ?? "Methods"}</Subtitle>
               <div className="grid gap-4 md:grid-cols-2 md:gap-16">
                 <Bullets items={loremList(2)} />
                 <Bullets items={loremList(4).slice(2)} />
               </div>
             </div>
 
-            <div className="flex flex-col gap-3 md:gap-4">
-              {[0, 1, 2].map((index) => (
-                <Placeholder className="aspect-[16/9] w-full" key={index} />
-              ))}
-              <div className="grid gap-3 md:grid-cols-2 md:gap-4">
-                <Placeholder className="aspect-[4/3] w-full" />
-                <Placeholder className="aspect-[4/3] w-full" />
+            {methods ? (
+              <div className="flex flex-col gap-3 md:gap-4">
+                {methods.images.map((image) => (
+                  <img alt={image.alt} className="block w-full rounded" key={image.src} loading="lazy" src={image.src} />
+                ))}
               </div>
-            </div>
+            ) : (
+              <div className="flex flex-col gap-3 md:gap-4">
+                {[0, 1, 2].map((index) => (
+                  <Placeholder className="aspect-[16/9] w-full" key={index} />
+                ))}
+                <div className="grid gap-3 md:grid-cols-2 md:gap-4">
+                  <Placeholder className="aspect-[4/3] w-full" />
+                  <Placeholder className="aspect-[4/3] w-full" />
+                </div>
+              </div>
+            )}
 
             <div className="flex flex-col gap-4">
               <Subtitle>Insights</Subtitle>

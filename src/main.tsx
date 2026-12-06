@@ -20,6 +20,13 @@ const routes: Record<string, () => React.JSX.Element> = {
   "/functional-skills": () => (
     <CaseStudyTemplate
       showPhones={false}
+      methods={{
+        title: "Page layout",
+        images: [
+          { src: "/assets/functional-skills/layout-maths.webp", alt: "Functional Skills Maths Level 1 worksheet on calculating squares, two pages" },
+          { src: "/assets/functional-skills/layout-english.webp", alt: "Functional Skills English Level 1 worksheet on use of tenses, two pages" },
+        ],
+      }}
       heroVideo={{
         src: "/assets/functional-skills/hero.mp4",
         background: "#d8ede6",
