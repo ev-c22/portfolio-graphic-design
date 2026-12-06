@@ -77,7 +77,10 @@ function Bullets({ items, ordered = false }: { items: string[]; ordered?: boolea
 
 const navLink = "rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 
-export default function CaseStudyTemplate({ name }: { name: string }) {
+// Optional hero animation; the area around it is filled with its background colour.
+type HeroVideo = { src: string; background: string; label: string };
+
+export default function CaseStudyTemplate({ name, heroVideo }: { name: string; heroVideo?: HeroVideo }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
       <div className="mx-auto max-w-[1440px]">
@@ -107,7 +110,24 @@ export default function CaseStudyTemplate({ name }: { name: string }) {
 
         <main className="flex flex-col gap-14 px-4 pb-16 pt-4 md:gap-20">
           {/* Hero */}
-          <Placeholder className="aspect-[4/3] w-full md:aspect-auto md:h-[634px]" />
+          {heroVideo ? (
+            <div
+              className="flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded md:aspect-auto md:h-[634px]"
+              style={{ backgroundColor: heroVideo.background }}
+            >
+              <video
+                aria-label={heroVideo.label}
+                autoPlay
+                className="size-full object-contain"
+                loop
+                muted
+                playsInline
+                src={heroVideo.src}
+              />
+            </div>
+          ) : (
+            <Placeholder className="aspect-[4/3] w-full md:aspect-auto md:h-[634px]" />
+          )}
 
           {/* Overview */}
           <section className="flex flex-col gap-6 md:gap-10">

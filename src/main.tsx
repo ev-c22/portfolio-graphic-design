@@ -17,7 +17,16 @@ const routes: Record<string, () => React.JSX.Element> = {
   "/play": () => <PlayPage />,
   "/apprenticeships": () => <MoonriderPage />,
   "/school-jam": () => <CaseStudySchoolJam />,
-  "/functional-skills": () => <CaseStudyTemplate name="Functional Skills" />,
+  "/functional-skills": () => (
+    <CaseStudyTemplate
+      heroVideo={{
+        src: "/assets/functional-skills/hero.mp4",
+        background: "#d8ede6",
+        label: "Pearson Edexcel Functional Skills title animation",
+      }}
+      name="Functional Skills"
+    />
+  ),
   "/pinpoint": () => <CaseStudyPinpoint />,
   "/mojuba": () => <CaseStudyMojuba />,
   "/dialogue": () => <CaseStudyTemplate name="Dialogue" />,
