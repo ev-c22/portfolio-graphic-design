@@ -103,6 +103,7 @@ export default function CaseStudyTemplate({
   insights,
   digitalAssets,
   intro,
+  branding,
 }: {
   name: string;
   heroVideo?: HeroVideo;
@@ -114,6 +115,8 @@ export default function CaseStudyTemplate({
   digitalAssets?: MethodsBlock;
   // Intro paragraph next to the project title.
   intro?: string;
+  // Full-width images that replace the Branding placeholders.
+  branding?: { src: string; alt: string }[];
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -277,20 +280,28 @@ export default function CaseStudyTemplate({
             <div className="flex flex-col gap-4">
               <Subtitle>Branding</Subtitle>
               <p className="md:max-w-[700px]">{LOREM}</p>
-              <div className="grid gap-3 md:grid-cols-3 md:gap-4">
-                {[
-                  ["Tipografía", "aspect-[4/3]"],
-                  ["Ilustración", "aspect-[4/3]"],
-                  ["Colores", "aspect-[4/3]"],
-                ].map(([label, ratio]) => (
-                  <div className="flex flex-col gap-2" key={label}>
-                    <p className="font-['Sofia_Sans_Extra_Condensed:Medium'] text-[28px] uppercase leading-[1] md:text-[40px]">
-                      {label}
-                    </p>
-                    <Placeholder className={`${ratio} w-full`} />
-                  </div>
-                ))}
-              </div>
+              {branding ? (
+                <div className="flex flex-col gap-3 md:gap-4">
+                  {branding.map((image) => (
+                    <img alt={image.alt} className="block w-full rounded" key={image.src} loading="lazy" src={image.src} />
+                  ))}
+                </div>
+              ) : (
+                <div className="grid gap-3 md:grid-cols-3 md:gap-4">
+                  {[
+                    ["Tipografía", "aspect-[4/3]"],
+                    ["Ilustración", "aspect-[4/3]"],
+                    ["Colores", "aspect-[4/3]"],
+                  ].map(([label, ratio]) => (
+                    <div className="flex flex-col gap-2" key={label}>
+                      <p className="font-['Sofia_Sans_Extra_Condensed:Medium'] text-[28px] uppercase leading-[1] md:text-[40px]">
+                        {label}
+                      </p>
+                      <Placeholder className={`${ratio} w-full`} />
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
           </section>
 

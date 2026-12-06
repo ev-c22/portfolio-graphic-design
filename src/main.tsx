@@ -20,6 +20,10 @@ const routes: Record<string, () => React.JSX.Element> = {
   "/functional-skills": () => (
     <CaseStudyTemplate
       showPhones={false}
+      branding={[
+        { src: "/assets/functional-skills/style-guide-1.webp", alt: "Functional Skills style guide: fonts, paragraph styles, tables, boxes and sticky notes" },
+        { src: "/assets/functional-skills/style-guide-2.webp", alt: "Functional Skills style guide: circle text, rate yourself, progress icons, other icons and colours" },
+      ]}
       intro="Functional Skills are a series of learning resources aimed at adults who were not able to get adequate Maths and English skills during their school years."
       methods={{
         title: "Page layout",
