@@ -149,7 +149,15 @@ function ProjectRow({ project }: { project: Project }) {
                   alt={index === 0 ? `${project.name} project` : ""}
                   loading="lazy"
                   src={image}
-                  style={index === 0 && project.imagePosition ? { objectPosition: project.imagePosition } : undefined}
+                  style={
+                    index === 0
+                      ? {
+                          objectPosition: project.imagePosition,
+                          // Wide covers shown whole on the card are shown whole here too.
+                          objectFit: project.imageClass === "project-image--contain" ? "contain" : undefined,
+                        }
+                      : undefined
+                  }
                 />
               ) : null}
             </div>
