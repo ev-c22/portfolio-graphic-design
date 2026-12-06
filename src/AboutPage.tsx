@@ -41,7 +41,7 @@ const tiles: Tile[] = [
       { file: "rabo-de-peixe-3.jpg", style: { objectPosition: "37% 50%" } },
     ],
   },
-  { desktop: "" },
+  { desktop: "", color: "#8c93a8" },
   {
     desktop: "",
     mobile: "",
@@ -68,7 +68,7 @@ const tiles: Tile[] = [
       { file: "rio-de-janeiro-3.jpg", style: { objectPosition: "43% 50%" } },
     ],
   },
-  { desktop: "", color: "#121212" },
+  { desktop: "", color: "#8c93a8" },
   {
     desktop: "",
     mobile: "",
