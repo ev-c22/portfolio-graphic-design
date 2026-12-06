@@ -22,7 +22,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       showPhones={false}
       showFunctionalities={false}
       designFirst
-      briefing="I was briefed to create the look and feel for a new series of resources for teachers and students, for both print and digital use. A key requirement was to present the information in manageable sections and to include graphic elements that would help prevent student frustration."
+      briefing="I was briefed to create the look and feel for a new series of resources for teachers and students, for both print and digital use."
       brandingText="Style guidelines were created so external suppliers could fill in the final content confidently."
       branding={[
         { src: "/assets/functional-skills/style-guide-1.webp", alt: "Functional Skills style guide: fonts, paragraph styles, tables, boxes and sticky notes" },
@@ -31,6 +31,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       intro="Functional Skills are a series of learning resources aimed at adults who were not able to get adequate Maths and English skills during their school years."
       methods={{
         title: "Page layout",
+        text: "A key requirement was to present the information in manageable sections and to include graphic elements that would help prevent student frustration.",
         images: [
           { src: "/assets/functional-skills/layout-maths.webp", alt: "Functional Skills Maths Level 1 worksheet on calculating squares, two pages" },
           { src: "/assets/functional-skills/layout-english.webp", alt: "Functional Skills English Level 1 worksheet on use of tenses, two pages" },

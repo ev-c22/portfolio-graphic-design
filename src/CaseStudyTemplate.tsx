@@ -226,10 +226,14 @@ export default function CaseStudyTemplate({
 
             <div className="flex flex-col gap-4">
               <Subtitle>{methods?.title ?? "Methods"}</Subtitle>
-              <div className="grid gap-4 md:grid-cols-2 md:gap-16">
-                <Bullets items={loremList(2)} />
-                <Bullets items={loremList(4).slice(2)} />
-              </div>
+              {methods?.text ? (
+                <p className="md:max-w-[700px]">{methods.text}</p>
+              ) : (
+                <div className="grid gap-4 md:grid-cols-2 md:gap-16">
+                  <Bullets items={loremList(2)} />
+                  <Bullets items={loremList(4).slice(2)} />
+                </div>
+              )}
             </div>
 
             {methods ? (
