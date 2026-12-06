@@ -154,30 +154,30 @@ export default function CaseStudyPinpoint() {
         </header>
 
         <main className="flex flex-col">
-          {/* Hero: teal panel with the tablet mock-up and two characters. */}
+          {/* Hero: teal panel with the Marketing Style Guide mock-up between the two characters. */}
           <div
             className="relative mx-4 mt-4 aspect-[1412/634] overflow-hidden rounded bg-[#2c4d56] md:mx-[14px] md:mt-[14px]"
             style={{ backgroundImage: heroBackground, backgroundSize: "100% 100%" }}
           >
-            <div className="absolute overflow-hidden" style={{ left: "32.58%", top: "0.79%", width: "36.26%", height: "92.59%" }}>
-              <img
-                alt="Pinpoint app on a tablet"
-                className="absolute max-w-none"
-                src={asset("0ef50.png")}
-                style={crop("249.84%", "110.75%", "-28.44%", "0%")}
-              />
-            </div>
+            <Crop
+              alt="Pinpoint Marketing Style Guide brochure"
+              className="!absolute"
+              crop={crop("169.41%", "213.05%", "-34.17%", "-50.02%")}
+              ratio="754 / 450"
+              src={asset("1f504.png")}
+              style={{ left: "25%", top: "16.8%", width: "50%" }}
+            />
             <img
               alt=""
               className="absolute object-cover"
               src={asset("5c927.png")}
-              style={{ left: "61.47%", top: "50.16%", width: "16.08%", height: "31.55%" }}
+              style={{ left: "80.5%", top: "50.16%", width: "16.08%", height: "31.55%" }}
             />
             <img
               alt=""
               className="absolute object-cover"
               src={asset("3ec05.png")}
-              style={{ left: "14.24%", top: "50.16%", width: "16.08%", height: "31.55%" }}
+              style={{ left: "3.5%", top: "50.16%", width: "16.08%", height: "31.55%" }}
             />
           </div>
 
@@ -212,14 +212,6 @@ export default function CaseStudyPinpoint() {
               resources for teachers, starting with two subjects, English and Maths.
             </p>
           </section>
-
-          <Crop
-            alt="Pinpoint teacher resource book cover"
-            className="mx-auto mt-8 w-[calc(100%-32px)] md:w-[754px]"
-            crop={crop("169.41%", "213.05%", "-34.17%", "-50.02%")}
-            ratio="754 / 450"
-            src={asset("1f504.png")}
-          />
 
           {/* Branding */}
           <section className="flex flex-col">
@@ -313,6 +305,14 @@ export default function CaseStudyPinpoint() {
             </p>
             {/* Five screen recordings of the prototype, cut from one walkthrough video. */}
             <AppVideos />
+            {/* The app on a phone, moved here from the hero. */}
+            <Crop
+              alt="Pinpoint app on a phone"
+              className="mx-auto mt-6 w-[80%] max-w-[512px] md:mt-10"
+              crop={crop("249.84%", "110.75%", "-28.44%", "0%")}
+              ratio="512 / 587"
+              src={asset("0ef50.png")}
+            />
           </section>
 
           {/* Final reflections */}
