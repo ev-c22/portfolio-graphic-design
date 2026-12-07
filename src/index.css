@@ -596,11 +596,16 @@ footer {
   user-select: none;
 }
 
-/* Apprenticeships (built on the Moonrider page): every image and video is
-   shown as a grey placeholder of the same size until the real ones are added. */
-.moonrider-page img:not(.apprenticeships-real),
+/* Apprenticeships (built on the Moonrider page): images left over from the
+   Moonrider design are hidden; only the real Apprenticeships images and the
+   divider lines show. */
+.moonrider-page img:not(.apprenticeships-real):not([src$="695f4.svg"]),
 .moonrider-page video {
-  background: #e6e6e6;
+  visibility: hidden;
+}
+
+.moonrider-page img[src$="695f4.svg"] {
+  background: #dde3de;
   object-position: -99999px 99999px;
 }
 
