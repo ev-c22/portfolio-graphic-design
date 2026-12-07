@@ -101,6 +101,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       }}
       name="Dialogue"
       showInsights={false}
+      toImproveTitle=""
       showPhones={false}
     />
   ),
