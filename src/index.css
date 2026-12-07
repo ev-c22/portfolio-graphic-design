@@ -621,4 +621,5 @@ a[aria-label="Eva Caldas, back to home"] * {
   font-family: "norman-variable", "Jaro", "Jaro:Regular", Impact, sans-serif !important;
   font-weight: 800;
   letter-spacing: 0.03em;
+  white-space: nowrap !important;
 }
