@@ -105,7 +105,19 @@ const routes: Record<string, () => React.JSX.Element> = {
       showPhones={false}
     />
   ),
-  "/high-life-magazine": () => <CaseStudyTemplate name="High Life Magazine" />,
+  "/high-life-magazine": () => (
+    <CaseStudyTemplate
+      meta={{
+        Industry: "Retail",
+        "Project type": "Catalogue",
+        Role: "Graphic Designer",
+        Organisation: "Cedar / Iberia",
+        Location: "London",
+      }}
+      name="High Life Magazine"
+      showPhones={false}
+    />
+  ),
   "/mantra-lingua": () => <CaseStudyTemplate name="Mantra Lingua" />,
   "/other": () => <CaseStudyTemplate name="Other" />,
 };
