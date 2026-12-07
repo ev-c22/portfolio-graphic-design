@@ -126,6 +126,7 @@ const routes: Record<string, () => React.JSX.Element> = {
         title: "Methods",
         images: [
           { src: "/assets/mantra-lingua/back-cover.jpg", alt: "High-Frequency Words back cover showing the four books in the series", width: "75%" },
+          { src: "/assets/mantra-lingua/ebook-ipad.jpg", alt: "Mantra Lingua e-book open on an iPad", width: "75%" },
           { src: "/assets/mantra-lingua/ebooklub.jpg", alt: "Mantra Lingua e-booklub banner", width: "725px" },
         ],
       }}
