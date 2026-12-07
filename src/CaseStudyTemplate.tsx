@@ -111,6 +111,8 @@ export default function CaseStudyTemplate({
   designFirst = false,
   hidePlaceholders = false,
   showInsights = true,
+  functionalitiesTitle = "Functionalities",
+  brandingTitle = "Branding",
   meta,
 }: {
   name: string;
@@ -139,6 +141,9 @@ export default function CaseStudyTemplate({
   hidePlaceholders?: boolean;
   // false removes the Insights heading and its text.
   showInsights?: boolean;
+  // Heading text for the Functionalities and Branding blocks.
+  functionalitiesTitle?: string;
+  brandingTitle?: string;
   // Values for the details row, keyed by label (Industry, Project type...).
   meta?: Record<string, string>;
 }) {
@@ -262,7 +267,7 @@ export default function CaseStudyTemplate({
                 {methods.images.map((image) => (
                   <img
                     alt={image.alt}
-                    className="block w-full rounded"
+                    className="mx-auto block w-full rounded"
                     key={image.src}
                     loading="lazy"
                     src={image.src}
@@ -315,7 +320,7 @@ export default function CaseStudyTemplate({
 
             {showFunctionalities ? (
               <div className="flex flex-col gap-4">
-                <Subtitle>Functionalities</Subtitle>
+                <Subtitle>{functionalitiesTitle}</Subtitle>
                 <div className="grid gap-6 md:grid-cols-2 md:gap-16">
                   <Bullets items={loremList(5)} />
                   {showPhones ? (
@@ -340,7 +345,7 @@ export default function CaseStudyTemplate({
             ) : null}
 
             <div className="flex flex-col gap-4">
-              <Subtitle>Branding</Subtitle>
+              <Subtitle>{brandingTitle}</Subtitle>
               <p className="md:max-w-[700px]">{brandingText ?? LOREM}</p>
               {branding ? (
                 <div className="flex flex-col gap-3 md:gap-4">
