@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import CaseStudyMoonrider, {
   heroBackground,
 } from "./CaseStudyMoonrider";
@@ -31,11 +31,11 @@ const sofia = "font-['Sofia_Sans_Extra_Condensed:Medium'] uppercase";
 const heroScreens = ["12f74.png", "32e3f.png", "d64c7.png", "6ee1d.png"];
 
 const meta = [
-  ["Industry", "Accessibility"],
-  ["Project type", "App"],
-  ["Role", "UX/UI Designer"],
-  ["Organisation", "ELISAVA (University project)"],
-  ["Location", "Barcelona"],
+  ["Industry", "Education"],
+  ["Project type", "Look & Feel"],
+  ["Role", "Graphic Designer"],
+  ["Organisation", "Pearson"],
+  ["Location", "London"],
 ];
 
 const objectives = [
@@ -233,19 +233,6 @@ function CaseStudyMoonriderMobile() {
               topics that we synchronised at several times. All of us together took decisions on the user experience,
               interactions and visual design.
             </p>
-            <div className="flex flex-col gap-2">
-              <p className="text-[#dde3de]/60">Sustainable Development Goals (SDGs)</p>
-              <div className="flex gap-3">
-                {["c0374.png", "aaa9b.png", "77c3d.png"].map((file, index) => (
-                  <img
-                    alt={`Sustainable Development Goal ${[10, 11, 8][index]}`}
-                    className="size-[72px] object-cover"
-                    key={file}
-                    src={asset(file)}
-                  />
-                ))}
-              </div>
-            </div>
           </div>
 
           <div className="flex flex-col gap-4">
@@ -253,20 +240,7 @@ function CaseStudyMoonriderMobile() {
           </div>
 
           <div className="flex flex-col gap-3">
-            {researchBoards.map(({ file, alt, intro, title }) => (
-              <Fragment key={file}>
-                {intro && <p className="pt-3">{intro}</p>}
-                <a className="relative block overflow-hidden rounded border border-[#dde3de] [container-type:inline-size]" href={asset(file)} target="_blank" rel="noreferrer">
-                  <img alt={alt} className="w-full" src={asset(file)} />
-                  {title && (
-                    <p className="absolute left-[3.56cqw] top-[3.61cqw] font-['Sofia_Sans_Extra_Condensed:ExtraBold'] font-extrabold leading-none pointer-events-none text-[3.69cqw] text-black uppercase whitespace-nowrap">
-                      {title}
-                    </p>
-                  )}
-                </a>
-              </Fragment>
-            ))}
-            <p className="text-[14px] text-[#dde3de]/60">Tap an image to see it full size.</p>
+            {researchBoards.map(({ file, intro }) => intro && <p key={file}>{intro}</p>)}
           </div>
 
           <div className="flex flex-col gap-4">
@@ -277,13 +251,6 @@ function CaseStudyMoonriderMobile() {
             </p>
           </div>
 
-          <div className="relative h-[90px] overflow-hidden opacity-80" aria-hidden="true">
-            <img
-              alt=""
-              className="absolute left-0 top-[-169.79%] h-[730.73%] w-full max-w-none opacity-30"
-              src={asset("15bee.png")}
-            />
-          </div>
         </section>
 
         {/* Design */}
