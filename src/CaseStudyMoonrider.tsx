@@ -468,7 +468,7 @@ export default function CaseStudyMoonrider() {
             {
               title: "Covers",
               text: "There were three fields for Apprenticeships with several qualifications each.",
-              images: [{ alt: "Apprenticeships handbook covers", src: "covers.webp" }],
+              images: [{ alt: "Apprenticeships handbook covers", src: "covers.webp", width: "86%" }],
             },
             {
               title: "Inner Pages",
@@ -482,11 +482,11 @@ export default function CaseStudyMoonrider() {
               title: "Digital Assets",
               text: "Apply the look and feel to digital assets like the digital library thumbnails or intros and outros for instructional videos.",
               images: [
-                { alt: "Apprenticeships digital resource icons", src: "digital-icons.webp" },
+                { alt: "Apprenticeships digital resource icons", src: "digital-icons.webp", width: "87%" },
                 { alt: "Electrotechnical Book A intro screen", src: "intro-screen.jpg" },
               ],
             },
-          ].map(({ title, images, text }: { title: string; images: { alt: string; src: string }[]; text?: string }) => (
+          ].map(({ title, images, text }: { title: string; images: { alt: string; src: string; width?: string }[]; text?: string }) => (
             <div className="flex flex-col gap-[16px] items-start px-[16px] relative shrink-0 w-full" key={title}>
               <div
                 className="[word-break:break-word] flex flex-col font-['Jaro:Regular'] h-[84px] justify-center leading-[0] relative shrink-0 text-[52px] text-[#dde3de] w-full"
@@ -498,8 +498,8 @@ export default function CaseStudyMoonrider() {
                 <p className="font-['Inter:Regular'] leading-[31px] max-w-[900px] pb-[16px] text-[#dde3de] text-[24px] tracking-[-0.53px]">{text}</p>
               )}
               <div className="flex flex-col gap-[16px] w-full">
-                {images.map(({ alt, src }) => (
-                  <img alt={alt} className="apprenticeships-real w-full" key={src} src={`/assets/apprenticeships/${src}`} />
+                {images.map(({ alt, src, width }) => (
+                  <img alt={alt} className="apprenticeships-real w-full" key={src} src={`/assets/apprenticeships/${src}`} style={width ? { width } : undefined} />
                 ))}
               </div>
             </div>
