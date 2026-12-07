@@ -144,7 +144,7 @@ export default function CaseStudyTemplate({
   showFunctionalities?: boolean;
   // true moves the DESIGN heading up, before the Page layout (methods) block.
   designFirst?: boolean;
-  // true drops the Branding image placeholders when there are no branding images.
+  // true drops the Briefing and Branding image placeholders.
   hidePlaceholders?: boolean;
   // false removes the Insights heading and its text.
   showInsights?: boolean;
@@ -243,11 +243,13 @@ export default function CaseStudyTemplate({
                     <Bullets items={loremList(5)} ordered />
                     <p>{LOREM_LONG}</p>
                   </div>
-                  <div className="flex gap-3">
-                    {[0, 1, 2].map((index) => (
-                      <Placeholder className="size-[72px] md:size-[100px]" key={index} />
-                    ))}
-                  </div>
+                  {hidePlaceholders ? null : (
+                    <div className="flex gap-3">
+                      {[0, 1, 2].map((index) => (
+                        <Placeholder className="size-[72px] md:size-[100px]" key={index} />
+                      ))}
+                    </div>
+                  )}
                 </div>
               </div>
             )}
