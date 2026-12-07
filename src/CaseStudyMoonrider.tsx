@@ -352,38 +352,35 @@ export default function CaseStudyMoonrider() {
               data-node-id="1:230"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Industry</p>
-              <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">Accessibility</p>
+              <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">Education</p>
             </div>
             <div
               className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] whitespace-nowrap"
               data-node-id="1:231"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Project type</p>
-              <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">App</p>
+              <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">Look &amp; Feel</p>
             </div>
             <div
               className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] whitespace-nowrap"
               data-node-id="1:232"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Role</p>
-              <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">UX/UI Designer</p>
+              <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">Graphic Designer</p>
             </div>
             <div
               className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] whitespace-nowrap"
               data-node-id="1:233"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Organisation</p>
-              <p className="font-bold text-[24px]">
-                <span className="[word-break:break-word] font-['Avenir:Heavy'] leading-[32px] not-italic">{`ELISAVA `}</span>
-                <span className="leading-[32px]">(University project)</span>
-              </p>
+              <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">Pearson</p>
             </div>
             <div
               className="[word-break:break-word] font-['Avenir:Roman'] h-[70px] leading-[0] not-italic relative shrink-0 text-[0px] text-[#dde3de] whitespace-nowrap"
               data-node-id="1:234"
             >
               <p className="leading-[32px] mb-0 text-[24px]">Location</p>
-              <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">Barcelona</p>
+              <p className="font-['Avenir:Heavy'] font-bold leading-[32px] text-[24px]">London</p>
             </div>
             <div className="h-0 relative shrink-0 w-full" data-node-id="1:235">
               <div className="absolute inset-[-0.5px_0]">
@@ -476,61 +473,6 @@ export default function CaseStudyMoonrider() {
                   >{`We were a team of four designers with different levels of expertise. Each one took one of two research topics that we synchronised at several times. All of us together took decisions on the user experience, interactions and visual design. `}</p>
                 </div>
               </div>
-              <div
-                className="content-stretch flex flex-col items-start relative shrink-0 w-[350px]"
-                data-node-id="1:248"
-                data-name="ODS"
-              >
-                <div
-                  className="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[24px] text-[#dde3de] tracking-[-0.53px]"
-                  data-node-id="1:249"
-                >
-                  <p className="leading-[31px]">Sustainable Development Goals (SDGs)</p>
-                </div>
-                <div
-                  className="content-stretch flex flex-col items-start relative shrink-0 w-full"
-                  data-node-id="1:250"
-                >
-                  <div
-                    className="content-stretch flex h-[129px] items-center justify-between relative shrink-0 w-full"
-                    data-node-id="1:251"
-                  >
-                    <div
-                      className="relative shrink-0 size-[101px]"
-                      data-node-id="1:252"
-                      data-name="image 17"
-                    >
-                      <img
-                        alt=""
-                        className="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
-                        src={imgImage17}
-                      />
-                    </div>
-                    <div
-                      className="relative shrink-0 size-[101px]"
-                      data-node-id="1:253"
-                      data-name="image 10"
-                    >
-                      <img
-                        alt=""
-                        className="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
-                        src={imgImage10}
-                      />
-                    </div>
-                    <div
-                      className="relative shrink-0 size-[101px]"
-                      data-node-id="1:254"
-                      data-name="image 59"
-                    >
-                      <img
-                        alt=""
-                        className="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
-                        src={imgImage59}
-                      />
-                    </div>
-                  </div>
-                </div>
-              </div>
             </div>
           </div>
           <div
@@ -602,19 +544,6 @@ export default function CaseStudyMoonrider() {
                 functionalities of other apps of the leisure sector.
               </p>
               <div
-                className="border border-[#dde3de] border-solid h-[664px] relative shrink-0 w-full"
-                data-node-id="1:263"
-                data-name="benchmark 1"
-              >
-                <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                  <img
-                    alt=""
-                    className="absolute h-[113.25%] left-[-2.84%] max-w-none top-[-3.16%] w-[105.68%]"
-                    src={imgBenchmark1}
-                  />
-                </div>
-              </div>
-              <div
                 className="content-center flex flex-wrap gap-[16px] items-center relative shrink-0 w-full"
                 data-node-id="1:264"
               >
@@ -624,76 +553,13 @@ export default function CaseStudyMoonrider() {
                   friend without mobility issues. Both of them are involved, in different ways, to
                   create a party plan that is fun and safe for both of them.
                 </p>
-                <div
-                  className="border border-[#dde3de] border-solid h-[792px] relative shrink-0 w-[1265px]"
-                  data-node-id="1:265"
-                  data-name="Memoria_intro-1"
-                >
-                  <img
-                    alt=""
-                    className="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
-                    src={imgMemoriaIntro1}
-                  />
-                </div>
-                <div
-                  className="border border-[#dde3de] border-solid h-[448px] relative shrink-0 w-[623px]"
-                  data-node-id="1:266"
-                >
-                  <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                    <img
-                      alt=""
-                      className="absolute h-[108.26%] left-[0.01%] max-w-none top-0 w-[103.34%]"
-                      src={imgFrame1000003582}
-                    />
-                  </div>
-                </div>
-                <div
-                  className="border border-[#dde3de] border-solid h-[448px] relative shrink-0 w-[623px]"
-                  data-node-id="1:267"
-                >
-                  <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                    <img
-                      alt=""
-                      className="absolute h-[108.26%] left-[0.01%] max-w-none top-0 w-[103.01%]"
-                      src={imgFrame1000003583}
-                    />
-                  </div>
-                </div>
                 <p className="basis-full font-['Inter:Regular'] leading-[31px] pb-[16px] pr-[362px] pt-[32px] shrink-0 text-[#dde3de] text-[24px] tracking-[-0.53px]">
                   In order to understand the personas better we created user flows and user
                   journeys with empathy maps.
                 </p>
-                <div
-                  className="border border-[#dde3de] border-solid flex-[1_0_0] h-[744px] min-w-px relative"
-                  data-node-id="1:269"
-                  data-name="user journey y mapa de empatia 1"
-                >
-                  <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                    <img
-                      alt=""
-                      className="absolute h-full left-[-2.34%] max-w-none top-0 w-[104.45%]"
-                      src={imgUserJourneyYMapaDeEmpatia1}
-                    />
-                  </div>
-                </div>
                 <p className="basis-full font-['Inter:Regular'] leading-[31px] pb-[16px] pr-[362px] pt-[32px] shrink-0 text-[#dde3de] text-[24px] tracking-[-0.53px]">
                   The navigation tree gives us a clear image of how the users can move in the app.
                 </p>
-                <div
-                  className="border border-[#dde3de] border-solid h-[903px] relative shrink-0 w-[1262px]"
-                  data-node-id="1:268"
-                  data-name="Memoria_intro-2"
-                >
-                  <img
-                    alt=""
-                    className="absolute inset-0 max-w-none object-contain pointer-events-none size-full"
-                    src={imgMemoriaIntro2}
-                  />
-                  {/* Title matched to the one drawn into the user journey image above. */}
-                  <p className="absolute left-[18.5px] top-[48.8px] font-['Sofia_Sans_Extra_Condensed:ExtraBold'] font-extrabold leading-none pointer-events-none text-[48.7px] text-black uppercase whitespace-nowrap">
-                    Árbol de navegación
-                  </p>
-                </div>
               </div>
             </div>
           </div>
@@ -746,19 +612,6 @@ export default function CaseStudyMoonrider() {
                   >{`There is a need to design and develop better apps  and improve awareness and empathy towards wheelchair users.`}</p>
                 </div>
               </div>
-            </div>
-          </div>
-          <div
-            className="h-[158px] opacity-80 relative shrink-0 w-[533px]"
-            data-node-id="1:278"
-            data-name="SKYLINE copia 2"
-          >
-            <div className="absolute inset-0 opacity-30 overflow-hidden pointer-events-none">
-              <img
-                alt=""
-                className="absolute h-[730.73%] left-[-0.1%] max-w-none top-[-169.79%] w-[100.02%]"
-                src={imgSkylineCopia2}
-              />
             </div>
           </div>
           <div
