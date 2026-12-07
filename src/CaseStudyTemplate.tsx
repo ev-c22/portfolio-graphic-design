@@ -92,7 +92,7 @@ const navLink = "rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 type HeroVideo = { src: string; background: string; label: string };
 
 // Optional replacement for the second Briefing block: its own heading and full-width images.
-type MethodsBlock = { title: string; images: { src: string; alt: string }[]; text?: string };
+type MethodsBlock = { title: string; images: { src: string; alt: string }[]; text?: string; imageWidth?: string };
 
 // showPhones: false drops the phone-screen placeholders (for projects that are not apps).
 export default function CaseStudyTemplate({
@@ -110,6 +110,7 @@ export default function CaseStudyTemplate({
   showFunctionalities = true,
   designFirst = false,
   hidePlaceholders = false,
+  showInsights = true,
   meta,
 }: {
   name: string;
@@ -136,6 +137,8 @@ export default function CaseStudyTemplate({
   designFirst?: boolean;
   // true drops the Branding image placeholders when there are no branding images.
   hidePlaceholders?: boolean;
+  // false removes the Insights heading and its text.
+  showInsights?: boolean;
   // Values for the details row, keyed by label (Industry, Project type...).
   meta?: Record<string, string>;
 }) {
@@ -257,7 +260,14 @@ export default function CaseStudyTemplate({
             {methods ? (
               <div className="flex flex-col gap-3 md:gap-4">
                 {methods.images.map((image) => (
-                  <img alt={image.alt} className="block w-full rounded" key={image.src} loading="lazy" src={image.src} />
+                  <img
+                    alt={image.alt}
+                    className="block w-full rounded"
+                    key={image.src}
+                    loading="lazy"
+                    src={image.src}
+                    style={methods.imageWidth ? { width: methods.imageWidth } : undefined}
+                  />
                 ))}
               </div>
             ) : (
@@ -272,6 +282,7 @@ export default function CaseStudyTemplate({
               </div>
             )}
 
+            {showInsights ? (
             <div className="flex flex-col gap-4">
               <Subtitle>{insights?.title ?? "Insights"}</Subtitle>
               {insights?.text ? (
@@ -284,6 +295,7 @@ export default function CaseStudyTemplate({
               )}
               {insights ? <ImagePair images={insights.images} /> : null}
             </div>
+            ) : null}
 
             {digitalAssets ? (
               <div className="flex flex-col gap-4">
