@@ -119,7 +119,19 @@ const routes: Record<string, () => React.JSX.Element> = {
       showPhones={false}
     />
   ),
-  "/mantra-lingua": () => <CaseStudyTemplate name="Mantra Lingua" />,
+  "/mantra-lingua": () => (
+    <CaseStudyTemplate
+      heroImage={{ src: "/assets/mantra-lingua/hero.jpg", alt: "The four High-Frequency Words audio book covers, parts 1 to 4" }}
+      methods={{
+        title: "Methods",
+        images: [
+          { src: "/assets/mantra-lingua/back-cover.jpg", alt: "High-Frequency Words back cover showing the four books in the series", width: "75%" },
+          { src: "/assets/mantra-lingua/ebooklub.jpg", alt: "Mantra Lingua e-booklub banner", width: "725px" },
+        ],
+      }}
+      name="Mantra Lingua"
+    />
+  ),
   "/other": () => <CaseStudyTemplate name="Other" />,
 };
 
