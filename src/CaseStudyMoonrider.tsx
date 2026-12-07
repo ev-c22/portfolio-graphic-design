@@ -518,13 +518,17 @@ export default function CaseStudyMoonrider() {
             </div>
           </div>
           <div
-            className="content-stretch flex flex-col gap-[16px] items-start px-[16px] relative shrink-0 w-full"
+            className="content-stretch flex flex-col gap-[16px] items-start pb-[120px] px-[16px] relative shrink-0 w-full"
             data-node-id="1:411"
           >
-            <p className="font-['Inter:Regular'] leading-[31px] max-w-[900px] pb-[16px] text-[#dde3de] text-[24px] tracking-[-0.53px]">
-              It was a well received project in the class that the teachers believed could have a
-              positive impact on young wheelchair users when successfully introduced to the market.
-              It got us 9/10.
+            <p className="font-['Inter:Regular'] leading-[31px] max-w-[900px] text-[#dde3de] text-[24px] tracking-[-0.53px]">
+              This project was an opportunity to explore how design can improve the learning experience of working adults pursuing new qualifications aligned with the demands of the job market.
+            </p>
+            <p className="font-['Inter:Regular'] leading-[31px] max-w-[900px] text-[#dde3de] text-[24px] tracking-[-0.53px]">
+              Throughout the process, I gained a deeper understanding of designing for learning, highlighting the importance of adapting the experience to the specific needs of the audience. One of the main challenges was sourcing imagery for highly conceptual and abstract content, which encouraged me to explore creative alternatives beyond our usual image library.
+            </p>
+            <p className="font-['Inter:Regular'] leading-[31px] max-w-[900px] text-[#dde3de] text-[24px] tracking-[-0.53px]">
+              The final design aims to create an accessible and engaging experience that complements on-the-job learning, accommodating busy schedules and learners with diverse educational backgrounds and levels of academic confidence.
             </p>
           </div>
         </div>
