@@ -260,7 +260,7 @@ function CaseStudyMoonriderMobile() {
 
           <div className="flex flex-col gap-4">
             <Subtitle>Inner Pages</Subtitle>
-            <div className="grid grid-cols-2 gap-4">
+            <div className="flex flex-col gap-4">
               <img alt="Adult Care handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-adult-care.webp" />
               <img alt="Electrotechnical handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-electrotechnical.webp" />
             </div>
@@ -268,6 +268,7 @@ function CaseStudyMoonriderMobile() {
 
           <div className="flex flex-col gap-4">
             <Subtitle>Digital Assets</Subtitle>
+            <p>Apply the look and feel to digital assets like the digital library thumbnails or intros and outros for instructional videos.</p>
             <img alt="Apprenticeships digital resource icons" className="apprenticeships-real w-full" src="/assets/apprenticeships/digital-icons.webp" />
             <img alt="Electrotechnical Book A intro screen" className="apprenticeships-real w-full" src="/assets/apprenticeships/intro-screen.jpg" />
           </div>
@@ -280,9 +281,6 @@ function CaseStudyMoonriderMobile() {
             It was a well received project in the class that the teachers believed could have a positive impact on
             young wheelchair users when successfully introduced to the market. It got us 9/10.
           </p>
-          <div className="flex flex-col gap-4">
-            <Bullets items={improvements} />
-          </div>
         </section>
       </main>
 
