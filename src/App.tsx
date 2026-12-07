@@ -47,6 +47,7 @@ const projects: Project[] = [
     // Wide cover shown whole; the rest of the square is filled with its background colour.
     imageClass: "project-image--contain",
     background: "#d2ebe5",
+    thumbs: thumbs("functional-skills"),
     href: "/functional-skills",
   },
   {
