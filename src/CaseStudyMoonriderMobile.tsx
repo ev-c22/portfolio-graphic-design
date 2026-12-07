@@ -248,7 +248,7 @@ function CaseStudyMoonriderMobile() {
           <div className="flex flex-col gap-4">
             <Subtitle>Covers</Subtitle>
             <p>There were three fields for Apprenticeships with several qualifications each.</p>
-            <img alt="Apprenticeships handbook covers" className="apprenticeships-real w-full" src="/assets/apprenticeships/covers.webp" />
+            <img alt="Apprenticeships handbook covers" className="apprenticeships-real w-[86%]" src="/assets/apprenticeships/covers.webp" />
           </div>
 
           <div className="flex flex-col gap-4">
@@ -263,7 +263,7 @@ function CaseStudyMoonriderMobile() {
           <div className="flex flex-col gap-4">
             <Subtitle>Digital Assets</Subtitle>
             <p>Apply the look and feel to digital assets like the digital library thumbnails or intros and outros for instructional videos.</p>
-            <img alt="Apprenticeships digital resource icons" className="apprenticeships-real w-full" src="/assets/apprenticeships/digital-icons.webp" />
+            <img alt="Apprenticeships digital resource icons" className="apprenticeships-real w-[87%]" src="/assets/apprenticeships/digital-icons.webp" />
             <img alt="Electrotechnical Book A intro screen" className="apprenticeships-real w-full" src="/assets/apprenticeships/intro-screen.jpg" />
           </div>
         </section>
