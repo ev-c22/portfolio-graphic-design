@@ -426,7 +426,7 @@ export default function CaseStudyMoonrider() {
             data-node-id="1:241"
           >
             <div
-              className="content-stretch flex gap-[95px] h-[349px] items-start relative shrink-0 w-full"
+              className="content-stretch flex gap-[95px] items-start relative shrink-0 w-full"
               data-node-id="1:243"
             >
               <div
@@ -437,41 +437,10 @@ export default function CaseStudyMoonrider() {
                   className="[word-break:break-word] content-stretch flex flex-col font-['Inter:Regular'] font-normal items-start not-italic relative shrink-0 text-[24px] tracking-[-0.53px] w-full"
                   data-node-id="1:245"
                 >
-                  <div
-                    className="h-[220px] leading-[0] relative shrink-0 text-[#dde3de] w-full"
-                    data-node-id="1:246"
-                  >
-                    <ol className="list-decimal mb-0" start="1">
-                      <li className="mb-0 ms-[36px]">
-                        <span className="leading-[31px]">
-                          Help people with disabilities enjoy nightlife in Barcelona
-                        </span>
-                      </li>
-                      <li className="mb-0 ms-[36px]">
-                        <span className="leading-[31px]">Promote inclusive social spaces</span>
-                      </li>
-                      <li className="mb-0 ms-[36px]">
-                        <span className="leading-[31px]">
-                          Create a network of information and verification in real time
-                        </span>
-                      </li>
-                      <li className="mb-0 ms-[36px]">
-                        <span className="leading-[31px]">
-                          Create and inclusive, efficient and trustable tool
-                        </span>
-                      </li>
-                      <li className="ms-[36px]">
-                        <span className="leading-[31px]">
-                          Create an user experience adapted to the needs and preferences of the user
-                        </span>
-                      </li>
-                    </ol>
-                    <p className="leading-[31px]">​</p>
-                  </div>
                   <p
-                    className="h-[224px] leading-[31px] relative shrink-0 text-[#dde3de] w-full"
+                    className="leading-[31px] relative shrink-0 text-[#dde3de] w-full"
                     data-node-id="1:247"
-                  >{`We were a team of four designers with different levels of expertise. Each one took one of two research topics that we synchronised at several times. All of us together took decisions on the user experience, interactions and visual design. `}</p>
+                  >{`Look and feel for a new series of books aimed to be support for adults that are learning a trade on the job.`}</p>
                 </div>
               </div>
             </div>
@@ -628,53 +597,40 @@ export default function CaseStudyMoonrider() {
               <p className="leading-[32px]">DESIGN</p>
             </div>
           </div>
-          <div className="flex flex-col gap-[16px] px-[16px] w-full">
-            <img alt="Apprenticeships digital resource icons" className="apprenticeships-real w-full" src="/assets/apprenticeships/digital-icons.webp" />
-            <img alt="Electrotechnical Installation and Maintenance handbooks, 3D mock-up" className="apprenticeships-real w-full" src="/assets/apprenticeships/book-mockup.webp" />
-            <img alt="Electrotechnical Book A intro screen" className="apprenticeships-real w-full" src="/assets/apprenticeships/intro-screen.jpg" />
-            <img alt="Apprenticeships handbook covers" className="apprenticeships-real w-full" src="/assets/apprenticeships/covers.webp" />
-            <div className="grid grid-cols-2 gap-[16px] w-full">
-              <img alt="Adult Care handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-adult-care.webp" />
-              <img alt="Electrotechnical handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-electrotechnical.webp" />
-            </div>
-          </div>
-          <div
-            className="content-stretch flex flex-col gap-[16px] items-start px-[16px] relative shrink-0 w-full"
-            data-node-id="1:281"
-          >
-            <div
-              className="[word-break:break-word] flex flex-col font-['Jaro:Regular'] h-[84px] justify-center leading-[0] relative shrink-0 text-[52px] text-[#dde3de] w-full"
-              data-node-id="1:282"
-              style={{ fontVariationSettings: '"opsz" 6' }}
-            >
-              <p className="leading-[32px]">Functionalities</p>
-            </div>
-            <div
-              className="content-stretch flex items-start justify-between relative shrink-0 w-full"
-              data-node-id="1:283"
-            >
-              <ul
-                className="[word-break:break-word] block font-['Inter:Regular'] font-normal h-[181px] leading-[0] list-disc not-italic relative shrink-0 text-[24px] text-[#dde3de] tracking-[-0.53px] w-[625px]"
-                data-node-id="1:284"
+          {[
+            {
+              title: "Covers",
+              images: [{ alt: "Apprenticeships handbook covers", src: "covers.webp" }],
+            },
+            {
+              title: "Inner Pages",
+              images: [
+                { alt: "Adult Care handbook spreads", src: "spreads-adult-care.webp" },
+                { alt: "Electrotechnical handbook spreads", src: "spreads-electrotechnical.webp" },
+              ],
+            },
+            {
+              title: "Digital Assets",
+              images: [
+                { alt: "Apprenticeships digital resource icons", src: "digital-icons.webp" },
+                { alt: "Electrotechnical Book A intro screen", src: "intro-screen.jpg" },
+              ],
+            },
+          ].map(({ title, images }) => (
+            <div className="flex flex-col gap-[16px] items-start px-[16px] relative shrink-0 w-full" key={title}>
+              <div
+                className="[word-break:break-word] flex flex-col font-['Jaro:Regular'] h-[84px] justify-center leading-[0] relative shrink-0 text-[52px] text-[#dde3de] w-full"
+                style={{ fontVariationSettings: '"opsz" 6' }}
               >
-                <li className="mb-0 ms-[36px]">
-                  <span className="leading-[31px]">Custom profile</span>
-                </li>
-                <li className="mb-0 ms-[36px]">
-                  <span className="leading-[31px]">{`Route and space visualisation `}</span>
-                </li>
-                <li className="mb-0 ms-[36px]">
-                  <span className="leading-[31px]">Create and save plans</span>
-                </li>
-                <li className="mb-0 ms-[36px]">
-                  <span className="leading-[31px]">Verified opinions</span>
-                </li>
-                <li className="ms-[36px]">
-                  <span className="leading-[31px]">Real time updates</span>
-                </li>
-              </ul>
+                <p className="leading-[32px]">{title}</p>
+              </div>
+              <div className={title === "Inner Pages" ? "grid grid-cols-2 gap-[16px] w-full" : "flex flex-col gap-[16px] w-full"}>
+                {images.map(({ alt, src }) => (
+                  <img alt={alt} className="apprenticeships-real w-full" key={src} src={`/assets/apprenticeships/${src}`} />
+                ))}
+              </div>
             </div>
-          </div>
+          ))}
           <div
             className="content-stretch flex items-start pb-[16px] pt-[64px] px-[16px] relative shrink-0 w-full"
             data-node-id="1:409"
