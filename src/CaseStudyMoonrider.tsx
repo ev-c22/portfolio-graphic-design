@@ -401,12 +401,6 @@ export default function CaseStudyMoonrider() {
             >
               <p className="leading-[32px] whitespace-nowrap">APPRENTICESHIPS</p>
             </div>
-            <div
-              className="flex flex-col font-['Inter:Medium'] font-medium justify-center not-italic relative shrink-0 text-[#dde3de] text-[27px] text-justify tracking-[-0.53px] w-[454px]"
-              data-node-id="1:238"
-            >
-              <p className="leading-[31px] whitespace-pre-wrap">{`          Our app helps young wheelchair users enjoy the nightlife in Barcelona in a comfortable, safe and efficient way, allowing them to integrate with other young people and be free and independent.`}</p>
-            </div>
           </div>
           <div
             className="content-stretch flex items-start pb-[16px] pt-[64px] px-[16px] relative shrink-0 w-full"
