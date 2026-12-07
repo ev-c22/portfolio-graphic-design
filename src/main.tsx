@@ -76,6 +76,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       heroImage={{ src: "/assets/dialogue/hero.jpg", alt: "Dialogue magazine mock-up: the cover next to an open spread" }}
       methods={{
         title: "",
+        imageWidth: "75%",
         images: [
           { src: "/assets/dialogue/spread-welcome.jpg", alt: "Dialogue spread: Welcome, from the Director-General" },
           { src: "/assets/dialogue/spread-branches.jpg", alt: "Dialogue spread: Our Branches tree and Branch News" },
@@ -83,6 +84,7 @@ const routes: Record<string, () => React.JSX.Element> = {
         ],
       }}
       name="Dialogue"
+      showInsights={false}
       showPhones={false}
     />
   ),
