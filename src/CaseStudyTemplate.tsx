@@ -109,6 +109,7 @@ export default function CaseStudyTemplate({
   briefing,
   showFunctionalities = true,
   designFirst = false,
+  hidePlaceholders = false,
   meta,
 }: {
   name: string;
@@ -133,6 +134,8 @@ export default function CaseStudyTemplate({
   showFunctionalities?: boolean;
   // true moves the DESIGN heading up, before the Page layout (methods) block.
   designFirst?: boolean;
+  // true drops the Branding image placeholders when there are no branding images.
+  hidePlaceholders?: boolean;
   // Values for the details row, keyed by label (Industry, Project type...).
   meta?: Record<string, string>;
 }) {
@@ -328,7 +331,7 @@ export default function CaseStudyTemplate({
                     <img alt={image.alt} className="block w-full rounded" key={image.src} loading="lazy" src={image.src} />
                   ))}
                 </div>
-              ) : (
+              ) : hidePlaceholders ? null : (
                 <div className="grid gap-3 md:grid-cols-3 md:gap-4">
                   {[
                     ["Tipografía", "aspect-[4/3]"],
