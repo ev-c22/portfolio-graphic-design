@@ -92,7 +92,12 @@ const navLink = "rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 type HeroVideo = { src: string; background: string; label: string };
 
 // Optional replacement for the second Briefing block: its own heading and full-width images.
-type MethodsBlock = { title: string; images: { src: string; alt: string }[]; text?: string; imageWidth?: string };
+type MethodsBlock = {
+  title: string;
+  images: { src: string; alt: string; width?: string }[];
+  text?: string;
+  imageWidth?: string;
+};
 
 // showPhones: false drops the phone-screen placeholders (for projects that are not apps).
 export default function CaseStudyTemplate({
@@ -277,7 +282,7 @@ export default function CaseStudyTemplate({
                     key={image.src}
                     loading="lazy"
                     src={image.src}
-                    style={methods.imageWidth ? { width: methods.imageWidth } : undefined}
+                    style={image.width ?? methods.imageWidth ? { width: image.width ?? methods.imageWidth, maxWidth: "100%" } : undefined}
                   />
                 ))}
               </div>
