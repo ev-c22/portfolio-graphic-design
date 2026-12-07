@@ -98,6 +98,7 @@ type MethodsBlock = { title: string; images: { src: string; alt: string }[]; tex
 export default function CaseStudyTemplate({
   name,
   heroVideo,
+  heroImage,
   showPhones = true,
   methods,
   insights,
@@ -112,6 +113,8 @@ export default function CaseStudyTemplate({
 }: {
   name: string;
   heroVideo?: HeroVideo;
+  // Still image for the hero, shown whole on a white background.
+  heroImage?: { src: string; alt: string };
   showPhones?: boolean;
   methods?: MethodsBlock;
   // Replaces the Insights heading and adds its images in two columns.
@@ -177,6 +180,10 @@ export default function CaseStudyTemplate({
                 playsInline
                 src={heroVideo.src}
               />
+            </div>
+          ) : heroImage ? (
+            <div className="w-full overflow-hidden rounded bg-white">
+              <img alt={heroImage.alt} className="block w-full" src={heroImage.src} />
             </div>
           ) : (
             <Placeholder className="aspect-[4/3] w-full md:aspect-auto md:h-[634px]" />
