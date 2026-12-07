@@ -76,6 +76,13 @@ const routes: Record<string, () => React.JSX.Element> = {
       functionalitiesTitle="Layout and Ads"
       hidePlaceholders
       heroImage={{ src: "/assets/dialogue/hero.jpg", alt: "Dialogue magazine mock-up: the cover next to an open spread" }}
+      meta={{
+        Industry: "NGOs",
+        "Project type": "Editorial",
+        Role: "Graphic Designer and Illustration",
+        Organisation: "The ESU",
+        Location: "London",
+      }}
       methods={{
         title: "",
         imageWidth: "75%",
