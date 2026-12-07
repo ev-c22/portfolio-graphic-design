@@ -239,6 +239,8 @@ export default function CaseStudyTemplate({
               </div>
             ) : null}
 
+            {/* An empty methods title hides the heading and its text, leaving only the images. */}
+            {methods?.title === "" ? null : (
             <div className="flex flex-col gap-4">
               <Subtitle>{methods?.title ?? "Methods"}</Subtitle>
               {methods?.text ? (
@@ -250,6 +252,7 @@ export default function CaseStudyTemplate({
                 </div>
               )}
             </div>
+            )}
 
             {methods ? (
               <div className="flex flex-col gap-3 md:gap-4">
