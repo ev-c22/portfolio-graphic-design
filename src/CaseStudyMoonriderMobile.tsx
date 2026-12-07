@@ -198,7 +198,7 @@ function CaseStudyMoonriderMobile() {
         </nav>
       </header>
 
-      <main className="flex flex-col gap-14 px-4 pb-16 pt-4">
+      <main className="flex flex-col gap-14 px-4 pb-24 pt-4">
         {/* Hero */}
         <section aria-label="Moonrider app" className="flex flex-col gap-3">
           <div className="aspect-[1412/634] overflow-hidden rounded" style={{ backgroundImage: heroBackground, backgroundSize: "cover" }}>
@@ -271,10 +271,11 @@ function CaseStudyMoonriderMobile() {
         {/* Outcomes */}
         <section className="flex flex-col gap-8">
           <SectionTitle>FINAL REFLECTIONS</SectionTitle>
-          <p>
-            It was a well received project in the class that the teachers believed could have a positive impact on
-            young wheelchair users when successfully introduced to the market. It got us 9/10.
-          </p>
+          <div className="flex flex-col gap-4">
+            <p>This project was an opportunity to explore how design can improve the learning experience of working adults pursuing new qualifications aligned with the demands of the job market.</p>
+            <p>Throughout the process, I gained a deeper understanding of designing for learning, highlighting the importance of adapting the experience to the specific needs of the audience. One of the main challenges was sourcing imagery for highly conceptual and abstract content, which encouraged me to explore creative alternatives beyond our usual image library.</p>
+            <p>The final design aims to create an accessible and engaging experience that complements on-the-job learning, accommodating busy schedules and learners with diverse educational backgrounds and levels of academic confidence.</p>
+          </div>
         </section>
       </main>
 
