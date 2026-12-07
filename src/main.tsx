@@ -69,7 +69,20 @@ const routes: Record<string, () => React.JSX.Element> = {
   ),
   "/pinpoint": () => <CaseStudyPinpoint />,
   "/mojuba": () => <CaseStudyMojuba />,
-  "/dialogue": () => <CaseStudyTemplate name="Dialogue" />,
+  "/dialogue": () => (
+    <CaseStudyTemplate
+      heroImage={{ src: "/assets/dialogue/hero.jpg", alt: "Dialogue magazine mock-up: the cover next to an open spread" }}
+      methods={{
+        title: "Methods",
+        images: [
+          { src: "/assets/dialogue/spread-welcome.jpg", alt: "Dialogue spread: Welcome, from the Director-General" },
+          { src: "/assets/dialogue/spread-branches.jpg", alt: "Dialogue spread: Our Branches tree and Branch News" },
+          { src: "/assets/dialogue/spread-people.jpg", alt: "Dialogue spread: People, career profile interview" },
+        ],
+      }}
+      name="Dialogue"
+    />
+  ),
   "/high-life-magazine": () => <CaseStudyTemplate name="High Life Magazine" />,
   "/mantra-lingua": () => <CaseStudyTemplate name="Mantra Lingua" />,
   "/other": () => <CaseStudyTemplate name="Other" />,
