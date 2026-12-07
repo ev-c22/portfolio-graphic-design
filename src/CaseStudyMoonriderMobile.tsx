@@ -228,12 +228,7 @@ function CaseStudyMoonriderMobile() {
           <SectionTitle>BRIEFING</SectionTitle>
 
           <div className="flex flex-col gap-4">
-            <Bullets items={objectives} ordered />
-            <p>
-              We were a team of four designers with different levels of expertise. Each one took one of two research
-              topics that we synchronised at several times. All of us together took decisions on the user experience,
-              interactions and visual design.
-            </p>
+            <p>Look and feel for a new series of books aimed to be support for adults that are learning a trade on the job.</p>
           </div>
 
           <div className="flex flex-col gap-4">
@@ -259,10 +254,12 @@ function CaseStudyMoonriderMobile() {
           <SectionTitle>DESIGN</SectionTitle>
 
           <div className="flex flex-col gap-4">
-            <img alt="Apprenticeships digital resource icons" className="apprenticeships-real w-full" src="/assets/apprenticeships/digital-icons.webp" />
-            <img alt="Electrotechnical Installation and Maintenance handbooks, 3D mock-up" className="apprenticeships-real w-full" src="/assets/apprenticeships/book-mockup.webp" />
-            <img alt="Electrotechnical Book A intro screen" className="apprenticeships-real w-full" src="/assets/apprenticeships/intro-screen.jpg" />
+            <Subtitle>Covers</Subtitle>
             <img alt="Apprenticeships handbook covers" className="apprenticeships-real w-full" src="/assets/apprenticeships/covers.webp" />
+          </div>
+
+          <div className="flex flex-col gap-4">
+            <Subtitle>Inner Pages</Subtitle>
             <div className="grid grid-cols-2 gap-4">
               <img alt="Adult Care handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-adult-care.webp" />
               <img alt="Electrotechnical handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-electrotechnical.webp" />
@@ -270,8 +267,9 @@ function CaseStudyMoonriderMobile() {
           </div>
 
           <div className="flex flex-col gap-4">
-            <Subtitle>Functionalities</Subtitle>
-            <Bullets items={functionalities} />
+            <Subtitle>Digital Assets</Subtitle>
+            <img alt="Apprenticeships digital resource icons" className="apprenticeships-real w-full" src="/assets/apprenticeships/digital-icons.webp" />
+            <img alt="Electrotechnical Book A intro screen" className="apprenticeships-real w-full" src="/assets/apprenticeships/intro-screen.jpg" />
           </div>
         </section>
 
