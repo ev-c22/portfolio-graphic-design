@@ -71,6 +71,8 @@ const routes: Record<string, () => React.JSX.Element> = {
   "/mojuba": () => <CaseStudyMojuba />,
   "/dialogue": () => (
     <CaseStudyTemplate
+      briefing="Template update and quarterly layout of Dialogue, the magazine for members of The English-Speaking Union education charity."
+      hidePlaceholders
       heroImage={{ src: "/assets/dialogue/hero.jpg", alt: "Dialogue magazine mock-up: the cover next to an open spread" }}
       methods={{
         title: "Methods",
@@ -81,6 +83,7 @@ const routes: Record<string, () => React.JSX.Element> = {
         ],
       }}
       name="Dialogue"
+      showPhones={false}
     />
   ),
   "/high-life-magazine": () => <CaseStudyTemplate name="High Life Magazine" />,
