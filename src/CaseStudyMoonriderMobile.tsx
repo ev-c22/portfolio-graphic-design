@@ -200,7 +200,7 @@ function CaseStudyMoonriderMobile() {
 
       <main className="flex flex-col gap-14 px-4 pb-24 pt-4">
         {/* Hero */}
-        <section aria-label="Moonrider app" className="flex flex-col gap-3">
+        <section aria-label="Moonrider app" className="-mb-10 flex flex-col gap-3">
           <div className="aspect-[1412/634] overflow-hidden rounded" style={{ backgroundImage: heroBackground, backgroundSize: "cover" }}>
             <img alt="Electrotechnical Installation and Maintenance handbooks, 3D mock-up" className="apprenticeships-real size-full object-cover" src="/assets/apprenticeships/hero.jpg" />
           </div>
