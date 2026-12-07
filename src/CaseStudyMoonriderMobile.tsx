@@ -230,23 +230,6 @@ function CaseStudyMoonriderMobile() {
           <div className="flex flex-col gap-4">
             <p>Look and feel for a new series of books aimed to be support for adults that are learning a trade on the job.</p>
           </div>
-
-          <div className="flex flex-col gap-4">
-            <Bullets items={methods} />
-          </div>
-
-          <div className="flex flex-col gap-3">
-            {researchBoards.map(({ file, intro }) => intro && <p key={file}>{intro}</p>)}
-          </div>
-
-          <div className="flex flex-col gap-4">
-            <Bullets items={insights} />
-            <p className="font-['Inter:Medium'] font-medium">
-              There is a need to design and develop better apps and improve awareness and empathy towards wheelchair
-              users.
-            </p>
-          </div>
-
         </section>
 
         {/* Design */}
