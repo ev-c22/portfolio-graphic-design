@@ -254,6 +254,19 @@ function CaseStudyMoonriderMobile() {
           <SectionTitle>DESIGN</SectionTitle>
 
           <div className="flex flex-col gap-4">
+            <p>
+              I created a moodboard and a presentation for the creative process, where I added concepts, competitors,
+              references, inspiration and early mock-ups to show the editors in charge of the project and get their
+              feedback.
+            </p>
+            <p>
+              My job included the design of the covers, with guidelines so other designers could pick up the design of
+              new covers in the future, the inner page templates, image sourcing, directions for diagrams and
+              illustrations, and the creation of digital assets, some of them with basic animations.
+            </p>
+          </div>
+
+          <div className="flex flex-col gap-4">
             <Subtitle>Covers</Subtitle>
             <img alt="Apprenticeships handbook covers" className="apprenticeships-real w-full" src="/assets/apprenticeships/covers.webp" />
           </div>
