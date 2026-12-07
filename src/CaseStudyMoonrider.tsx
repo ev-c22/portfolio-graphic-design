@@ -326,7 +326,7 @@ export default function CaseStudyMoonrider() {
           className="content-stretch flex flex-col gap-[32px] items-center relative shrink-0 w-full"
           data-node-id="1:219"
         >
-          <div className="relative w-full shrink-0 px-[14px] pt-[14px] leading-[0]" data-node-id="1:220">
+          <div className="relative w-full shrink-0 px-[14px] pt-[14px] mb-[-18px] leading-[0]" data-node-id="1:220">
             <div
               className="relative h-[634px] w-full overflow-clip rounded-[4px]"
               data-node-id="1:221"
