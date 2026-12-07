@@ -467,10 +467,12 @@ export default function CaseStudyMoonrider() {
           {[
             {
               title: "Covers",
+              text: "There were three fields for Apprenticeships with several qualifications each.",
               images: [{ alt: "Apprenticeships handbook covers", src: "covers.webp" }],
             },
             {
               title: "Inner Pages",
+              text: "Each qualification had slightly different needs, which were reflected in the features and the types of images or diagrams.",
               images: [
                 { alt: "Adult Care handbook spreads", src: "spreads-adult-care.webp" },
                 { alt: "Electrotechnical handbook spreads", src: "spreads-electrotechnical.webp" },
