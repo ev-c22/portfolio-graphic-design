@@ -71,7 +71,9 @@ const routes: Record<string, () => React.JSX.Element> = {
   "/mojuba": () => <CaseStudyMojuba />,
   "/dialogue": () => (
     <CaseStudyTemplate
+      brandingTitle="Illustration"
       briefing="Template update and quarterly layout of Dialogue, the magazine for members of The English-Speaking Union education charity."
+      functionalitiesTitle="Layout and Ads"
       hidePlaceholders
       heroImage={{ src: "/assets/dialogue/hero.jpg", alt: "Dialogue magazine mock-up: the cover next to an open spread" }}
       methods={{
