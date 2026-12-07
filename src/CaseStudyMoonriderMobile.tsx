@@ -247,11 +247,13 @@ function CaseStudyMoonriderMobile() {
 
           <div className="flex flex-col gap-4">
             <Subtitle>Covers</Subtitle>
+            <p>There were three fields for Apprenticeships with several qualifications each.</p>
             <img alt="Apprenticeships handbook covers" className="apprenticeships-real w-full" src="/assets/apprenticeships/covers.webp" />
           </div>
 
           <div className="flex flex-col gap-4">
             <Subtitle>Inner Pages</Subtitle>
+            <p>Each qualification had slightly different needs, which were reflected in the features and the types of images or diagrams.</p>
             <div className="flex flex-col gap-4">
               <img alt="Adult Care handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-adult-care.webp" />
               <img alt="Electrotechnical handbook spreads" className="apprenticeships-real w-full" src="/assets/apprenticeships/spreads-electrotechnical.webp" />
