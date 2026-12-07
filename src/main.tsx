@@ -77,6 +77,7 @@ const routes: Record<string, () => React.JSX.Element> = {
         { src: "/assets/dialogue/portrait-3.jpg", alt: "Pencil portrait of a woman with a purple jacket" },
         { src: "/assets/dialogue/portrait-4.jpg", alt: "Pencil portrait of a man with a blue suit" },
       ]}
+      brandingText="I did hand-drawn portraits of the magazine collaborators and edited them with Photoshop."
       brandingTitle="Illustration"
       briefing="Template update and quarterly layout of Dialogue, the magazine for members of The English-Speaking Union education charity."
       functionalitiesTitle="Layout and Ads"
