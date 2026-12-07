@@ -107,6 +107,7 @@ const routes: Record<string, () => React.JSX.Element> = {
   ),
   "/high-life-magazine": () => (
     <CaseStudyTemplate
+      heroImage={{ src: "/assets/high-life/hero.jpg", alt: "High Life magazine open at the 8 reasons to love High Life Shop spread" }}
       meta={{
         Industry: "Retail",
         "Project type": "Catalogue",
