@@ -25,7 +25,7 @@ const projects: Project[] = [
   {
     name: "Apprenticeships",
     discipline: "Product Design",
-    image: "/assets/apprenticeships/hero.jpg",
+    image: "/assets/cards/apprenticeships-card.jpg",
     imageClass: "project-image--cover",
     background: "#d6d6d6",
     thumbs: thumbs("apprenticeships"),
