@@ -335,6 +335,7 @@ export default function CaseStudyMoonrider() {
               }}
               data-name="Container"
             >
+              <img alt="Electrotechnical Installation and Maintenance handbooks, 3D mock-up" className="apprenticeships-real absolute inset-0 size-full object-cover" src="/assets/apprenticeships/hero.jpg" />
             </div>
           </div>
           <div
