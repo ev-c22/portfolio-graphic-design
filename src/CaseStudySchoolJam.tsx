@@ -162,13 +162,7 @@ export default function CaseStudySchoolJam() {
 
           {/* Overview */}
           <dl
-            className={`${avenir} mx-4 mt-8 grid grid-cols-2 gap-x-4 gap-y-3 py-3 text-[15px] leading-[1.35] md:mx-[19px] md:flex md:justify-between md:py-[6px] md:text-[24px] md:leading-[32px]`}
-            style={{
-              backgroundImage: `url(${asset("695f4.svg")}), url(${asset("695f4.svg")})`,
-              backgroundPosition: "top, bottom",
-              backgroundRepeat: "no-repeat",
-              backgroundSize: "100% 1px",
-            }}
+            className={`${avenir} mx-4 mt-4 border-y border-[#dde3de] grid grid-cols-2 gap-x-4 gap-y-3 py-3 text-[15px] leading-[1.35] md:mx-[14px] md:mt-[14px] md:px-[5px] md:flex md:justify-between md:py-[6px] md:text-[24px] md:leading-[32px]`}
           >
             {meta.map(([label, value]) => (
               <div key={label}>
