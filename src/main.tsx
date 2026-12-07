@@ -121,6 +121,7 @@ const routes: Record<string, () => React.JSX.Element> = {
   ),
   "/mantra-lingua": () => (
     <CaseStudyTemplate
+      hidePlaceholders
       heroImage={{ src: "/assets/mantra-lingua/hero.jpg", alt: "The four High-Frequency Words audio book covers, parts 1 to 4" }}
       methods={{
         title: "Methods",
@@ -131,6 +132,7 @@ const routes: Record<string, () => React.JSX.Element> = {
         ],
       }}
       name="Mantra Lingua"
+      showPhones={false}
     />
   ),
   "/other": () => <CaseStudyTemplate name="Other" />,
