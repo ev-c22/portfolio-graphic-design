@@ -597,6 +597,18 @@ export default function CaseStudyMoonrider() {
               <p className="leading-[32px]">DESIGN</p>
             </div>
           </div>
+          <div className="flex flex-col gap-[16px] px-[16px] w-full">
+            <p className="font-['Inter:Regular'] leading-[31px] max-w-[900px] text-[#dde3de] text-[24px] tracking-[-0.53px]">
+              I created a moodboard and a presentation for the creative process, where I added concepts, competitors,
+              references, inspiration and early mock-ups to show the editors in charge of the project and get their
+              feedback.
+            </p>
+            <p className="font-['Inter:Regular'] leading-[31px] max-w-[900px] text-[#dde3de] text-[24px] tracking-[-0.53px]">
+              My job included the design of the covers, with guidelines so other designers could pick up the design of
+              new covers in the future, the inner page templates, image sourcing, directions for diagrams and
+              illustrations, and the creation of digital assets, some of them with basic animations.
+            </p>
+          </div>
           {[
             {
               title: "Covers",
