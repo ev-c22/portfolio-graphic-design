@@ -611,12 +611,13 @@ export default function CaseStudyMoonrider() {
             },
             {
               title: "Digital Assets",
+              text: "Apply the look and feel to digital assets like the digital library thumbnails or intros and outros for instructional videos.",
               images: [
                 { alt: "Apprenticeships digital resource icons", src: "digital-icons.webp" },
                 { alt: "Electrotechnical Book A intro screen", src: "intro-screen.jpg" },
               ],
             },
-          ].map(({ title, images }) => (
+          ].map(({ title, images, text }: { title: string; images: { alt: string; src: string }[]; text?: string }) => (
             <div className="flex flex-col gap-[16px] items-start px-[16px] relative shrink-0 w-full" key={title}>
               <div
                 className="[word-break:break-word] flex flex-col font-['Jaro:Regular'] h-[84px] justify-center leading-[0] relative shrink-0 text-[52px] text-[#dde3de] w-full"
@@ -624,7 +625,10 @@ export default function CaseStudyMoonrider() {
               >
                 <p className="leading-[32px]">{title}</p>
               </div>
-              <div className={title === "Inner Pages" ? "grid grid-cols-2 gap-[16px] w-full" : "flex flex-col gap-[16px] w-full"}>
+              {text && (
+                <p className="font-['Inter:Regular'] leading-[31px] max-w-[900px] pb-[16px] text-[#dde3de] text-[24px] tracking-[-0.53px]">{text}</p>
+              )}
+              <div className="flex flex-col gap-[16px] w-full">
                 {images.map(({ alt, src }) => (
                   <img alt={alt} className="apprenticeships-real w-full" key={src} src={`/assets/apprenticeships/${src}`} />
                 ))}
@@ -653,60 +657,6 @@ export default function CaseStudyMoonrider() {
               positive impact on young wheelchair users when successfully introduced to the market.
               It got us 9/10.
             </p>
-            <div
-              className="content-stretch flex flex-col h-[628px] items-start relative shrink-0 w-[calc(100%-28px)]"
-              data-node-id="1:413"
-            >
-              <div
-                className="content-stretch flex h-[628px] items-start px-[13px] relative shrink-0 w-full"
-                data-node-id="1:414"
-              >
-                <div
-                  className="absolute content-stretch flex h-[628px] items-start left-0 top-0 w-[calc(100%-28px)]"
-                  data-node-id="1:415"
-                  data-name="mockups moonride"
-                >
-                  <div
-                    className="content-stretch flex flex-[1_0_0] gap-[64px] items-start min-w-px py-[32px] relative"
-                    data-node-id="1:416"
-                  >
-                    <ul
-                      className="[word-break:break-word] block font-['Inter:Regular'] font-normal h-[439px] leading-[0] list-disc not-italic relative shrink-0 text-[#dde3de] text-[24px] tracking-[-0.53px] w-[452px]"
-                      data-node-id="1:417"
-                    >
-                      <li className="mb-0 ms-[36px]">
-                        <span className="leading-[31px]">{`Complete flows `}</span>
-                      </li>
-                      <li className="mb-0 ms-[36px]">
-                        <span className="leading-[31px]">{`User tests `}</span>
-                      </li>
-                      <li className="mb-0 ms-[36px]">
-                        <span className="leading-[31px]">Front/Back-end development</span>
-                      </li>
-                      <li className="mb-0 ms-[36px]">
-                        <span className="leading-[31px]">Social aspect</span>
-                      </li>
-                      <li className="mb-0 ms-[36px]">
-                        <span className="leading-[31px]">
-                          Accessibility for users with other types of disabilities
-                        </span>
-                      </li>
-                      <li className="mb-0 ms-[36px]">
-                        <span className="leading-[31px]">{`Network of accessible venues `}</span>
-                      </li>
-                      <li className="mb-0 ms-[36px]">
-                        <span className="leading-[31px]">
-                          AI for routes, suggestions and customer services
-                        </span>
-                      </li>
-                      <li className="ms-[36px]">
-                        <span className="leading-[31px]">Footprint optimization</span>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
