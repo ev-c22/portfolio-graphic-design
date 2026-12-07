@@ -114,6 +114,7 @@ export default function CaseStudyTemplate({
   functionalitiesTitle = "Functionalities",
   brandingTitle = "Branding",
   brandingPortraits,
+  toImproveTitle = "To improve",
   meta,
 }: {
   name: string;
@@ -147,6 +148,8 @@ export default function CaseStudyTemplate({
   brandingTitle?: string;
   // Images shown as circles on white under the Branding heading.
   brandingPortraits?: { src: string; alt: string }[];
+  // Heading above the Final Reflections list; an empty string removes it.
+  toImproveTitle?: string;
   // Values for the details row, keyed by label (Industry, Project type...).
   meta?: Record<string, string>;
 }) {
@@ -388,7 +391,7 @@ export default function CaseStudyTemplate({
           <section className="flex flex-col gap-10">
             <SectionTitle>FINAL REFLECTIONS</SectionTitle>
             <div className="flex flex-col gap-4">
-              <Subtitle>To improve</Subtitle>
+              {toImproveTitle ? <Subtitle>{toImproveTitle}</Subtitle> : null}
               <div className="grid gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] md:gap-16">
                 <Bullets items={loremList(8)} />
                 {showPhones ? (
