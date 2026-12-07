@@ -113,6 +113,7 @@ export default function CaseStudyTemplate({
   showInsights = true,
   functionalitiesTitle = "Functionalities",
   brandingTitle = "Branding",
+  brandingPortraits,
   meta,
 }: {
   name: string;
@@ -144,6 +145,8 @@ export default function CaseStudyTemplate({
   // Heading text for the Functionalities and Branding blocks.
   functionalitiesTitle?: string;
   brandingTitle?: string;
+  // Images shown as circles on white under the Branding heading.
+  brandingPortraits?: { src: string; alt: string }[];
   // Values for the details row, keyed by label (Industry, Project type...).
   meta?: Record<string, string>;
 }) {
@@ -347,6 +350,15 @@ export default function CaseStudyTemplate({
             <div className="flex flex-col gap-4">
               <Subtitle>{brandingTitle}</Subtitle>
               <p className="md:max-w-[700px]">{brandingText ?? LOREM}</p>
+              {brandingPortraits ? (
+                <div className="grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-8">
+                  {brandingPortraits.map((image) => (
+                    <div className="aspect-square overflow-hidden rounded-full bg-white" key={image.src}>
+                      <img alt={image.alt} className="size-full object-cover" loading="lazy" src={image.src} />
+                    </div>
+                  ))}
+                </div>
+              ) : null}
               {branding ? (
                 <div className="flex flex-col gap-3 md:gap-4">
                   {branding.map((image) => (
