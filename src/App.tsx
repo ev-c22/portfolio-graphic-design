@@ -25,6 +25,15 @@ const thumbs = (slug: string) => [1, 2, 3].map((n) => `/assets/thumbs/${slug}-${
 // Card images are the projects' hero images; each card shows a square crop of it.
 const projects: Project[] = [
   {
+    name: "Pinpoint",
+    discipline: "Branding & Product",
+    image: "/assets/cards/pinpoint-style-guide.jpg",
+    imageClass: "project-image--cover",
+    background: "#e6e6e6",
+    thumbs: thumbs("pinpoint"),
+    href: "/pinpoint",
+  },
+  {
     name: "Apprenticeships",
     discipline: "Product Design",
     image: "/assets/cards/apprenticeships-card.jpg",
@@ -52,15 +61,6 @@ const projects: Project[] = [
     background: "#d5eae5",
     thumbs: thumbs("functional-skills"),
     href: "/functional-skills",
-  },
-  {
-    name: "Pinpoint",
-    discipline: "Branding & Product",
-    image: "/assets/cards/pinpoint-style-guide.jpg",
-    imageClass: "project-image--cover",
-    background: "#e6e6e6",
-    thumbs: thumbs("pinpoint"),
-    href: "/pinpoint",
   },
   {
     name: "Mojubá Capoeira",
