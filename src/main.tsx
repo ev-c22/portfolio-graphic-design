@@ -122,7 +122,7 @@ const routes: Record<string, () => React.JSX.Element> = {
   "/mantra-lingua": () => (
     <CaseStudyTemplate
       hidePlaceholders
-      heroImage={{ src: "/assets/mantra-lingua/hero-kitaboo.png", alt: "High-Frequency Words audio books in the Kitaboo app on an iPad", transparent: true }}
+      heroImage={{ src: "/assets/mantra-lingua/hero-kitaboo.png", alt: "High-Frequency Words audio books in the Kitaboo app on an iPad", bg: "#62466B" }}
       methods={{
         title: "Methods",
         images: [
