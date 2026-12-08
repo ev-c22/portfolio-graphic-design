@@ -116,6 +116,7 @@ export default function CaseStudyTemplate({
   designFirst = false,
   hidePlaceholders = false,
   showInsights = true,
+  hideObjectives = false,
   functionalitiesTitle = "Functionalities",
   brandingTitle = "Branding",
   brandingPortraits,
@@ -148,6 +149,8 @@ export default function CaseStudyTemplate({
   hidePlaceholders?: boolean;
   // false removes the Insights heading and its text.
   showInsights?: boolean;
+  // Hides the "Objectives and team" heading and its bullets, keeping the paragraph.
+  hideObjectives?: boolean;
   // Heading text for the Functionalities and Branding blocks.
   functionalitiesTitle?: string;
   brandingTitle?: string;
@@ -235,6 +238,8 @@ export default function CaseStudyTemplate({
 
             {briefing ? (
               <p className="md:max-w-[700px]">{briefing}</p>
+            ) : hideObjectives ? (
+              <p className="md:max-w-[700px]">{LOREM_LONG}</p>
             ) : (
               <div className="flex flex-col gap-4">
                 <Subtitle>Objectives and team</Subtitle>
