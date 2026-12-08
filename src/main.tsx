@@ -121,8 +121,11 @@ const routes: Record<string, () => React.JSX.Element> = {
   ),
   "/mantra-lingua": () => (
     <CaseStudyTemplate
+      brandingTitle="Web interface"
+      functionalitiesTitle="E-books"
       hidePlaceholders
       heroImage={{ src: "/assets/mantra-lingua/hero-kitaboo.png", alt: "High-Frequency Words audio books in the Kitaboo app on an iPad", bg: "#62466B" }}
+      hideObjectives
       meta={{
         Industry: "Publishing",
         "Project type": "Various",
@@ -140,6 +143,8 @@ const routes: Record<string, () => React.JSX.Element> = {
       }}
       name="Mantra Lingua"
       showPhones={false}
+      showInsights={false}
+      toImproveTitle=""
     />
   ),
   "/other": () => <CaseStudyTemplate name="Other" />,
