@@ -62,9 +62,9 @@ const projects: Project[] = [
   {
     name: "Mojubá Capoeira",
     discipline: "Graphic Design",
-    image: "/assets/cards/mojuba-hero.jpg",
+    image: "/assets/cards/mojuba-card.jpg",
     imageClass: "project-image--cover",
-    background: "#d6d6d8",
+    background: "#000000",
     thumbs: thumbs("mojuba"),
     href: "/mojuba",
   },
