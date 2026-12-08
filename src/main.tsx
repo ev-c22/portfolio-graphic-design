@@ -121,7 +121,9 @@ const routes: Record<string, () => React.JSX.Element> = {
   ),
   "/mantra-lingua": () => (
     <CaseStudyTemplate
+      branding={[{ src: "/assets/mantra-lingua/website-imac.png", alt: "Mantra Lingua website Search By Age Groups page on an iMac", width: "75%" }]}
       brandingTitle="Web interface"
+      functionalitiesImages={[{ src: "/assets/mantra-lingua/ebook-ipad.png", alt: "Mantra Lingua e-book open on an iPad", width: "75%" }]}
       functionalitiesTitle="E-books"
       hidePlaceholders
       heroImage={{ src: "/assets/mantra-lingua/hero-kitaboo.png", alt: "High-Frequency Words audio books in the Kitaboo app on an iPad", bg: "#62466B" }}
@@ -136,9 +138,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       methods={{
         title: "",
         images: [
-          { src: "/assets/mantra-lingua/ebook-ipad.png", alt: "Mantra Lingua e-book open on an iPad", width: "75%" },
           { src: "/assets/mantra-lingua/ebooklub.jpg", alt: "Mantra Lingua e-booklub banner", width: "725px" },
-          { src: "/assets/mantra-lingua/website-imac.png", alt: "Mantra Lingua website Search By Age Groups page on an iMac", width: "75%" },
         ],
       }}
       name="Mantra Lingua"
