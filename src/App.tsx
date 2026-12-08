@@ -71,7 +71,9 @@ const projects: Project[] = [
   {
     name: "Dialogue",
     discipline: "Product Design",
-    background: "#e6e6e6",
+    image: "/assets/cards/dialogue-card.jpg",
+    imageClass: "project-image--cover",
+    background: "#ffffff",
     href: "/dialogue",
   },
   {
