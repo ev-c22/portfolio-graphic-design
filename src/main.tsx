@@ -123,6 +123,13 @@ const routes: Record<string, () => React.JSX.Element> = {
     <CaseStudyTemplate
       hidePlaceholders
       heroImage={{ src: "/assets/mantra-lingua/hero-kitaboo.png", alt: "High-Frequency Words audio books in the Kitaboo app on an iPad", bg: "#62466B" }}
+      meta={{
+        Industry: "Publishing",
+        "Project type": "Various",
+        Role: "Graphic Designer",
+        Organisation: "Mantra Lingua",
+        Location: "London",
+      }}
       methods={{
         title: "",
         images: [
