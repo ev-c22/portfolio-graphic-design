@@ -43,9 +43,8 @@ const projects: Project[] = [
   {
     name: "Functional Skills",
     discipline: "Product Design",
-    image: "/assets/cards/functional-skills-cover.jpg",
-    // Wide cover shown whole; the rest of the square is filled with its background colour.
-    imageClass: "project-image--contain",
+    image: "/assets/cards/functional-skills-card.jpg",
+    imageClass: "project-image--cover",
     background: "#d2ebe5",
     thumbs: thumbs("functional-skills"),
     href: "/functional-skills",
