@@ -124,9 +124,8 @@ const routes: Record<string, () => React.JSX.Element> = {
       hidePlaceholders
       heroImage={{ src: "/assets/mantra-lingua/hero-kitaboo.png", alt: "High-Frequency Words audio books in the Kitaboo app on an iPad", bg: "#62466B" }}
       methods={{
-        title: "Methods",
+        title: "",
         images: [
-          { src: "/assets/mantra-lingua/back-cover.jpg", alt: "High-Frequency Words back cover showing the four books in the series", width: "75%" },
           { src: "/assets/mantra-lingua/ebook-ipad.png", alt: "Mantra Lingua e-book open on an iPad", width: "75%" },
           { src: "/assets/mantra-lingua/ebooklub.jpg", alt: "Mantra Lingua e-booklub banner", width: "725px" },
           { src: "/assets/mantra-lingua/website-imac.png", alt: "Mantra Lingua website Search By Age Groups page on an iMac", width: "75%" },
