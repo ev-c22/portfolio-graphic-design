@@ -125,7 +125,7 @@ export default function CaseStudyTemplate({
   name: string;
   heroVideo?: HeroVideo;
   // Still image for the hero, shown whole on a white background.
-  heroImage?: { src: string; alt: string; transparent?: boolean };
+  heroImage?: { src: string; alt: string; transparent?: boolean; bg?: string };
   showPhones?: boolean;
   methods?: MethodsBlock;
   // Replaces the Insights heading and adds its images in two columns.
@@ -205,7 +205,7 @@ export default function CaseStudyTemplate({
               />
             </div>
           ) : heroImage ? (
-            <div className={`w-full overflow-hidden rounded ${heroImage.transparent ? "" : "bg-white"}`}>
+            <div className={`w-full overflow-hidden rounded ${heroImage.transparent || heroImage.bg ? "" : "bg-white"}`} style={heroImage.bg ? { backgroundColor: heroImage.bg } : undefined}>
               <img alt={heroImage.alt} className="block w-full" src={heroImage.src} />
             </div>
           ) : (
