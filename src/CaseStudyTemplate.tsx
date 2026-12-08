@@ -110,6 +110,7 @@ export default function CaseStudyTemplate({
   digitalAssets,
   intro,
   branding,
+  functionalitiesImages,
   brandingText,
   briefing,
   showFunctionalities = true,
@@ -136,7 +137,9 @@ export default function CaseStudyTemplate({
   // Intro paragraph next to the project title.
   intro?: string;
   // Full-width images that replace the Branding placeholders.
-  branding?: { src: string; alt: string }[];
+  branding?: { src: string; alt: string; width?: string }[];
+  // Images shown under the Functionalities bullets.
+  functionalitiesImages?: { src: string; alt: string; width?: string }[];
   // Paragraph under the Branding heading.
   brandingText?: string;
   // Text that replaces the "Objectives and team" placeholder block under Briefing.
@@ -355,6 +358,13 @@ export default function CaseStudyTemplate({
                     ))}
                   </div>
                 ) : null}
+                {functionalitiesImages ? (
+                  <div className="flex flex-col gap-3 md:gap-4">
+                    {functionalitiesImages.map((image) => (
+                      <img alt={image.alt} className="mx-auto block w-full rounded" key={image.src} loading="lazy" src={image.src} style={image.width ? { width: image.width, maxWidth: "100%" } : undefined} />
+                    ))}
+                  </div>
+                ) : null}
               </div>
             ) : null}
 
@@ -377,7 +387,7 @@ export default function CaseStudyTemplate({
               {branding ? (
                 <div className="flex flex-col gap-3 md:gap-4">
                   {branding.map((image) => (
-                    <img alt={image.alt} className="block w-full rounded" key={image.src} loading="lazy" src={image.src} />
+                    <img alt={image.alt} className="mx-auto block w-full rounded" key={image.src} loading="lazy" src={image.src} style={image.width ? { width: image.width, maxWidth: "100%" } : undefined} />
                   ))}
                 </div>
               ) : hidePlaceholders ? null : (
