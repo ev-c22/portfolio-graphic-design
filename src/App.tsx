@@ -34,7 +34,7 @@ const projects: Project[] = [
   {
     name: "School Jam",
     discipline: "UX/UI Design",
-    image: "/assets/cards/school-jam-hero.jpg",
+    image: "/assets/cards/school-jam-card.jpg",
     imageClass: "project-image--cover",
     background: "#d4ebe5",
     thumbs: thumbs("school-jam"),
@@ -77,7 +77,9 @@ const projects: Project[] = [
   {
     name: "High Life Magazine",
     discipline: "Graphic Design",
-    background: "#e6e6e6",
+    image: "/assets/cards/high-life-card.jpg",
+    imageClass: "project-image--cover",
+    background: "#d6d6d6",
     href: "/high-life-magazine",
   },
   {
