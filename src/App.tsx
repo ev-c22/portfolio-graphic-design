@@ -70,7 +70,7 @@ const projects: Project[] = [
   },
   {
     name: "Dialogue",
-    discipline: "Product Design",
+    discipline: "Graphic Design",
     image: "/assets/cards/dialogue-card.jpg",
     imageClass: "project-image--cover",
     background: "#ffffff",
