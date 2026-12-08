@@ -85,7 +85,9 @@ const projects: Project[] = [
   {
     name: "Mantra Lingua",
     discipline: "Graphic Design",
-    background: "#e6e6e6",
+    image: "/assets/cards/mantra-lingua-card.jpg",
+    imageClass: "project-image--cover",
+    background: "#8C93A8",
     href: "/mantra-lingua",
   },
   {
