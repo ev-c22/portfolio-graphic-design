@@ -264,11 +264,13 @@ html {
 .project-image {
   position: absolute;
   max-width: none;
+  /* --image-scale sizes the picture inside its card (1 = fills it). */
+  transform: scale(var(--image-scale, 1));
   transition: transform 400ms ease;
 }
 
 .project-card:hover .project-image {
-  transform: scale(1.08);
+  transform: scale(calc(var(--image-scale, 1) * 1.08));
 }
 
 /* The Figma Inter face only ships weight 400, so hover switches to Inter Bold. */
