@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import SiteFooter from "./SiteFooter";
 
 type ViewMode = "grid" | "list";
@@ -11,6 +11,8 @@ type Project = {
   background: string;
   // Which part of the wide hero image the square card shows (CSS object-position).
   imagePosition?: string;
+  // Makes the card picture bigger (over 1) or smaller (under 1) inside the card.
+  imageScale?: number;
   // Extra list-view thumbnails from the case study, shown after the hero image.
   thumbs?: string[];
   // Page opened when the project is clicked, if it has one.
@@ -27,6 +29,7 @@ const projects: Project[] = [
     discipline: "Product Design",
     image: "/assets/cards/apprenticeships-card.jpg",
     imageClass: "project-image--cover",
+    imageScale: 1.1,
     background: "#d6d6d6",
     thumbs: thumbs("apprenticeships"),
     href: "/apprenticeships",
@@ -45,7 +48,8 @@ const projects: Project[] = [
     discipline: "Product Design",
     image: "/assets/cards/functional-skills-card.jpg",
     imageClass: "project-image--cover",
-    background: "#d2ebe5",
+    imageScale: 0.9,
+    background: "#d5eae5",
     thumbs: thumbs("functional-skills"),
     href: "/functional-skills",
   },
@@ -80,6 +84,7 @@ const projects: Project[] = [
     discipline: "Graphic Design",
     image: "/assets/cards/high-life-card.jpg",
     imageClass: "project-image--cover",
+    imageScale: 1.15,
     background: "#d6d6d6",
     href: "/high-life-magazine",
   },
@@ -88,7 +93,7 @@ const projects: Project[] = [
     discipline: "Graphic Design",
     image: "/assets/cards/mantra-lingua-card.jpg",
     imageClass: "project-image--cover",
-    background: "#8C93A8",
+    background: "#62466B",
     href: "/mantra-lingua",
   },
   {
@@ -116,7 +121,10 @@ function ProjectCard({ project }: { project: Project }) {
           alt={`${project.name} project`}
           className={`project-image ${project.imageClass ?? ""}`}
           src={project.image}
-          style={project.imagePosition ? { objectPosition: project.imagePosition } : undefined}
+          style={{
+            ...(project.imagePosition ? { objectPosition: project.imagePosition } : {}),
+            ...(project.imageScale ? { "--image-scale": project.imageScale } : {}),
+          } as CSSProperties}
         />
       ) : null}
       <div className="project-caption">
