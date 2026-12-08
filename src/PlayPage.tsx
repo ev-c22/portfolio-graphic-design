@@ -271,12 +271,11 @@ export default function PlayPage() {
         <main className="flex flex-col px-4 pb-16 md:px-[14px] md:pb-8">
           <div className="relative mt-4 flex aspect-[4/3] items-center justify-center overflow-hidden rounded md:mt-[14px] md:aspect-auto md:h-[634px]">
             <img
-              alt=""
+              alt="Soft play set in light grey: a slide, steps, an arch and a ball pit with pastel balls"
               className="absolute inset-0 size-full object-cover"
-              src="/assets/play/cutting-mat.jpg"
-              style={{ transform: "scale(2.6) rotate(-8deg)", transformOrigin: "40% 75%" }}
+              src="/assets/play/soft-play-hero.jpg"
             />
-            <h1 className={`${jaro} relative text-center text-[52px] leading-[0.9] text-white md:text-[168px]`}>
+            <h1 className={`${jaro} relative text-center text-[52px] leading-[0.9] text-[#2d2327] md:text-[168px]`}>
               AI PLAYGROUND
             </h1>
           </div>
