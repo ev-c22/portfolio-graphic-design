@@ -8,7 +8,8 @@ import SiteFooter from "./SiteFooter";
 const jaro = "font-['Jaro:Regular'] [font-variation-settings:'opsz'_6]";
 
 // A grid image; "sketch" is a second image shown when the first is clicked or tapped.
-type GridImage = { src: string; alt: string; sketch?: string };
+// fit "contain" shows the whole image on white instead of filling the square.
+type GridImage = { src: string; alt: string; sketch?: string; fit?: "contain" };
 
 type PlayProject = {
   name: string;
@@ -66,6 +67,20 @@ const ceramicsImages = [
   "Cow ceramic teapot wearing blue glasses",
 ].map((alt, index) => ({ src: `/assets/play/ceramics-${index + 1}.jpg`, alt }));
 
+// Screen prints, shown whole on white so the paper margins stay.
+const screenprintImages: GridImage[] = [
+  "Screen print of two beagles in hats with blue, yellow and red shapes",
+  "Screen print of a figure with a wolf head sitting on a car, with red patterns",
+  "Screen print of a child with a pug head saying Woof, in yellow and green",
+].map((alt, index) => ({ src: `/assets/play/screenprint-${index + 1}.jpg`, alt, fit: "contain" as const }));
+
+// Digital portraits painted in Procreate.
+const portraitImages: GridImage[] = [
+  "Procreate portrait of a smiling man on an orange background",
+  "Procreate portrait of a smiling woman on a purple background with leaf shapes",
+  "Procreate portrait of a young man in a suit on a yellow-green background",
+].map((alt, index) => ({ src: `/assets/play/portrait-${index + 1}.jpg`, alt }));
+
 const mermayProject: PlayProject = {
   name: "Mermay\nnext level",
   sectionTitle: "RESEARCH",
@@ -101,9 +116,22 @@ const projects: PlayProject[] = [
     images: ceramicsImages,
     gridColumns: 4,
   },
-  // Two copies of the Mermay block, standing in for projects still to come.
-  mermayProject,
-  mermayProject,
+  {
+    name: "Screenprinting",
+    sectionTitle: "RESEARCH",
+    showTeam: true,
+    showResearch: false,
+    intro: "",
+    images: screenprintImages,
+  },
+  {
+    name: "Portraits with\nProcreate",
+    sectionTitle: "RESEARCH",
+    showTeam: true,
+    showResearch: false,
+    intro: "",
+    images: portraitImages,
+  },
 ];
 
 const intro =
@@ -200,7 +228,7 @@ function ProjectBlock({ project }: { project: PlayProject }) {
             ) : (
               <img
                 alt={image.alt}
-                className="aspect-square w-full rounded object-cover object-top"
+                className={`aspect-square w-full rounded ${image.fit === "contain" ? "bg-white object-contain" : "object-cover object-top"}`}
                 key={image.src}
                 loading="lazy"
                 src={image.src}
