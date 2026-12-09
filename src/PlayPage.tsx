@@ -28,6 +28,8 @@ type PlayProject = {
   placeholders?: number;
   // Number of grid columns; defaults to 3 (a 3x3 grid).
   gridColumns?: 3 | 4;
+  // Taller 3:4 grid images instead of squares, for portrait-shaped pictures.
+  tallImages?: boolean;
 };
 
 // Fashion collection: looks 1-10 from the Firefly series, without look 8, in grid order.
@@ -131,6 +133,7 @@ const projects: PlayProject[] = [
     showResearch: false,
     intro: "",
     images: portraitImages,
+    tallImages: true,
   },
 ];
 
@@ -228,7 +231,7 @@ function ProjectBlock({ project }: { project: PlayProject }) {
             ) : (
               <img
                 alt={image.alt}
-                className={`aspect-square w-full rounded ${image.fit === "contain" ? "bg-white object-contain" : "object-cover object-top"}`}
+                className={`${project.tallImages ? "aspect-[3/4]" : "aspect-square"} w-full rounded ${image.fit === "contain" ? "bg-white object-contain" : "object-cover object-top"}`}
                 key={image.src}
                 loading="lazy"
                 src={image.src}
