@@ -123,7 +123,8 @@ const projects: PlayProject[] = [
     sectionTitle: "RESEARCH",
     showTeam: true,
     showResearch: false,
-    intro: "",
+    intro:
+      "Hand-made silkscreens using between 4 and 6 colours on watercolour paper. This project consisted of reviving old family photos, adding animal heads to add expressiveness and humour, and to remove their identity.",
     images: screenprintImages,
   },
   {
