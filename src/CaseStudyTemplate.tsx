@@ -127,8 +127,8 @@ export default function CaseStudyTemplate({
 }: {
   name: string;
   heroVideo?: HeroVideo;
-  // Still image for the hero, shown whole on a white background.
-  heroImage?: { src: string; alt: string; transparent?: boolean; bg?: string };
+  // Still image for the hero, shown whole on a white background. contained centres it at a capped height on the bg colour.
+  heroImage?: { src: string; alt: string; transparent?: boolean; bg?: string; contained?: boolean };
   showPhones?: boolean;
   methods?: MethodsBlock;
   // Replaces the Insights heading and adds its images in two columns.
@@ -164,8 +164,8 @@ export default function CaseStudyTemplate({
   toImproveTitle?: string;
   // Values for the details row, keyed by label (Industry, Project type...).
   meta?: Record<string, string>;
-  // Replaces the Functionalities and Branding blocks with one heading, paragraph and image placeholder per name.
-  designSubtitles?: string[];
+  // Replaces the Functionalities and Branding blocks with one heading, paragraph and images (or a placeholder) each.
+  designSubtitles?: { title: string; images?: { src: string; alt: string }[] }[];
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -215,7 +215,7 @@ export default function CaseStudyTemplate({
             </div>
           ) : heroImage ? (
             <div className={`w-full overflow-hidden rounded ${heroImage.transparent || heroImage.bg ? "" : "bg-white"}`} style={heroImage.bg ? { backgroundColor: heroImage.bg } : undefined}>
-              <img alt={heroImage.alt} className="block w-full" src={heroImage.src} />
+              <img alt={heroImage.alt} className={heroImage.contained ? "mx-auto block h-auto max-h-[634px] w-auto max-w-full" : "block w-full"} src={heroImage.src} />
             </div>
           ) : (
             <Placeholder className="aspect-[4/3] w-full md:aspect-auto md:h-[634px]" />
@@ -343,11 +343,15 @@ export default function CaseStudyTemplate({
             {designFirst ? null : <SectionTitle>DESIGN</SectionTitle>}
 
             {designSubtitles ? (
-              designSubtitles.map((title) => (
+              designSubtitles.map(({ title, images }) => (
                 <div className="flex flex-col gap-4" key={title}>
                   <Subtitle>{title}</Subtitle>
                   <p className="md:max-w-[700px]">{LOREM}</p>
-                  {hidePlaceholders ? null : <Placeholder className="aspect-[4/3] w-full" />}
+                  {images ? (
+                    images.map((image) => <img alt={image.alt} className="block w-full rounded" key={image.src} loading="lazy" src={image.src} />)
+                  ) : hidePlaceholders ? null : (
+                    <Placeholder className="aspect-[4/3] w-full" />
+                  )}
                 </div>
               ))
             ) : null}
