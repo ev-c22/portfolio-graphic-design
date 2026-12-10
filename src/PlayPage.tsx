@@ -204,9 +204,9 @@ function SwitchImage({ image }: { image: GridImage & { sketch: string } }) {
 }
 
 function ProjectBlock({ project }: { project: PlayProject }) {
-  // Generous space above and below each project; the list draws one thin line between them.
+  // Space below each project, and above it the same 56px gap the first project has under the header line.
   return (
-    <article aria-label={project.name.replace("\n", " ")} className="flex flex-col pb-16 not-first:pt-16 md:pb-[120px] md:not-first:pt-[120px]">
+    <article aria-label={project.name.replace("\n", " ")} className="flex flex-col pb-16 not-first:pt-8 md:pb-[120px] md:not-first:pt-[56px]">
       <div className="flex flex-col gap-6 md:flex-row md:justify-between md:gap-10">
         <h2 className={`${jaro} whitespace-pre-line text-[56px] uppercase leading-[0.9] text-[#dde3de] md:text-[96px]`}>{project.name}</h2>
         {/* md:mt-[9px] lines the intro's capitals up with the top of the title's letters. */}
