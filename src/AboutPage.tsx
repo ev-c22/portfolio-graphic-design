@@ -224,6 +224,9 @@ export default function AboutPage() {
             ))}
           </div>
 
+          {/* Line under the mosaic, matching the one under the header. */}
+          <div aria-hidden="true" className="mx-4 mt-4 border-b border-[#dde3de] md:mx-[14px] md:mt-[14px]" />
+
           {/* About text */}
           <section
             aria-labelledby="about-title"
