@@ -117,8 +117,10 @@ const routes: Record<string, () => React.JSX.Element> = {
         Location: "London",
       }}
       intro="Layout, retouching and illustration for the Iberia's in-flight magazine/catalogue through Cedar communications agency"
+      methods={{ title: "", images: [] }}
       name="High Life Magazine"
       showPhones={false}
+      showInsights={false}
     />
   ),
   "/mantra-lingua": () => (
