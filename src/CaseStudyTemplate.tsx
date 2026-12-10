@@ -167,7 +167,7 @@ export default function CaseStudyTemplate({
   // Values for the details row, keyed by label (Industry, Project type...).
   meta?: Record<string, string>;
   // Replaces the Functionalities and Branding blocks with one heading, paragraph and images (or a placeholder) each.
-  designSubtitles?: { title: string; images?: { src: string; alt: string }[] }[];
+  designSubtitles?: { title: string; text?: string; images?: { src: string; alt: string }[] }[];
   // true removes the whole Briefing or Final Reflections section.
   hideBriefing?: boolean;
   hideReflections?: boolean;
@@ -350,10 +350,10 @@ export default function CaseStudyTemplate({
             {designFirst ? null : <SectionTitle>DESIGN</SectionTitle>}
 
             {designSubtitles ? (
-              designSubtitles.map(({ title, images }) => (
+              designSubtitles.map(({ title, text, images }) => (
                 <div className="flex flex-col gap-4" key={title}>
                   <Subtitle>{title}</Subtitle>
-                  <p className="md:max-w-[700px]">{LOREM}</p>
+                  <p className="md:max-w-[700px]">{text ?? LOREM}</p>
                   {images ? (
                     images.map((image) => <img alt={image.alt} className="block w-full rounded" key={image.src} loading="lazy" src={image.src} />)
                   ) : hidePlaceholders ? null : (
