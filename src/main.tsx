@@ -108,7 +108,15 @@ const routes: Record<string, () => React.JSX.Element> = {
   "/high-life-magazine": () => (
     <CaseStudyTemplate
       designSubtitles={[
-        { title: "Layout", images: [{ src: "/assets/high-life/layout-spread.jpg", alt: "High Life magazine open at the 8 reasons to love High Life Shop spread" }] },
+        {
+          title: "Layout",
+          images: [
+            { src: "/assets/high-life/layout-spread.jpg", alt: "High Life magazine open at the 8 reasons to love High Life Shop spread" },
+            { src: "/assets/high-life/layout-2.jpg", alt: "The High Life Shop Hot List spread of summer products" },
+            { src: "/assets/high-life/layout-3.jpg", alt: "Eve Lom beauty spread with the Perfect Cleanser" },
+            { src: "/assets/high-life/layout-4.jpg", alt: "Wellbeing spread on feel-good flying and Pure Elixir supplement" },
+          ],
+        },
         { title: "Retouching" },
         { title: "Illustration" },
       ]}
