@@ -260,14 +260,14 @@ export default function CaseStudyMoonrider() {
             <a
               href="/"
               aria-label="Eva Caldas, back to home"
-              className="[word-break:break-word] flex flex-col font-['Jaro:Regular'] justify-center leading-[0] mb-[-0.0306em] relative shrink-0 text-[52px] text-[#dde3de] text-center w-[257px]"
+              className="[word-break:break-word] flex flex-col font-['Jaro:Regular'] justify-center leading-[0] mb-[0.152em] relative shrink-0 text-[52px] text-[#dde3de] text-center w-[257px]"
               data-node-id="1:209"
               style={{ fontVariationSettings: '"opsz" 6' }}
             >
               <p className="leading-[0.8] whitespace-pre-wrap">{`EVA  CALDAS`}</p>
             </a>
             <div
-              className="content-stretch flex gap-[6px] h-[40px] items-start relative shrink-0"
+              className="content-stretch flex gap-[6px] items-start relative shrink-0"
               data-node-id="1:210"
               data-name="Container"
             >
