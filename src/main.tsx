@@ -120,6 +120,8 @@ const routes: Record<string, () => React.JSX.Element> = {
         { title: "Retouching" },
         { title: "Illustration" },
       ]}
+      hideBriefing
+      hideReflections
       heroImage={{ src: "/assets/high-life/hero-cover.jpg", alt: "Two issues of High Life Shop, the British Airways in-flight catalogue", bg: "#dde3de", contained: true }}
       meta={{
         Industry: "Retail",
