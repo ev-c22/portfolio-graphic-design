@@ -118,7 +118,7 @@ const routes: Record<string, () => React.JSX.Element> = {
           ],
         },
         { title: "Retouching", text: "I did photoretouching to mostly product photos to adapt them to the view wanted, improve the lighting or colouring." },
-        { title: "Illustration" },
+        { title: "Illustration", text: "I did some vector illustrations for ads and catalogue entries." },
       ]}
       hideBriefing
       hideReflections
