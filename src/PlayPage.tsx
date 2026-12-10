@@ -132,7 +132,8 @@ const projects: PlayProject[] = [
     sectionTitle: "RESEARCH",
     showTeam: true,
     showResearch: false,
-    intro: "",
+    intro:
+      "I created some pieces to practise my portrait and Procreate skills, as it is definitely less messy than oil or acrylic painting, plus there is much less equipment to carry around.",
     images: portraitImages,
     tallImages: true,
   },
