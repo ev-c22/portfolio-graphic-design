@@ -124,6 +124,8 @@ export default function CaseStudyTemplate({
   toImproveTitle = "To improve",
   meta,
   designSubtitles,
+  hideBriefing = false,
+  hideReflections = false,
 }: {
   name: string;
   heroVideo?: HeroVideo;
@@ -166,6 +168,9 @@ export default function CaseStudyTemplate({
   meta?: Record<string, string>;
   // Replaces the Functionalities and Branding blocks with one heading, paragraph and images (or a placeholder) each.
   designSubtitles?: { title: string; images?: { src: string; alt: string }[] }[];
+  // true removes the whole Briefing or Final Reflections section.
+  hideBriefing?: boolean;
+  hideReflections?: boolean;
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -239,6 +244,7 @@ export default function CaseStudyTemplate({
           </section>
 
           {/* Research */}
+          {hideBriefing ? null : (
           <section className="flex flex-col gap-10">
             <SectionTitle>BRIEFING</SectionTitle>
 
@@ -337,6 +343,7 @@ export default function CaseStudyTemplate({
               <Placeholder className="mx-auto aspect-[346/717] w-[72%] rounded-[44px] md:w-[346px] md:rounded-[60px]" kind="video" />
             ) : null}
           </section>
+          )}
 
           {/* Design */}
           <section className="flex flex-col gap-10">
@@ -429,6 +436,7 @@ export default function CaseStudyTemplate({
           </section>
 
           {/* Outcomes */}
+          {hideReflections ? null : (
           <section className="flex flex-col gap-10">
             <SectionTitle>FINAL REFLECTIONS</SectionTitle>
             <div className="flex flex-col gap-4">
@@ -445,6 +453,7 @@ export default function CaseStudyTemplate({
               </div>
             </div>
           </section>
+          )}
         </main>
 
       </div>
