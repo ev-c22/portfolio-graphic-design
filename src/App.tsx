@@ -260,9 +260,10 @@ export default function App() {
             About
           </h2>
           <p>
-            <span>UX/UI Designer and Researcher, </span>
-            <span>with a background in graphic design </span>
-            <span>and a focus on ethical design.</span>
+            <span>Senior Graphic Designer with </span>
+            <span>extensive experience in editorial </span>
+            <span>design, marketing, and branding </span>
+            <span>in London and in Spain.</span>
           </p>
         </section>
 
