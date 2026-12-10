@@ -305,15 +305,7 @@ export default function PlayPage() {
         </header>
 
         <main className="flex flex-col px-4 pb-16 md:px-[14px] md:pb-8">
-          {/* The banner takes the image's own shape, so nothing is cropped. */}
-          <div className="relative mt-4 aspect-[2032/912] overflow-hidden rounded md:mt-[14px]">
-            <img
-              alt="Soft play set in light grey: a slide, steps, an arch and a ball pit with pastel balls"
-              className="absolute inset-0 size-full object-cover"
-              src="/assets/play/soft-play-hero.jpg"
-            />
-            <h1 className="sr-only">AI Playground</h1>
-          </div>
+          <h1 className="sr-only">AI Playground</h1>
 
           <div className="mt-8 flex flex-col divide-y divide-[#dde3de] md:mt-[56px]">
             {projects.map((project, index) => (
