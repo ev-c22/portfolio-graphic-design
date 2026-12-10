@@ -108,11 +108,11 @@ const routes: Record<string, () => React.JSX.Element> = {
   "/high-life-magazine": () => (
     <CaseStudyTemplate
       designSubtitles={[
-        { title: "Layout", images: [{ src: "/assets/high-life/hero.jpg", alt: "High Life magazine open at the 8 reasons to love High Life Shop spread" }] },
+        { title: "Layout", images: [{ src: "/assets/high-life/layout-spread.jpg", alt: "High Life magazine open at the 8 reasons to love High Life Shop spread" }] },
         { title: "Retouching" },
         { title: "Illustration" },
       ]}
-      heroImage={{ src: "/assets/cards/high-life-card.jpg", alt: "Two issues of High Life Shop, the British Airways in-flight catalogue", bg: "#d2d2d2", contained: true }}
+      heroImage={{ src: "/assets/high-life/hero-cover.jpg", alt: "Two issues of High Life Shop, the British Airways in-flight catalogue", bg: "#dde3de", contained: true }}
       meta={{
         Industry: "Retail",
         "Project type": "Catalogue",
