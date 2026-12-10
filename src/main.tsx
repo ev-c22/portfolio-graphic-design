@@ -117,7 +117,7 @@ const routes: Record<string, () => React.JSX.Element> = {
             { src: "/assets/high-life/layout-4.jpg", alt: "Wellbeing spread on feel-good flying and Pure Elixir supplement" },
           ],
         },
-        { title: "Retouching" },
+        { title: "Retouching", text: "I did photoretouching to mostly product photos to adapt them to the view wanted, improve the lighting or colouring." },
         { title: "Illustration" },
       ]}
       hideBriefing
