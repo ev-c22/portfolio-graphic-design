@@ -117,10 +117,10 @@ const routes: Record<string, () => React.JSX.Element> = {
         Industry: "Retail",
         "Project type": "Catalogue",
         Role: "Graphic Designer",
-        Organisation: "Cedar / Iberia",
+        Organisation: "Cedar / British Airways",
         Location: "London",
       }}
-      intro="Layout, retouching and illustration for the Iberia's in-flight magazine/catalogue through Cedar communications agency"
+      intro="Layout, retouching and illustration for the British Airways in-flight magazine/catalogue through Cedar communications agency"
       methods={{ title: "", images: [] }}
       name="High Life Magazine"
       showPhones={false}
