@@ -123,6 +123,7 @@ export default function CaseStudyTemplate({
   brandingPortraits,
   toImproveTitle = "To improve",
   meta,
+  designSubtitles,
 }: {
   name: string;
   heroVideo?: HeroVideo;
@@ -163,6 +164,8 @@ export default function CaseStudyTemplate({
   toImproveTitle?: string;
   // Values for the details row, keyed by label (Industry, Project type...).
   meta?: Record<string, string>;
+  // Replaces the Functionalities and Branding blocks with one heading, paragraph and image placeholder per name.
+  designSubtitles?: string[];
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -339,7 +342,17 @@ export default function CaseStudyTemplate({
           <section className="flex flex-col gap-10">
             {designFirst ? null : <SectionTitle>DESIGN</SectionTitle>}
 
-            {showFunctionalities ? (
+            {designSubtitles ? (
+              designSubtitles.map((title) => (
+                <div className="flex flex-col gap-4" key={title}>
+                  <Subtitle>{title}</Subtitle>
+                  <p className="md:max-w-[700px]">{LOREM}</p>
+                  {hidePlaceholders ? null : <Placeholder className="aspect-[4/3] w-full" />}
+                </div>
+              ))
+            ) : null}
+
+            {!designSubtitles && showFunctionalities ? (
               <div className="flex flex-col gap-4">
                 <Subtitle>{functionalitiesTitle}</Subtitle>
                 <div className="grid gap-6 md:grid-cols-2 md:gap-16">
@@ -372,6 +385,7 @@ export default function CaseStudyTemplate({
               <Placeholder className="mx-auto aspect-[346/717] w-[72%] rounded-[44px] md:w-[346px] md:rounded-[60px]" kind="video" />
             ) : null}
 
+            {designSubtitles ? null : (
             <div className="flex flex-col gap-4">
               <Subtitle>{brandingTitle}</Subtitle>
               <p className="md:max-w-[700px]">{brandingText ?? LOREM}</p>
@@ -407,6 +421,7 @@ export default function CaseStudyTemplate({
                 </div>
               )}
             </div>
+            )}
           </section>
 
           {/* Outcomes */}
