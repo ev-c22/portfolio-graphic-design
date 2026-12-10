@@ -77,6 +77,7 @@ const projects: Project[] = [
     image: "/assets/cards/dialogue-card.jpg",
     imageClass: "project-image--cover",
     background: "#ffffff",
+    thumbs: thumbs("dialogue"),
     href: "/dialogue",
   },
   {
@@ -86,6 +87,7 @@ const projects: Project[] = [
     imageClass: "project-image--cover",
     imageScale: 1.15,
     background: "#d6d6d6",
+    thumbs: thumbs("high-life"),
     href: "/high-life-magazine",
   },
   {
@@ -94,6 +96,7 @@ const projects: Project[] = [
     image: "/assets/cards/mantra-lingua-card.jpg",
     imageClass: "project-image--cover",
     background: "#62466B",
+    thumbs: thumbs("mantra-lingua"),
     href: "/mantra-lingua",
   },
 ];
