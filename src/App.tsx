@@ -83,10 +83,10 @@ const projects: Project[] = [
   {
     name: "High Life Magazine",
     discipline: "Graphic Design",
-    image: "/assets/cards/high-life-card.jpg",
+    image: "/assets/high-life/hero-cover.jpg",
     imageClass: "project-image--cover",
     imageScale: 1.15,
-    background: "#d6d6d6",
+    background: "#dde3de",
     thumbs: thumbs("high-life"),
     href: "/high-life-magazine",
   },
