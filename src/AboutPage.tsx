@@ -17,6 +17,8 @@ type Tile = {
   image?: { file: string; alt: string; style: CSSProperties };
   // Extra photos shown one after another while the tile is hovered.
   hoverImages?: { file: string; style: CSSProperties }[];
+  // Text for the vintage grape frame that ends the hover sequence; \n starts a new line.
+  hoverText?: string;
   // Fill colour for the plain tiles without a photo.
   color?: string;
 };
@@ -40,6 +42,7 @@ const tiles: Tile[] = [
       { file: "rabo-de-peixe-2.jpg", style: { objectPosition: "42% 50%" } },
       { file: "rabo-de-peixe-3.jpg", style: { objectPosition: "37% 50%" } },
     ],
+    hoverText: "A show that stayed in my memory:\nRabo de Peixe",
   },
   { desktop: "", color: "#8c93a8" },
   {
@@ -54,6 +57,7 @@ const tiles: Tile[] = [
       { file: "wednesday-2.jpg", style: { objectPosition: "50% 22%" } },
       { file: "wednesday-3.jpg", style: { objectPosition: "47% 45%" } },
     ],
+    hoverText: "My favorite character",
   },
   {
     desktop: "",
@@ -67,6 +71,7 @@ const tiles: Tile[] = [
       { file: "rio-de-janeiro-2.jpg", style: { objectPosition: "64% 50%" } },
       { file: "rio-de-janeiro-3.jpg", style: { objectPosition: "43% 50%" } },
     ],
+    hoverText: "Now learning Portuguese",
   },
   { desktop: "", color: "#8c93a8" },
   {
@@ -94,6 +99,7 @@ const tiles: Tile[] = [
       { file: "kyoto-2.jpg", style: { objectPosition: "50% 40%" } },
       { file: "kyoto-3.jpg", style: { objectPosition: "50% 50%" } },
     ],
+    hoverText: "Country I’d love to visit",
   },
   {
     desktop: "",
@@ -107,6 +113,7 @@ const tiles: Tile[] = [
       { file: "paula-scher-2.jpg", style: { objectPosition: "29% 50%" } },
       { file: "paula-scher-3.jpg", style: { objectPosition: "47% 50%" } },
     ],
+    hoverText: "People that inspire me",
   },
 ];
 
@@ -117,7 +124,8 @@ const paragraphs = [
 ];
 
 // A tile's photo. Tiles with hoverImages step through them while hovered
-// (second state at once, third shortly after) and go back on leave.
+// (second state at once, then one every 650ms), end on a vintage grape
+// frame for hoverText, and go back on leave.
 function TilePhotos({ tile }: { tile: Tile }) {
   const [state, setState] = useState(0);
   const [hovered, setHovered] = useState(false);
@@ -129,9 +137,9 @@ function TilePhotos({ tile }: { tile: Tile }) {
       return;
     }
     setState(1);
-    if (extra.length < 2) return;
     const timer = window.setInterval(() => {
-      setState((current) => (current < extra.length ? current + 1 : current));
+      // The last state, extra.length + 1, is the vintage grape frame.
+      setState((current) => (current <= extra.length ? current + 1 : current));
     }, 650);
     return () => window.clearInterval(timer);
   }, [hovered, extra.length]);
@@ -155,6 +163,15 @@ function TilePhotos({ tile }: { tile: Tile }) {
           style={{ ...layer.style, opacity: index === state ? 1 : 0 }}
         />
       ))}
+      {extra.length > 0 ? (
+        <div
+          aria-hidden={tile.hoverText ? undefined : true}
+          className="absolute inset-0 flex items-center justify-start bg-[#45364B] p-4 text-left whitespace-pre-line font-['Inter','Inter:Regular',Arial,sans-serif] text-[18px] italic leading-[1.3] text-white md:p-6 md:text-[24px]"
+          style={{ opacity: state === layers.length ? 1 : 0 }}
+        >
+          {tile.hoverText}
+        </div>
+      ) : null}
     </div>
   );
 }
