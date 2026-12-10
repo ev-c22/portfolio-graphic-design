@@ -248,23 +248,23 @@ export default function CaseStudyMoonrider() {
         data-name="Container"
       >
         <div
-          className="content-stretch flex flex-col h-[66px] items-center relative shrink-0 w-full"
+          className="content-stretch flex flex-col items-center relative shrink-0 w-full"
           data-node-id="1:207"
           data-name="Container"
         >
           <div
-            className="border-[#dde3de] border-b border-solid content-stretch flex h-[66px] items-center justify-between pb-[14px] pt-[12px] mx-[14px] relative shrink-0 w-[calc(100%-28px)]"
+            className="border-[#dde3de] border-b border-solid content-stretch flex items-baseline justify-between py-[12px] mx-[14px] relative shrink-0 w-[calc(100%-28px)]"
             data-node-id="1:208"
             data-name="Container"
           >
             <a
               href="/"
               aria-label="Eva Caldas, back to home"
-              className="[word-break:break-word] flex flex-col font-['Jaro:Regular'] h-[62px] justify-center leading-[0] relative shrink-0 text-[52px] text-[#dde3de] text-center w-[257px]"
+              className="[word-break:break-word] flex flex-col font-['Jaro:Regular'] justify-center leading-[0] relative shrink-0 text-[52px] text-[#dde3de] text-center w-[257px]"
               data-node-id="1:209"
               style={{ fontVariationSettings: '"opsz" 6' }}
             >
-              <p className="leading-[32px] whitespace-pre-wrap">{`EVA  CALDAS`}</p>
+              <p className="leading-[0.8] whitespace-pre-wrap">{`EVA  CALDAS`}</p>
             </a>
             <div
               className="content-stretch flex gap-[6px] h-[40px] items-start relative shrink-0"
