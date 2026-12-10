@@ -124,7 +124,7 @@ const projects: PlayProject[] = [
     showTeam: true,
     showResearch: false,
     intro:
-      "Hand-made prints using between 4 and 6 colours on watercolour paper. This project consisted of reviving old family photos, adding animal heads to add expressiveness and humour, and to remove their identity.",
+      "Hand-made prints using between 3 and 6 colours on watercolour paper. This project consisted of reviving old family photos, adding animal heads to add expressiveness and humour, and to remove their identity.",
     images: screenprintImages,
   },
   {
