@@ -86,6 +86,7 @@ const tiles: Tile[] = [
       { file: "painting-2.jpg", style: { objectPosition: "40% 50%" } },
       { file: "painting-3.jpg", style: { objectPosition: "50% 80%" } },
     ],
+    hoverText: "Analogical crafts",
   },
   {
     desktop: "md:col-span-2",
