@@ -105,19 +105,19 @@ const heroPieces: { file: string; alt: string; box: CSSProperties; crop: CropBox
   {
     file: "0d392.png",
     alt: "",
-    box: { left: "65.08%", top: "15.14%", width: "16.15%", height: "36.28%" },
+    box: { left: "68%", top: "15.14%", width: "16.15%", height: "36.28%" },
     crop: crop("435.27%", "608.84%", "-146.23%", "-496.17%"),
   },
   {
     file: "c8b2b.png",
     alt: "",
-    box: { left: "25.85%", top: "44.79%", width: "11.47%", height: "31.7%" },
+    box: { left: "22.93%", top: "44.79%", width: "11.47%", height: "31.7%" },
     crop: crop("477.54%", "273.76%", "-14.39%", "-173.76%"),
   },
   {
     file: "3515f.png",
     alt: "School Jam app on a phone",
-    box: { left: "37.11%", top: "13.25%", width: "29.6%", height: "73.5%" },
+    box: { left: "34.19%", top: "6%", width: "35.44%", height: "88%" },
     crop: crop("103.59%", "100%", "-7.35%", "0%"),
   },
 ];
