@@ -58,6 +58,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       }}
       digitalAssets={{
         title: "Digital Assets",
+        text: "Assets for the digital platform where users can access more resources.",
         images: [
           { src: "/assets/functional-skills/icon-english.webp", alt: "Functional Skills English app icon" },
           { src: "/assets/functional-skills/icon-maths.webp", alt: "Functional Skills Mathematics app icon" },
