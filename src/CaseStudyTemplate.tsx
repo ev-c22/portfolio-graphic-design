@@ -298,7 +298,8 @@ export default function CaseStudyTemplate({
             </div>
             )}
 
-            {methods ? (
+            {/* methods with no images shows nothing here (its images moved elsewhere). */}
+            {methods && methods.images.length === 0 ? null : methods ? (
               <div className="flex flex-col gap-3 md:gap-4">
                 {methods.images.map((image) => (
                   <img
