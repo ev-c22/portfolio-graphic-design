@@ -92,6 +92,11 @@ const routes: Record<string, () => React.JSX.Element> = {
         { src: "/assets/dialogue/spread-branches.jpg", alt: "Dialogue spread: Our Branches tree and Branch News", width: "75%" },
         { src: "/assets/dialogue/spread-people.jpg", alt: "Dialogue spread: People, career profile interview", width: "75%" },
       ]}
+      reflections={[
+        "Dialogue was very well received by the members of the organisation, who consistently provided valuable feedback that contributed to the evolution of the magazine across its different issues.",
+        "For me, the project involved developing a clear and accessible design workflow that could be easily understood by all the officers involved in the editorial process. It also provided the opportunity to art direct photography, explore variations within the established editorial template to accommodate different types of content, and maintain visual consistency without compromising creative flexibility.",
+        "Particular attention was given to typesetting, readability and the technical preparation of files for print, ensuring a high-quality final publication.",
+      ]}
       intro="Dialogue is the magazine of the English-Speaking Union (ESU), a charitable organisation that empowers young people through communication. Featuring educational news, alumni stories, topical debates and cultural recommendations, the publication brings together a diverse range of perspectives."
       hidePlaceholders
       heroImage={{ src: "/assets/dialogue/hero.jpg", alt: "Dialogue magazine mock-up: the cover next to an open spread" }}
