@@ -350,20 +350,13 @@ export default function CaseStudySchoolJam() {
                     <B>play, not schoolwork</B>.
                   </p>
                 </div>
-                {/* Character detail: the board image turned 90°, as in the design. */}
-                <div className="relative aspect-[167/111] w-[167px] overflow-hidden md:w-full">
-                  <div
-                    className="absolute left-1/2 top-1/2 h-[150.45%] w-[66.47%] -translate-x-1/2 -translate-y-1/2 rotate-90 overflow-hidden"
-                  >
-                    <img
-                      alt="School Jam chameleon character"
-                      className="absolute max-w-none"
-                      loading="lazy"
-                      src={asset("ed513.png")}
-                      style={crop("888.83%", "419.87%", "-73.87%", "-305.45%")}
-                    />
-                  </div>
-                </div>
+                {/* Character detail: the chameleon cut out on a transparent background. */}
+                <img
+                  alt="School Jam chameleon character"
+                  className="aspect-[240/361] w-[111px] md:w-full"
+                  loading="lazy"
+                  src={asset("chameleon.png")}
+                />
                 <Crop
                   alt="School Jam style guide: Open Sans typefaces, brand colours and logo versions"
                   className="rounded-[16px] bg-white md:rounded-[25px]"
