@@ -111,6 +111,7 @@ export default function CaseStudyTemplate({
   intro,
   branding,
   functionalitiesImages,
+  functionalitiesText,
   brandingText,
   briefing,
   showFunctionalities = true,
@@ -144,6 +145,8 @@ export default function CaseStudyTemplate({
   branding?: { src: string; alt: string; width?: string }[];
   // Images shown under the Functionalities bullets.
   functionalitiesImages?: { src: string; alt: string; width?: string }[];
+  // Real body copy for the functionalities block; replaces the placeholder bullets.
+  functionalitiesText?: string;
   // Paragraph under the Branding heading.
   brandingText?: string;
   // Text that replaces the "Objectives and team" placeholder block under Briefing.
@@ -370,15 +373,19 @@ export default function CaseStudyTemplate({
             {!designSubtitles && showFunctionalities ? (
               <div className="flex flex-col gap-4">
                 <Subtitle>{functionalitiesTitle}</Subtitle>
-                <div className="grid gap-6 md:grid-cols-2 md:gap-16">
-                  <Bullets items={loremList(5)} />
-                  {showPhones ? (
-                    <div className="grid grid-cols-2 gap-3 md:gap-4">
-                      <Placeholder className="aspect-[9/19] w-full rounded-[20px]" />
-                      <Placeholder className="aspect-[9/19] w-full rounded-[20px]" />
-                    </div>
-                  ) : null}
-                </div>
+                {functionalitiesText ? (
+                  <p className="md:max-w-[700px]">{functionalitiesText}</p>
+                ) : (
+                  <div className="grid gap-6 md:grid-cols-2 md:gap-16">
+                    <Bullets items={loremList(5)} />
+                    {showPhones ? (
+                      <div className="grid grid-cols-2 gap-3 md:gap-4">
+                        <Placeholder className="aspect-[9/19] w-full rounded-[20px]" />
+                        <Placeholder className="aspect-[9/19] w-full rounded-[20px]" />
+                      </div>
+                    ) : null}
+                  </div>
+                )}
                 {showPhones ? (
                   <div className="grid grid-cols-2 gap-3 md:grid-cols-5 md:gap-4">
                     {[0, 1, 2, 3, 4].map((index) => (
