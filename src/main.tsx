@@ -86,6 +86,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       brandingTitle="Illustration"
       briefing="Template update and quarterly layout of Dialogue, the magazine for members of The English-Speaking Union education charity."
       functionalitiesTitle="Layout and Ads"
+      functionalitiesText="The project explores how editorial design can translate the organisation's values into a cohesive, engaging and accessible visual experience."
       intro="Dialogue is the magazine of the English-Speaking Union (ESU), a charitable organisation that empowers young people through communication. Featuring educational news, alumni stories, topical debates and cultural recommendations, the publication brings together a diverse range of perspectives."
       hidePlaceholders
       heroImage={{ src: "/assets/dialogue/hero.jpg", alt: "Dialogue magazine mock-up: the cover next to an open spread" }}
