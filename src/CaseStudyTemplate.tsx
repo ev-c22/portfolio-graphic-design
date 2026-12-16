@@ -338,6 +338,7 @@ export default function CaseStudyTemplate({
             {digitalAssets ? (
               <div className="flex flex-col gap-4">
                 <Subtitle>{digitalAssets.title}</Subtitle>
+                {digitalAssets.text ? <p className="md:max-w-[700px]">{digitalAssets.text}</p> : null}
                 <ImagePair images={digitalAssets.images} />
               </div>
             ) : null}
