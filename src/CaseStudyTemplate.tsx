@@ -199,7 +199,7 @@ export default function CaseStudyTemplate({
           </nav>
         </header>
 
-        <main className="flex flex-col gap-14 px-4 pb-16 pt-4 md:gap-20 md:px-[14px] md:pt-[14px]">
+        <main className="flex flex-col gap-14 px-4 pb-16 pt-4 md:gap-20 md:pb-[60px] md:px-[14px] md:pt-[14px]">
           {/* Hero. The negative bottom margin makes the gap to the details line match the gap to the header line. */}
           <div className="-mb-10 md:-mb-[66px]">
           {heroVideo ? (
