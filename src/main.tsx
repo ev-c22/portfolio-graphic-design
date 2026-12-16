@@ -85,7 +85,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       brandingText="I did hand-drawn portraits of the magazine collaborators and edited them with Photoshop."
       brandingTitle="Illustration"
       briefing="Template update and quarterly layout of Dialogue, the magazine for members of The English-Speaking Union education charity."
-      functionalitiesTitle="Layout and Ads"
+      functionalitiesTitle=""
       functionalitiesText="The project explores how editorial design can translate the organisation's values into a cohesive, engaging and accessible visual experience. I would do the layout, design ads, source images, art direct photography, illustrate, retouch pictures and prepare files for printing."
       functionalitiesImages={[
         { src: "/assets/dialogue/spread-welcome.jpg", alt: "Dialogue spread: Welcome, from the Director-General", width: "75%" },
