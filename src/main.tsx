@@ -32,8 +32,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       briefing="I was briefed to create the look and feel for a new series of resources for teachers and students, for both print and digital use."
       reflections={[
         "This project explores the importance of functional skills and their application in everyday life, education and professional environments. By connecting theoretical knowledge with practical situations, it highlights the relevance of communication, problem-solving, mathematical reasoning and digital competence.",
-        "Within the context of graphic design, these skills are particularly valuable, as design goes beyond aesthetics. It involves understanding information, communicating ideas effectively, responding to specific needs and developing practical solutions.",
-        "The project brings together these concepts to highlight the relationship between creativity and functionality. Ultimately, it reinforces the idea that effective design is not only about visual expression, but also about purpose, accessibility and the ability to respond to real-world challenges.",
+        "Within the context of graphic design, these skills are particularly valuable, as design goes beyond aesthetics. It involves understanding information, communicating ideas effectively, responding to specific needs and developing practical solutions. Effective design is not only about visual expression, but also about purpose, accessibility and the ability to respond to real-world challenges.",
       ]}
       brandingText="Style guidelines were created so external suppliers could fill in the final content confidently."
       branding={[
