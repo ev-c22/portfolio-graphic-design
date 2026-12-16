@@ -86,7 +86,7 @@ export default function CaseStudyMojuba() {
           </nav>
         </header>
 
-        <main className="flex flex-col md:pb-[15px]">
+        <main className="flex flex-col">
           {/* Hero: pale grey watercolour paper with three capoeira illustrations. */}
           <div className="relative mx-4 mt-4 aspect-[1412/634] rounded bg-[#d6d6d8] bg-[url(/assets/mojuba/hero-paper.jpg)] bg-cover bg-center md:mx-[14px] md:mt-[14px]">
             <div className="absolute" style={{ left: "30.52%", top: "4.57%", width: "36.05%" }}>
@@ -234,7 +234,7 @@ export default function CaseStudyMojuba() {
           </section>
 
           {/* T-shirts */}
-          <section className="mt-8 flex flex-col gap-6 px-4 pb-16 md:gap-8 md:pb-[72px]">
+          <section className="mt-8 flex flex-col gap-6 px-4 pb-16 md:gap-8 md:pb-[60px]">
             <h2 className={`${condensed} text-[30px] leading-[1.2] md:text-[44px] md:leading-[60px]`}>T-shirts</h2>
             <p className={`${avenir} text-[17px] md:text-[24px]`}>A selection of different t-shirts created through time.</p>
             <div className="grid w-full grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-4 md:gap-10">
