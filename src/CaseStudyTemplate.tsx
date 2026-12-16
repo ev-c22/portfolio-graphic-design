@@ -126,6 +126,7 @@ export default function CaseStudyTemplate({
   designSubtitles,
   hideBriefing = false,
   hideReflections = false,
+  reflections,
 }: {
   name: string;
   heroVideo?: HeroVideo;
@@ -171,6 +172,8 @@ export default function CaseStudyTemplate({
   // true removes the whole Briefing or Final Reflections section.
   hideBriefing?: boolean;
   hideReflections?: boolean;
+  // Real Final Reflections paragraphs; replaces the placeholder bullets.
+  reflections?: string[];
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -439,19 +442,27 @@ export default function CaseStudyTemplate({
           {hideReflections ? null : (
           <section className="flex flex-col gap-10">
             <SectionTitle>FINAL REFLECTIONS</SectionTitle>
-            <div className="flex flex-col gap-4">
-              {toImproveTitle ? <Subtitle>{toImproveTitle}</Subtitle> : null}
-              <div className="grid gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] md:gap-16">
-                <Bullets items={loremList(8)} />
-                {showPhones ? (
-                  <div className="grid grid-cols-3 gap-3 md:gap-6">
-                    {[0, 1, 2].map((index) => (
-                      <Placeholder className="aspect-[256/564] w-full rounded-[24px] md:rounded-[40px]" key={index} />
-                    ))}
-                  </div>
-                ) : null}
+            {reflections ? (
+              <div className="flex flex-col gap-4 md:max-w-[700px]">
+                {reflections.map((text) => (
+                  <p key={text}>{text}</p>
+                ))}
               </div>
-            </div>
+            ) : (
+              <div className="flex flex-col gap-4">
+                {toImproveTitle ? <Subtitle>{toImproveTitle}</Subtitle> : null}
+                <div className="grid gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] md:gap-16">
+                  <Bullets items={loremList(8)} />
+                  {showPhones ? (
+                    <div className="grid grid-cols-3 gap-3 md:gap-6">
+                      {[0, 1, 2].map((index) => (
+                        <Placeholder className="aspect-[256/564] w-full rounded-[24px] md:rounded-[40px]" key={index} />
+                      ))}
+                    </div>
+                  ) : null}
+                </div>
+              </div>
+            )}
           </section>
           )}
         </main>
