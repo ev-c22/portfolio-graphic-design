@@ -222,7 +222,7 @@ export default function CaseStudySchoolJam() {
               <div className="flex flex-col gap-6 md:grid md:grid-cols-[697fr_616fr] md:gap-[95px] md:pb-[31px]">
                 <div>
                   <p>
-                    <B>UI &amp; Visual Designer</B> in an international product team. UX decisions were led by the UX
+                    <B>UI &amp; Graphic Designer</B> in an international product team. UX decisions were led by the UX
                     designers; I owned the interface and the visual identity.
                   </p>
                   <ul className="list-disc ps-6 md:ps-[36px]">
