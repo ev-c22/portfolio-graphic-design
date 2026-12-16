@@ -373,7 +373,8 @@ export default function CaseStudyTemplate({
 
             {!designSubtitles && showFunctionalities ? (
               <div className="flex flex-col gap-4">
-                <Subtitle>{functionalitiesTitle}</Subtitle>
+                {/* An empty title hides the heading. */}
+                {functionalitiesTitle ? <Subtitle>{functionalitiesTitle}</Subtitle> : null}
                 {functionalitiesText ? (
                   <p className="md:max-w-[700px]">{functionalitiesText}</p>
                 ) : (
