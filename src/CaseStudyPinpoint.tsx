@@ -153,7 +153,7 @@ export default function CaseStudyPinpoint() {
           </nav>
         </header>
 
-        <main className="flex flex-col">
+        <main className="flex flex-col md:pb-[28px]">
           {/* Hero: teal panel with the Marketing Style Guide mock-up between the two characters. */}
           <div
             className="relative mx-4 mt-4 aspect-[1412/634] overflow-hidden rounded bg-[#2c4d56] md:mx-[14px] md:mt-[14px]"
