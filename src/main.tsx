@@ -103,7 +103,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       meta={{
         Industry: "NGOs",
         "Project type": "Editorial",
-        Role: "Graphic Designer and Illustrator",
+        Role: "Graphic Designer & Illustrator",
         Organisation: "The ESU",
         Location: "London",
       }}
