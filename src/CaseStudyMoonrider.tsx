@@ -228,6 +228,8 @@ export default function CaseStudyMoonrider() {
       const scale = Math.min(1, document.documentElement.clientWidth / 1440);
       page.style.width = scale < 1 ? "1440px" : "";
       page.style.zoom = scale < 1 ? String(scale) : "";
+      // Lets the gap before the footer stay 60 screen px at any scale.
+      page.style.setProperty("--mr-zoom", String(scale));
     };
     fit();
     window.addEventListener("resize", fit);
@@ -518,7 +520,7 @@ export default function CaseStudyMoonrider() {
             </div>
           </div>
           <div
-            className="content-stretch flex flex-col gap-[16px] items-start pb-[120px] px-[16px] relative shrink-0 w-full"
+            className="content-stretch flex flex-col gap-[16px] items-start pb-[calc(60px/var(--mr-zoom,1))] px-[16px] relative shrink-0 w-full"
             data-node-id="1:411"
           >
             <p className="font-['Inter:Regular'] leading-[31px] max-w-[900px] text-[#dde3de] text-[24px] tracking-[-0.53px]">
