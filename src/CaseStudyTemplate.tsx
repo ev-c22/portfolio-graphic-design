@@ -179,7 +179,7 @@ export default function CaseStudyTemplate({
   // Real Final Reflections paragraphs; replaces the placeholder bullets.
   reflections?: string[];
   // More projects after the main one, each under a horizontal line.
-  extraProjects?: { name: string; intro?: string; subtitle: string; text?: string; image: { src: string; alt: string }; rowImages?: { src: string; alt: string }[] }[];
+  extraProjects?: { name: string; intro?: string; subtitle: string; text?: string; image: { src: string; alt: string }; rowImages?: { src: string; alt: string }[]; cover?: { src: string; alt: string }; hideDesignTitle?: boolean }[];
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -487,9 +487,17 @@ export default function CaseStudyTemplate({
                   <h2 className={`${jaro} text-[56px] uppercase leading-[0.9] text-[#dde3de] md:text-[96px]`}>{project.name}</h2>
                   <p className="text-[19px] leading-[1.4] md:max-w-[620px] md:text-[24px]">{project.intro ?? LOREM_LONG}</p>
                 </div>
+                {project.cover ? (
+                  // Same grid as the row of images, so the cover is exactly as tall as them.
+                  <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
+                    <div className="aspect-[1278/780]">
+                      <img alt={project.cover.alt} className="block h-full w-auto max-w-none rounded" loading="lazy" src={project.cover.src} />
+                    </div>
+                  </div>
+                ) : null}
               </section>
               <section className="flex flex-col gap-10">
-                <SectionTitle>DESIGN</SectionTitle>
+                {project.hideDesignTitle ? null : <SectionTitle>DESIGN</SectionTitle>}
                 <div className="flex flex-col gap-4">
                   <Subtitle>{project.subtitle}</Subtitle>
                   <p className="md:max-w-[700px]">{project.text ?? LOREM}</p>
