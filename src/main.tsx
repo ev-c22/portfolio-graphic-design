@@ -133,11 +133,12 @@ const routes: Record<string, () => React.JSX.Element> = {
       hideReflections
       heroImage={{ src: "/assets/high-life/hero-cover-tight.jpg", alt: "Two issues of High Life Shop, the British Airways in-flight catalogue", bg: "#dde3de", contained: true }}
       meta={{
-        Industry: "Retail",
-        "Project type": "Catalogue",
-        Role: "Graphic Designer",
+        // \n starts a new line in the overview details.
+        Industry: "Retail\nPublishing\nCulture",
+        "Project type": "Catalogue\nBrochure\nBooks",
+        Role: "Graphic Designer\nIllustrator",
         Organisation: "Cedar / British Airways",
-        Location: "London",
+        Location: "London\nLas Palmas",
       }}
       intro="Layout, retouching and illustration for the British Airways in-flight magazine/catalogue through Cedar communications agency"
       methods={{ title: "", images: [] }}
