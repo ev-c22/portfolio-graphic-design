@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import SiteFooter from "./SiteFooter";
 
 // Placeholder case study page with the same structure as Moonrider.
@@ -128,6 +128,7 @@ export default function CaseStudyTemplate({
   hideBriefing = false,
   hideReflections = false,
   reflections,
+  extraProjects,
 }: {
   name: string;
   heroVideo?: HeroVideo;
@@ -177,6 +178,8 @@ export default function CaseStudyTemplate({
   hideReflections?: boolean;
   // Real Final Reflections paragraphs; replaces the placeholder bullets.
   reflections?: string[];
+  // More projects after the main one, each under a horizontal line.
+  extraProjects?: { name: string; intro?: string; subtitle: string; text?: string; image: { src: string; alt: string } }[];
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -475,6 +478,26 @@ export default function CaseStudyTemplate({
             )}
           </section>
           )}
+
+          {extraProjects?.map((project, index) => (
+            <Fragment key={index}>
+              <section className="flex flex-col gap-6 md:gap-10">
+                <hr className="border-0 border-t border-[#dde3de]" />
+                <div className="flex flex-col gap-6 md:flex-row md:justify-between">
+                  <h2 className={`${jaro} text-[56px] uppercase leading-[0.9] text-[#dde3de] md:text-[96px]`}>{project.name}</h2>
+                  <p className="text-[19px] leading-[1.4] md:max-w-[620px] md:text-[24px]">{project.intro ?? LOREM_LONG}</p>
+                </div>
+              </section>
+              <section className="flex flex-col gap-10">
+                <SectionTitle>DESIGN</SectionTitle>
+                <div className="flex flex-col gap-4">
+                  <Subtitle>{project.subtitle}</Subtitle>
+                  <p className="md:max-w-[700px]">{project.text ?? LOREM}</p>
+                  <img alt={project.image.alt} className="block w-full rounded" loading="lazy" src={project.image.src} />
+                </div>
+              </section>
+            </Fragment>
+          ))}
         </main>
 
       </div>
