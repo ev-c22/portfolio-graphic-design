@@ -165,6 +165,14 @@ const routes: Record<string, () => React.JSX.Element> = {
           hideDesignTitle: true,
           image: { src: "/assets/tributo-aos-mestres/book-spread.jpg", alt: "Tributo aos Mestres book open at the Mestre Gato Preto chapter, with a coloured pencil portrait" },
         },
+        {
+          name: "Tributo aos Mestres",
+          intro: "Layout, retouching and illustration for the British Airways in-flight magazine/catalogue through Cedar communications agency",
+          subtitle: "",
+          text: "",
+          hideDesignTitle: true,
+          image: { src: "/assets/tributo-aos-mestres/book-spread.jpg", alt: "Tributo aos Mestres book open at the Mestre Gato Preto chapter, with a coloured pencil portrait" },
+        },
       ]}
       showPhones={false}
       showInsights={false}
