@@ -116,7 +116,7 @@ const routes: Record<string, () => React.JSX.Element> = {
   ),
   "/various-editorial": () => (
     <CaseStudyTemplate
-      designIntro="I did photoretouching to mostly product photos to adapt them to the view wanted, improve the lighting or colouring. I did some vector illustrations for ads and catalogue entries."
+      hideDesignTitle
       designSubtitles={[
         {
           title: "",
