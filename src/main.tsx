@@ -169,7 +169,7 @@ const routes: Record<string, () => React.JSX.Element> = {
           ],
         },
         {
-          name: "Lanzarote &\nits Volcanoes",
+          name: "The Island of Volcanoes",
           intro: "Layout, retouching and illustration for the British Airways in-flight magazine/catalogue through Cedar communications agency",
           subtitle: "",
           text: "",
