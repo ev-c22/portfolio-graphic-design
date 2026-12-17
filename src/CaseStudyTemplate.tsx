@@ -182,7 +182,7 @@ export default function CaseStudyTemplate({
   // Body copy straight after the DESIGN heading.
   designIntro?: string;
   // More projects after the main one, each under a horizontal line.
-  extraProjects?: { name: string; intro?: string; subtitle: string; text?: string; image: { src: string; alt: string }; rowImages?: { src: string; alt: string }[]; cover?: { src: string; alt: string }; hideDesignTitle?: boolean; sameHeightRow?: { src: string; alt: string; width: number; height: number }[] }[];
+  extraProjects?: { name: string; intro?: string; subtitle: string; text?: string; image: { src: string; alt: string }; rowImages?: { src: string; alt: string }[]; cover?: { src: string; alt: string }; hideDesignTitle?: boolean; sameHeightRow?: { src: string; alt: string; width: number; height: number }[]; gridImages?: { src: string; alt: string }[] }[];
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -512,6 +512,14 @@ export default function CaseStudyTemplate({
                     <div className="flex gap-3 md:gap-4">
                       {project.sameHeightRow.map((image) => (
                         <img alt={image.alt} className="block h-auto min-w-0 rounded" key={image.src} loading="lazy" src={image.src} style={{ flex: `${image.width / image.height} 1 0%`, aspectRatio: `${image.width} / ${image.height}` }} />
+                      ))}
+                    </div>
+                  ) : null}
+                  {project.gridImages ? (
+                    // Spreads two per row on desktop, one per row on phone.
+                    <div className="grid grid-cols-1 gap-3 md:grid-cols-2 md:gap-4">
+                      {project.gridImages.map((image) => (
+                        <img alt={image.alt} className="block w-full rounded" key={image.src} loading="lazy" src={image.src} />
                       ))}
                     </div>
                   ) : null}
