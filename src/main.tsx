@@ -176,13 +176,11 @@ const routes: Record<string, () => React.JSX.Element> = {
           hideDesignTitle: true,
           image: { src: "/assets/lanzarote/cover.jpg", alt: "The Island of Volcanoes, a guide to Lanzarote geology and landscape, book cover" },
           gridImages: [
-            { src: "/assets/lanzarote/spread-1.jpg", alt: "Preámbulo spread with an 1852 nautical chart of Lanzarote" },
             { src: "/assets/lanzarote/spread-2.jpg", alt: "Spread with a diagram of the Earth's structure under the Canary Islands and a geological timeline" },
             { src: "/assets/lanzarote/spread-3.jpg", alt: "Cimientos chapter opener with a night photo of the 2021 La Palma eruption" },
             { src: "/assets/lanzarote/spread-4.jpg", alt: "Full-bleed spread of the Papagayo coastline" },
             { src: "/assets/lanzarote/spread-5.jpg", alt: "Geositios and Caliche spread with a grey information panel and rock photos" },
             { src: "/assets/lanzarote/spread-6.jpg", alt: "Volcán de Famara spread with photos of Valle de Temisa and Barranco de Teneguime" },
-            { src: "/assets/lanzarote/spread-7.jpg", alt: "Volcanic risk spread with a photo of tephra fall on La Palma" },
             { src: "/assets/lanzarote/spread-8.jpg", alt: "Viewpoints spread with a panorama of Haría and the Volcán de La Corona" },
           ],
         },
