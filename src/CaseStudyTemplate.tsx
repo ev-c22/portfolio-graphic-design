@@ -488,7 +488,7 @@ export default function CaseStudyTemplate({
               <section className="flex flex-col gap-6 md:gap-10">
                 <hr className="border-0 border-t border-[#dde3de]" />
                 <div className="flex flex-col gap-6 md:flex-row md:justify-between">
-                  <h2 className={`${jaro} text-[56px] uppercase leading-[0.9] text-[#dde3de] md:text-[96px]`}>{project.name}</h2>
+                  <h2 className={`${jaro} text-[56px] uppercase leading-[0.9] text-[#dde3de] whitespace-pre-line md:text-[96px]`}>{project.name}</h2>
                   <p className="text-[19px] leading-[1.4] md:max-w-[620px] md:text-[24px]">{project.intro ?? LOREM_LONG}</p>
                 </div>
                 {project.cover ? (
