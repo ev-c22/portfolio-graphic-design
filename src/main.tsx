@@ -119,13 +119,15 @@ const routes: Record<string, () => React.JSX.Element> = {
       designIntro="I did photoretouching to mostly product photos to adapt them to the view wanted, improve the lighting or colouring. I did some vector illustrations for ads and catalogue entries."
       designSubtitles={[
         {
-          title: "Layout",
+          title: "",
+          text: "",
           images: [
             { src: "/assets/high-life/eight-reasons-spread.jpg", alt: "High Life magazine open at the 8 reasons to love High Life Shop spread" },
           ],
         },
       ]}
       hideBriefing
+      hideMeta
       hideReflections
       heroImage={{ src: "/assets/high-life/hero-cover-tight.jpg", alt: "Two issues of High Life Shop, the British Airways in-flight catalogue", bg: "#dde3de", contained: true }}
       meta={{
@@ -144,7 +146,8 @@ const routes: Record<string, () => React.JSX.Element> = {
         {
           name: "Tesco Toys",
           intro: "Layout, retouching and illustration for the British Airways in-flight magazine/catalogue through Cedar communications agency",
-          subtitle: "Layout",
+          subtitle: "",
+          text: "",
           cover: { src: "/assets/tesco-toys/cover.jpg", alt: "Tesco The Magic of Toys catalogue cover" },
           hideDesignTitle: true,
           image: { src: "/assets/tesco-toys/peppa-spread.jpg", alt: "Tesco toy catalogue open at a Peppa Pig and pre-school spread" },
