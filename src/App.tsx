@@ -53,15 +53,6 @@ const projects: Project[] = [
     href: "/school-jam",
   },
   {
-    name: "Dialogue",
-    discipline: "Graphic Design",
-    image: "/assets/cards/dialogue-card.jpg",
-    imageClass: "project-image--cover",
-    background: "#ffffff",
-    thumbs: thumbs("dialogue"),
-    href: "/dialogue",
-  },
-  {
     name: "Mojubá Capoeira",
     discipline: "Graphic Design",
     image: "/assets/cards/mojuba-card.jpg",
@@ -69,6 +60,15 @@ const projects: Project[] = [
     background: "#000000",
     thumbs: thumbs("mojuba"),
     href: "/mojuba",
+  },
+  {
+    name: "Dialogue",
+    discipline: "Graphic Design",
+    image: "/assets/cards/dialogue-card.jpg",
+    imageClass: "project-image--cover",
+    background: "#ffffff",
+    thumbs: thumbs("dialogue"),
+    href: "/dialogue",
   },
   {
     name: "Functional Skills",
@@ -81,16 +81,6 @@ const projects: Project[] = [
     href: "/functional-skills",
   },
   {
-    name: "High Life Magazine",
-    discipline: "Graphic Design",
-    image: "/assets/high-life/hero-cover.jpg",
-    imageClass: "project-image--cover",
-    imageScale: 1.15,
-    background: "#dde3de",
-    thumbs: thumbs("high-life"),
-    href: "/high-life-magazine",
-  },
-  {
     name: "Mantra Lingua",
     discipline: "Graphic Design",
     image: "/assets/cards/mantra-lingua-card.jpg",
@@ -98,6 +88,16 @@ const projects: Project[] = [
     background: "#62466B",
     thumbs: thumbs("mantra-lingua"),
     href: "/mantra-lingua",
+  },
+  {
+    name: "Various Editorial",
+    discipline: "Graphic Design",
+    image: "/assets/high-life/hero-cover.jpg",
+    imageClass: "project-image--cover",
+    imageScale: 1.15,
+    background: "#dde3de",
+    thumbs: thumbs("high-life"),
+    href: "/high-life-magazine",
   },
 ];
 
