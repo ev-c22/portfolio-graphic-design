@@ -114,7 +114,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       showPhones={false}
     />
   ),
-  "/high-life-magazine": () => (
+  "/various-editorial": () => (
     <CaseStudyTemplate
       designSubtitles={[
         {
@@ -141,7 +141,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       }}
       intro="Layout, retouching and illustration for the British Airways in-flight magazine/catalogue through Cedar communications agency"
       methods={{ title: "", images: [] }}
-      name="High Life Magazine"
+      name="Various Editorial"
       showPhones={false}
       showInsights={false}
     />
@@ -178,6 +178,9 @@ const routes: Record<string, () => React.JSX.Element> = {
 };
 
 const path = window.location.pathname.replace(/\/+$/, "");
+// Old address of Various Editorial, kept so existing links still work.
+routes["/high-life-magazine"] = routes["/various-editorial"];
+
 const Page = routes[path] ?? App;
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
