@@ -35,7 +35,7 @@ const projects: Project[] = [
   },
   {
     name: "Apprenticeships",
-    discipline: "Product Design",
+    discipline: "Graphic Design",
     image: "/assets/cards/apprenticeships-card.jpg",
     imageClass: "project-image--cover",
     imageScale: 1.1,
@@ -72,7 +72,7 @@ const projects: Project[] = [
   },
   {
     name: "Functional Skills",
-    discipline: "Product Design",
+    discipline: "Graphic Design",
     image: "/assets/cards/functional-skills-card.jpg",
     imageClass: "project-image--cover",
     imageScale: 0.9,
