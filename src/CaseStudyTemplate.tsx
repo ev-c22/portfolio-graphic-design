@@ -182,7 +182,7 @@ export default function CaseStudyTemplate({
   // Body copy straight after the DESIGN heading.
   designIntro?: string;
   // More projects after the main one, each under a horizontal line.
-  extraProjects?: { name: string; intro?: string; subtitle: string; text?: string; image: { src: string; alt: string }; rowImages?: { src: string; alt: string }[]; cover?: { src: string; alt: string }; hideDesignTitle?: boolean; sameHeightRow?: { src: string; alt: string; width: number; height: number }[]; gridImages?: { src: string; alt: string }[] }[];
+  extraProjects?: { name: string; intro?: string; subtitle: string; text?: string; image?: { src: string; alt: string }; rowImages?: { src: string; alt: string }[]; cover?: { src: string; alt: string }; hideDesignTitle?: boolean; sameHeightRow?: { src: string; alt: string; width: number; height: number }[]; gridImages?: { src: string; alt: string }[] }[];
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -506,7 +506,7 @@ export default function CaseStudyTemplate({
                   {/* An empty subtitle or text ("") hides it. */}
                   {project.subtitle ? <Subtitle>{project.subtitle}</Subtitle> : null}
                   {project.text === "" ? null : <p className="md:max-w-[700px]">{project.text ?? LOREM}</p>}
-                  <img alt={project.image.alt} className="block w-full rounded" loading="lazy" src={project.image.src} />
+                  {project.image ? <img alt={project.image.alt} className="block w-full rounded" loading="lazy" src={project.image.src} /> : null}
                   {project.sameHeightRow ? (
                     // Images of different shapes side by side, all the same height.
                     <div className="flex gap-3 md:gap-4">
