@@ -179,7 +179,7 @@ export default function CaseStudyTemplate({
   // Real Final Reflections paragraphs; replaces the placeholder bullets.
   reflections?: string[];
   // More projects after the main one, each under a horizontal line.
-  extraProjects?: { name: string; intro?: string; subtitle: string; text?: string; image: { src: string; alt: string } }[];
+  extraProjects?: { name: string; intro?: string; subtitle: string; text?: string; image: { src: string; alt: string }; rowImages?: { src: string; alt: string }[] }[];
 }) {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
@@ -494,6 +494,13 @@ export default function CaseStudyTemplate({
                   <Subtitle>{project.subtitle}</Subtitle>
                   <p className="md:max-w-[700px]">{project.text ?? LOREM}</p>
                   <img alt={project.image.alt} className="block w-full rounded" loading="lazy" src={project.image.src} />
+                  {project.rowImages ? (
+                    <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
+                      {project.rowImages.map((image) => (
+                        <img alt={image.alt} className="block w-full rounded" key={image.src} loading="lazy" src={image.src} />
+                      ))}
+                    </div>
+                  ) : null}
                 </div>
               </section>
             </Fragment>
