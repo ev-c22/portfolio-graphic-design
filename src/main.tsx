@@ -159,7 +159,7 @@ const routes: Record<string, () => React.JSX.Element> = {
           ],
         },
         {
-          name: "Various Editorial",
+          name: "Tributo aos Mestres",
           intro: "Layout, retouching and illustration for the British Airways in-flight magazine/catalogue through Cedar communications agency",
           subtitle: "Layout",
           image: { src: "/assets/high-life/layout-spread.jpg", alt: "High Life magazine open at the 8 reasons to love High Life Shop spread" },
