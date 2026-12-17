@@ -141,7 +141,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       }}
       intro="Layout, retouching and illustration for the British Airways in-flight magazine/catalogue through Cedar communications agency"
       methods={{ title: "", images: [] }}
-      name="Various Editorial"
+      name="High Life Shop"
       // Copies of the title, intro, Design and Layout blocks, to be replaced with other projects.
       extraProjects={[
         {
