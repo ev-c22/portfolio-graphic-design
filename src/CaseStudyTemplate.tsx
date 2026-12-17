@@ -239,7 +239,7 @@ export default function CaseStudyTemplate({
               {metaLabels.map((label) => (
                 <div key={label}>
                   <dt className="text-[#dde3de]/60">{label}</dt>
-                  <dd className="font-[Arial,sans-serif] font-bold">{meta?.[label] ?? "Lorem ipsum"}</dd>
+                  <dd className="whitespace-pre-line font-[Arial,sans-serif] font-bold">{meta?.[label] ?? "Lorem ipsum"}</dd>
                 </div>
               ))}
             </dl>
