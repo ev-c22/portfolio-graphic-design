@@ -163,7 +163,7 @@ const routes: Record<string, () => React.JSX.Element> = {
           hideDesignTitle: true,
           image: { src: "/assets/tributo-aos-mestres/book-spread.jpg", alt: "Tributo aos Mestres book open at the Mestre Gato Preto chapter, with a coloured pencil portrait" },
           sameHeightRow: [
-            { src: "/assets/tributo-aos-mestres/cover.webp", alt: "Tributo aos Mestres art book cover with five portraits of capoeira mestres", width: 2000, height: 1621 },
+            { src: "/assets/tributo-aos-mestres/cover-tight.webp", alt: "Tributo aos Mestres art book cover with five portraits of capoeira mestres", width: 1253, height: 1834 },
             { src: "/assets/tributo-aos-mestres/portrait-gato-preto.webp", alt: "Coloured pencil portrait of Mestre Gato Preto playing the berimbau", width: 1414, height: 2000 },
             { src: "/assets/tributo-aos-mestres/portrait-2.webp", alt: "Coloured pencil portrait of a smiling man in purple and ochre tones", width: 1396, height: 2000 },
           ],
