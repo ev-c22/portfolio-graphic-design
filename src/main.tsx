@@ -174,7 +174,6 @@ const routes: Record<string, () => React.JSX.Element> = {
           subtitle: "",
           text: "",
           hideDesignTitle: true,
-          image: { src: "/assets/tributo-aos-mestres/book-spread.jpg", alt: "Tributo aos Mestres book open at the Mestre Gato Preto chapter, with a coloured pencil portrait" },
           gridImages: [
             { src: "/assets/lanzarote/spread-1.jpg", alt: "Preámbulo spread with an 1852 nautical chart of Lanzarote" },
             { src: "/assets/lanzarote/spread-2.jpg", alt: "Spread with a diagram of the Earth's structure under the Canary Islands and a geological timeline" },
