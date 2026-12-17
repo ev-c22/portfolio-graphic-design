@@ -149,6 +149,12 @@ const routes: Record<string, () => React.JSX.Element> = {
           intro: "Layout, retouching and illustration for the British Airways in-flight magazine/catalogue through Cedar communications agency",
           subtitle: "Layout",
           image: { src: "/assets/tesco-toys/catalogue-spread.webp", alt: "Tesco toy catalogue open at a Peppa Pig and pre-school spread" },
+          rowImages: [
+            { src: "/assets/tesco-toys/spread-1.jpg", alt: "Tesco toy catalogue stationery spread with a how to draw a reindeer activity" },
+            { src: "/assets/tesco-toys/spread-2.jpg", alt: "Tesco toy catalogue action toys spread with Grossery Gang, Yo-kai Watch and Pokémon" },
+            { src: "/assets/tesco-toys/spread-3.jpg", alt: "Tesco toy catalogue collectables spread with Shopkins and Disney Tsum Tsum" },
+            { src: "/assets/tesco-toys/spread-4.jpg", alt: "Tesco toy catalogue Sylvanian Families spread with a penguin pine cone craft" },
+          ],
         },
         {
           name: "Various Editorial",
