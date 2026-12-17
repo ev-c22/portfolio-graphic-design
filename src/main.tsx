@@ -174,6 +174,7 @@ const routes: Record<string, () => React.JSX.Element> = {
           subtitle: "",
           text: "",
           hideDesignTitle: true,
+          image: { src: "/assets/lanzarote/cover.jpg", alt: "The Island of Volcanoes, a guide to Lanzarote geology and landscape, book cover" },
           gridImages: [
             { src: "/assets/lanzarote/spread-1.jpg", alt: "Preámbulo spread with an 1852 nautical chart of Lanzarote" },
             { src: "/assets/lanzarote/spread-2.jpg", alt: "Spread with a diagram of the Earth's structure under the Canary Islands and a geological timeline" },
