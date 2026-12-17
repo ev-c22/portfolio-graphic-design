@@ -131,6 +131,7 @@ export default function CaseStudyTemplate({
   reflections,
   extraProjects,
   designIntro,
+  hideDesignTitle,
 }: {
   name: string;
   heroVideo?: HeroVideo;
@@ -183,6 +184,7 @@ export default function CaseStudyTemplate({
   reflections?: string[];
   // Body copy straight after the DESIGN heading.
   designIntro?: string;
+  hideDesignTitle?: boolean;
   // More projects after the main one, each under a horizontal line.
   extraProjects?: { name: string; intro?: string; subtitle: string; text?: string; image?: { src: string; alt: string }; rowImages?: { src: string; alt: string }[]; cover?: { src: string; alt: string }; hideDesignTitle?: boolean; sameHeightRow?: { src: string; alt: string; width: number; height: number }[]; gridImages?: { src: string; alt: string }[] }[];
 }) {
@@ -363,7 +365,7 @@ export default function CaseStudyTemplate({
 
           {/* Design */}
           <section className="flex flex-col gap-10">
-            {designFirst ? null : <SectionTitle>DESIGN</SectionTitle>}
+            {designFirst || hideDesignTitle ? null : <SectionTitle>DESIGN</SectionTitle>}
             {designIntro ? <p className="md:max-w-[700px]">{designIntro}</p> : null}
 
             {designSubtitles ? (
