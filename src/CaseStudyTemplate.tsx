@@ -124,6 +124,7 @@ export default function CaseStudyTemplate({
   brandingPortraits,
   toImproveTitle = "To improve",
   meta,
+  hideMeta,
   designSubtitles,
   hideBriefing = false,
   hideReflections = false,
@@ -172,6 +173,7 @@ export default function CaseStudyTemplate({
   toImproveTitle?: string;
   // Values for the details row, keyed by label (Industry, Project type...).
   meta?: Record<string, string>;
+  hideMeta?: boolean;
   // Replaces the Functionalities and Branding blocks with one heading, paragraph and images (or a placeholder) each.
   designSubtitles?: { title: string; text?: string; images?: { src: string; alt: string }[] }[];
   // true removes the whole Briefing or Final Reflections section.
@@ -241,14 +243,14 @@ export default function CaseStudyTemplate({
 
           {/* Overview */}
           <section className="flex flex-col gap-6 md:gap-10">
-            <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-[#dde3de] py-4 text-[15px] md:flex md:justify-between md:text-[24px]">
+            {hideMeta ? null : (<dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-[#dde3de] py-4 text-[15px] md:flex md:justify-between md:text-[24px]">
               {metaLabels.map((label) => (
                 <div key={label}>
                   <dt className="text-[#dde3de]/60">{label}</dt>
                   <dd className="whitespace-pre-line font-[Arial,sans-serif] font-bold">{meta?.[label] ?? "Lorem ipsum"}</dd>
                 </div>
               ))}
-            </dl>
+            </dl>)}
             <div className="flex flex-col gap-6 md:flex-row md:justify-between">
               <h1 className={`${jaro} text-[56px] uppercase leading-[0.9] text-[#dde3de] md:text-[96px]`}>{name}</h1>
               <p className="text-[19px] leading-[1.4] md:max-w-[620px] md:text-[24px]">{intro ?? LOREM_LONG}</p>
@@ -366,9 +368,9 @@ export default function CaseStudyTemplate({
 
             {designSubtitles ? (
               designSubtitles.map(({ title, text, images }) => (
-                <div className="flex flex-col gap-4" key={title}>
-                  <Subtitle>{title}</Subtitle>
-                  <p className="md:max-w-[700px]">{text ?? LOREM}</p>
+                <div className="flex flex-col gap-4" key={title || "design-subtitle"}>
+                  {title ? <Subtitle>{title}</Subtitle> : null}
+                  {text === "" ? null : <p className="md:max-w-[700px]">{text ?? LOREM}</p>}
                   {images ? (
                     images.map((image) => <img alt={image.alt} className="block w-full rounded" key={image.src} loading="lazy" src={image.src} />)
                   ) : hidePlaceholders ? null : (
