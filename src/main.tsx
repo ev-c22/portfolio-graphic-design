@@ -121,7 +121,7 @@ const routes: Record<string, () => React.JSX.Element> = {
         {
           title: "Layout",
           images: [
-            { src: "/assets/high-life/layout-spread.jpg", alt: "High Life magazine open at the 8 reasons to love High Life Shop spread" },
+            { src: "/assets/high-life/eight-reasons-spread.jpg", alt: "High Life magazine open at the 8 reasons to love High Life Shop spread" },
             { src: "/assets/high-life/layout-2.jpg", alt: "The High Life Shop Hot List spread of summer products" },
             { src: "/assets/high-life/layout-4.jpg", alt: "Wellbeing spread on feel-good flying and Pure Elixir supplement" },
           ],
@@ -149,7 +149,7 @@ const routes: Record<string, () => React.JSX.Element> = {
           subtitle: "Layout",
           cover: { src: "/assets/tesco-toys/cover.jpg", alt: "Tesco The Magic of Toys catalogue cover" },
           hideDesignTitle: true,
-          image: { src: "/assets/tesco-toys/catalogue-spread.webp", alt: "Tesco toy catalogue open at a Peppa Pig and pre-school spread" },
+          image: { src: "/assets/tesco-toys/peppa-spread.jpg", alt: "Tesco toy catalogue open at a Peppa Pig and pre-school spread" },
           rowImages: [
             { src: "/assets/tesco-toys/spread-1.jpg", alt: "Tesco toy catalogue stationery spread with a how to draw a reindeer activity" },
             { src: "/assets/tesco-toys/spread-2.jpg", alt: "Tesco toy catalogue action toys spread with Grossery Gang, Yo-kai Watch and Pokémon" },
