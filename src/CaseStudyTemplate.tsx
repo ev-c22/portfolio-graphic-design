@@ -245,7 +245,7 @@ export default function CaseStudyTemplate({
 
           {/* Overview */}
           <section className="flex flex-col gap-6 md:gap-10">
-            {hideMeta ? null : (<dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-[#dde3de] py-4 text-[15px] md:flex md:justify-between md:text-[24px]">
+            {hideMeta ? <hr className="border-0 border-t border-[#dde3de]" /> : (<dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-y border-[#dde3de] py-4 text-[15px] md:flex md:justify-between md:text-[24px]">
               {metaLabels.map((label) => (
                 <div key={label}>
                   <dt className="text-[#dde3de]/60">{label}</dt>
