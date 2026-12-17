@@ -171,7 +171,7 @@ const routes: Record<string, () => React.JSX.Element> = {
           ],
         },
         {
-          name: "Tributo aos Mestres",
+          name: "Lanzarote and its Volcanoes",
           intro: "Layout, retouching and illustration for the British Airways in-flight magazine/catalogue through Cedar communications agency",
           subtitle: "",
           text: "",
