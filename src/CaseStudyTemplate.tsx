@@ -503,8 +503,9 @@ export default function CaseStudyTemplate({
               <section className="flex flex-col gap-10">
                 {project.hideDesignTitle ? null : <SectionTitle>DESIGN</SectionTitle>}
                 <div className="flex flex-col gap-4">
-                  <Subtitle>{project.subtitle}</Subtitle>
-                  <p className="md:max-w-[700px]">{project.text ?? LOREM}</p>
+                  {/* An empty subtitle or text ("") hides it. */}
+                  {project.subtitle ? <Subtitle>{project.subtitle}</Subtitle> : null}
+                  {project.text === "" ? null : <p className="md:max-w-[700px]">{project.text ?? LOREM}</p>}
                   <img alt={project.image.alt} className="block w-full rounded" loading="lazy" src={project.image.src} />
                   {project.rowImages ? (
                     <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
