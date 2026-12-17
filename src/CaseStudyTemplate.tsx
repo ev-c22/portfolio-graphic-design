@@ -129,6 +129,7 @@ export default function CaseStudyTemplate({
   hideReflections = false,
   reflections,
   extraProjects,
+  designIntro,
 }: {
   name: string;
   heroVideo?: HeroVideo;
@@ -178,6 +179,8 @@ export default function CaseStudyTemplate({
   hideReflections?: boolean;
   // Real Final Reflections paragraphs; replaces the placeholder bullets.
   reflections?: string[];
+  // Body copy straight after the DESIGN heading.
+  designIntro?: string;
   // More projects after the main one, each under a horizontal line.
   extraProjects?: { name: string; intro?: string; subtitle: string; text?: string; image: { src: string; alt: string }; rowImages?: { src: string; alt: string }[]; cover?: { src: string; alt: string }; hideDesignTitle?: boolean }[];
 }) {
@@ -359,6 +362,7 @@ export default function CaseStudyTemplate({
           {/* Design */}
           <section className="flex flex-col gap-10">
             {designFirst ? null : <SectionTitle>DESIGN</SectionTitle>}
+            {designIntro ? <p className="md:max-w-[700px]">{designIntro}</p> : null}
 
             {designSubtitles ? (
               designSubtitles.map(({ title, text, images }) => (
