@@ -191,7 +191,7 @@ export default function CaseStudyTemplate({
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de] md:text-[24px] md:leading-[1.3]">
       <div className="mx-auto max-w-[1440px]">
-        <header className="grid grid-cols-[1fr_auto] items-end gap-3 border-b border-[#dde3de] mx-4 py-3 md:mx-[14px] md:grid-cols-[1fr_auto_1fr]">
+        <header className="grid grid-cols-[1fr_auto] items-end gap-3 border-b border-[#dde3de] mx-4 py-3 md:mx-[14px] md:grid-cols-[minmax(max-content,1fr)_auto_minmax(max-content,1fr)]">
           <a
             aria-label="Eva Caldas, back to home"
             className={`col-span-2 md:col-span-1 md:col-start-2 md:row-start-1 ${jaro} text-[44px] leading-[1] md:leading-[0.8] md:mb-[0.152em] text-[#dde3de] md:text-[52px]`}
@@ -199,7 +199,7 @@ export default function CaseStudyTemplate({
           >
             EVA&nbsp;&nbsp;CALDAS
           </a>
-          <nav aria-label="Primary navigation" className="md:col-start-1 md:row-start-1 flex flex-wrap gap-1.5 text-[16px] md:text-[21px]">
+          <nav aria-label="Primary navigation" className="md:col-start-1 md:row-start-1 flex flex-wrap md:flex-nowrap gap-1.5 text-[16px] md:text-[21px]">
             <a aria-current="page" className={`${navLink} border-[#dde3de] bg-[#dde3de] text-[#2d2327]`} href="/">
               Work
             </a>
