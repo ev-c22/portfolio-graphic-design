@@ -174,10 +174,10 @@ function BrandingLabel({ children }: { children: ReactNode }) {
 function CaseStudyMoonriderMobile() {
   return (
     <div className="moonrider-page min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[17px] leading-[1.45] text-[#dde3de]">
-      <header className="flex flex-col gap-3 border-b border-[#dde3de] mx-4 pb-3 pt-3">
+      <header className="grid grid-cols-[1fr_auto] items-end gap-3 border-b border-[#dde3de] mx-4 pb-3 pt-3">
         <a
           aria-label="Eva Caldas, back to home"
-          className={`${jaro} text-[44px] leading-[1] text-[#dde3de]`}
+          className={`col-span-2 ${jaro} text-[44px] leading-[1] text-[#dde3de]`}
           href="/"
         >
           EVA&nbsp;&nbsp;CALDAS
@@ -196,6 +196,7 @@ function CaseStudyMoonriderMobile() {
             Contact
           </a>
         </nav>
+        <p className="justify-self-end pb-[3px] text-[16px] text-[#dde3de]">Barcelona</p>
       </header>
 
       <main className="flex flex-col gap-14 px-4 pb-24 pt-4">
