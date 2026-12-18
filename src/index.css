@@ -426,7 +426,10 @@ footer {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
-  min-height: 245px;
+  align-content: start;
+  /* Fills the screen, so Contact scrolls to a full-screen footer. */
+  min-height: 100vh;
+  min-height: 100svh;
   padding: 16px 16px 76px;
   color: #dde3de;
   background: #121212;
@@ -571,7 +574,6 @@ footer {
   footer {
     grid-template-columns: 1fr;
     gap: 44px;
-    min-height: 300px;
     padding: 16px 10px 48px;
     font-size: 17px;
     line-height: 27px;
