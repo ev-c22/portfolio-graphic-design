@@ -96,7 +96,7 @@ const projects: Project[] = [
     imageClass: "project-image--cover",
     imageScale: 1.15,
     background: "#dde3de",
-    thumbs: thumbs("high-life"),
+    thumbs: thumbs("various-editorial"),
     href: "/various-editorial",
   },
 ];
