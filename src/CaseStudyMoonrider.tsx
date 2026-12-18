@@ -255,21 +255,21 @@ export default function CaseStudyMoonrider() {
           data-name="Container"
         >
           <div
-            className="border-[#dde3de] border-b border-solid content-stretch flex items-end justify-between py-[12px] mx-[14px] relative shrink-0 w-[calc(100%-28px)]"
+            className="border-[#dde3de] border-b border-solid grid grid-cols-[1fr_auto_1fr] items-end py-[12px] mx-[14px] relative shrink-0 w-[calc(100%-28px)]"
             data-node-id="1:208"
             data-name="Container"
           >
             <a
               href="/"
               aria-label="Eva Caldas, back to home"
-              className="[word-break:break-word] flex flex-col font-['Jaro:Regular'] justify-center leading-[0] mb-[0.152em] relative shrink-0 text-[52px] text-[#dde3de] text-center w-[257px]"
+              className="col-start-2 row-start-1 [word-break:break-word] flex flex-col font-['Jaro:Regular'] justify-center leading-[0] mb-[0.152em] relative shrink-0 text-[52px] text-[#dde3de] text-center w-[257px]"
               data-node-id="1:209"
               style={{ fontVariationSettings: '"opsz" 6' }}
             >
               <p className="leading-[0.8] whitespace-pre-wrap">{`EVA  CALDAS`}</p>
             </a>
             <div
-              className="content-stretch flex gap-[6px] items-start relative shrink-0"
+              className="col-start-1 row-start-1 justify-self-start content-stretch flex gap-[6px] items-start relative shrink-0"
               data-node-id="1:210"
               data-name="Container"
             >
@@ -322,6 +322,7 @@ export default function CaseStudyMoonrider() {
                 </div>
               </a>
             </div>
+            <p className="col-start-3 row-start-1 justify-self-end pb-[5px] font-['Inter:Regular'] text-[21px] leading-[32px] text-[#dde3de]">Barcelona</p>
           </div>
         </div>
         <div
