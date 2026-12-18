@@ -235,9 +235,9 @@ export default function AboutPage() {
             <h1 className={`${jaro} text-[64px] leading-[0.9] text-[#dde3de] md:text-[90px]`} id="about-title">
               ABOUT
             </h1>
-            <div className="text-[18px] leading-[1.45] md:w-[871px] md:shrink-0 md:text-justify md:text-[26px] md:leading-[31px]">
+            <div className="flex flex-col gap-[1lh] text-left text-[18px] leading-[1.45] md:w-[871px] md:shrink-0 md:text-[26px] md:leading-[31px]">
               {paragraphs.map((text, index) => (
-                <p className={index === 0 ? "indent-10" : undefined} key={index}>
+                <p key={index}>
                   {text}
                 </p>
               ))}
