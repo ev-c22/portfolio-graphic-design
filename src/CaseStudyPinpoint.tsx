@@ -129,15 +129,15 @@ export default function CaseStudyPinpoint() {
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[#dde3de]">
       <div className="mx-auto max-w-[1440px] overflow-x-clip">
-        <header className="flex flex-col gap-3 border-b border-[#dde3de] mx-4 py-3 md:flex-row md:items-end md:justify-between md:mx-[14px]">
+        <header className="grid grid-cols-[1fr_auto] items-end gap-3 border-b border-[#dde3de] mx-4 py-3 md:mx-[14px] md:grid-cols-[1fr_auto_1fr]">
           <a
             aria-label="Eva Caldas, back to home"
-            className={`${jaro} text-[44px] leading-[1] md:leading-[0.8] md:mb-[0.152em] text-[#dde3de] md:text-[52px]`}
+            className={`col-span-2 md:col-span-1 md:col-start-2 md:row-start-1 ${jaro} text-[44px] leading-[1] md:leading-[0.8] md:mb-[0.152em] text-[#dde3de] md:text-[52px]`}
             href="/"
           >
             EVA&nbsp;&nbsp;CALDAS
           </a>
-          <nav aria-label="Primary navigation" className="flex flex-wrap gap-1.5 text-[16px] text-[#dde3de] md:text-[21px] md:leading-[32px]">
+          <nav aria-label="Primary navigation" className="md:col-start-1 md:row-start-1 flex flex-wrap gap-1.5 text-[16px] text-[#dde3de] md:text-[21px] md:leading-[32px]">
             <a aria-current="page" className={`${navLink} border-[#dde3de] bg-[#dde3de] text-[#2d2327]`} href="/">
               Work
             </a>
@@ -151,6 +151,7 @@ export default function CaseStudyPinpoint() {
               Contact
             </a>
           </nav>
+          <p className="justify-self-end pb-[3px] text-[16px] text-[#dde3de] md:col-start-3 md:row-start-1 md:pb-[5px] md:text-[21px] md:leading-[32px]">Barcelona</p>
         </header>
 
         <main className="flex flex-col md:pb-[28px]">
