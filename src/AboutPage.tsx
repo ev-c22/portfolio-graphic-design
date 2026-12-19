@@ -271,7 +271,7 @@ export default function AboutPage() {
           {/* About text */}
           <section
             aria-labelledby="about-title"
-            className="flex flex-col gap-6 px-4 pb-20 pt-[60px] md:flex-row md:justify-between md:gap-10 md:px-[20px] md:pb-[110px] md:pt-[60px]"
+            className="flex flex-col gap-6 px-4 pb-20 pt-[51px] md:flex-row md:justify-between md:gap-10 md:px-[20px] md:pb-[110px] md:pt-[47px]"
           >
             <h1 className={`${jaro} text-[64px] leading-[0.9] text-[#dde3de] md:text-[90px]`} id="about-title">
               ABOUT
