@@ -126,13 +126,15 @@ const paragraphs = [
 // A tile's photo. Tiles with hoverImages step through them while hovered
 // (second state at once, then one every 650ms), end on a vintage grape
 // frame for hoverText, and go back on leave.
-function TilePhotos({ tile }: { tile: Tile }) {
+// `auto` plays the same sequence without a hover, for the page's autoplay.
+function TilePhotos({ tile, auto = false }: { tile: Tile; auto?: boolean }) {
   const [state, setState] = useState(0);
   const [hovered, setHovered] = useState(false);
   const extra = tile.hoverImages ?? [];
+  const active = hovered || auto;
 
   useEffect(() => {
-    if (!hovered || extra.length === 0) {
+    if (!active || extra.length === 0) {
       setState(0);
       return;
     }
@@ -142,7 +144,7 @@ function TilePhotos({ tile }: { tile: Tile }) {
       setState((current) => (current <= extra.length ? current + 1 : current));
     }, 650);
     return () => window.clearInterval(timer);
-  }, [hovered, extra.length]);
+  }, [active, extra.length]);
 
   if (!tile.image) return null;
   const layers = [{ file: tile.image.file, style: tile.image.style }, ...extra];
@@ -178,7 +180,43 @@ function TilePhotos({ tile }: { tile: Tile }) {
 
 const navLink ="rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 
+// Tiles that have a hover sequence, in page order, for the autoplay.
+const interactiveTiles = tiles.flatMap((tile, index) => (tile.hoverImages?.length ? [index] : []));
+
+// Plays each tile's sequence by itself, one tile after another, in a loop:
+// photos every 650ms, then the text frame held for a moment. It pauses while
+// the pointer is over the mosaic, and stays off for people who ask for
+// reduced motion.
+function useAutoplay(paused: boolean) {
+  const [current, setCurrent] = useState<number | null>(null);
+
+  useEffect(() => {
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (paused || reduced || interactiveTiles.length === 0) {
+      setCurrent(null);
+      return;
+    }
+    let step = 0;
+    let timer = 0;
+    const play = () => {
+      setCurrent(interactiveTiles[step % interactiveTiles.length]);
+      timer = window.setTimeout(() => {
+        setCurrent(null);
+        step += 1;
+        timer = window.setTimeout(play, 500);
+      }, 3400);
+    };
+    timer = window.setTimeout(play, 800);
+    return () => window.clearTimeout(timer);
+  }, [paused]);
+
+  return current;
+}
+
 export default function AboutPage() {
+  const [pointerInMosaic, setPointerInMosaic] = useState(false);
+  const autoTile = useAutoplay(pointerInMosaic);
+
   return (
     <div className="min-h-screen bg-[#2d2327] font-['Inter:Regular'] text-[#dde3de]">
       <div className="mx-auto max-w-[1440px]">
@@ -209,7 +247,10 @@ export default function AboutPage() {
 
         <main>
           {/* Photo mosaic */}
-          <div className="grid grid-flow-dense auto-rows-[44vw] grid-cols-2 gap-2.5 px-4 pt-4 md:auto-rows-[min(21.4vw,308px)] md:grid-cols-6 md:gap-x-[17px] md:gap-y-[18px] md:px-[14px] md:pt-[14px]">
+          <div
+            onMouseEnter={() => setPointerInMosaic(true)}
+            onMouseLeave={() => setPointerInMosaic(false)}
+            className="grid grid-flow-dense auto-rows-[44vw] grid-cols-2 gap-2.5 px-4 pt-4 md:auto-rows-[min(21.4vw,308px)] md:grid-cols-6 md:gap-x-[17px] md:gap-y-[18px] md:px-[14px] md:pt-[14px]">
             {tiles.map((tile, index) => (
               <div
                 className={`relative overflow-hidden rounded ${tile.desktop} ${
@@ -219,7 +260,7 @@ export default function AboutPage() {
                 style={{ backgroundColor: tile.color ?? "#000" }}
                 aria-hidden={tile.image ? undefined : true}
               >
-                {tile.image ? <TilePhotos tile={tile} /> : null}
+                {tile.image ? <TilePhotos auto={autoTile === index} tile={tile} /> : null}
               </div>
             ))}
           </div>
