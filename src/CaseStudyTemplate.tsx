@@ -94,7 +94,7 @@ type HeroVideo = { src: string; background: string; label: string };
 // Optional replacement for the second Briefing block: its own heading and full-width images.
 type MethodsBlock = {
   title: string;
-  images: { src: string; alt: string; width?: string }[];
+  images: { src: string; alt: string; width?: string; caption?: string }[];
   text?: string;
   imageWidth?: string;
 };
@@ -268,7 +268,8 @@ export default function CaseStudyTemplate({
           <section className="flex flex-col gap-10">
             {hideBriefingTitle ? null : <SectionTitle>BRIEFING</SectionTitle>}
 
-            {briefing ? (
+            {/* An empty briefing ("") shows no text at all. */}
+            {briefing === "" ? null : briefing ? (
               <p className="md:max-w-[700px]">{briefing}</p>
             ) : hideObjectives ? (
               <p className="md:max-w-[700px]">{LOREM_LONG}</p>
@@ -316,14 +317,18 @@ export default function CaseStudyTemplate({
             {methods && methods.images.length === 0 ? null : methods ? (
               <div className="flex flex-col gap-3 md:gap-4">
                 {methods.images.map((image) => (
-                  <img
-                    alt={image.alt}
-                    className="mx-auto block w-full rounded"
-                    key={image.src}
-                    loading="lazy"
-                    src={image.src}
-                    style={image.width ?? methods.imageWidth ? { width: image.width ?? methods.imageWidth, maxWidth: "100%" } : undefined}
-                  />
+                  <figure className="flex flex-col gap-2" key={image.src}>
+                    <img
+                      alt={image.alt}
+                      className="mx-auto block w-full rounded"
+                      loading="lazy"
+                      src={image.src}
+                      style={image.width ?? methods.imageWidth ? { width: image.width ?? methods.imageWidth, maxWidth: "100%" } : undefined}
+                    />
+                    {image.caption ? (
+                      <figcaption className="text-center text-[15px] leading-[1.4] md:text-[18px]">{image.caption}</figcaption>
+                    ) : null}
+                  </figure>
                 ))}
               </div>
             ) : (
