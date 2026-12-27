@@ -196,7 +196,7 @@ const routes: Record<string, () => React.JSX.Element> = {
     <CaseStudyTemplate
       branding={[{ src: "/assets/mantra-lingua/website-imac.png", alt: "Mantra Lingua website Search By Age Groups page on an iMac", width: "75%" }]}
       brandingTitle="Web interface"
-      functionalitiesImages={[{ src: "/assets/mantra-lingua/ebook-ipad.png", alt: "Mantra Lingua e-book open on an iPad", width: "75%" }, { src: "/assets/mantra-lingua/ebook-ipad-2-hd.webp", alt: "Bilingual German and English e-book about Sly the fox, open on an iPad", width: "75%" }, { src: "/assets/mantra-lingua/ebook-ipad-3-hd.webp", alt: "Bilingual Japanese and English e-book open on an iPad", width: "75%" }]}
+      functionalitiesImages={[{ src: "/assets/mantra-lingua/ebook-ipad-2-hd.webp", alt: "Bilingual German and English e-book about Sly the fox, open on an iPad", width: "75%" }, { src: "/assets/mantra-lingua/ebook-ipad-3-hd.webp", alt: "Bilingual Japanese and English e-book open on an iPad", width: "75%" }]}
       functionalitiesTitle="E-books"
       functionalitiesText="A selection of page layouts designed for an ever-expanding library of bilingual picture books, pairing English with a diverse range of languages."
       brandingText="Web layout proposal and digital assets for the company's website."
