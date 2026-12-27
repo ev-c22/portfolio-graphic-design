@@ -216,6 +216,7 @@ const routes: Record<string, () => React.JSX.Element> = {
         ],
       }}
       name="Mantra Lingua"
+      intro="Mantra Lingua is a London-based publishing house specialising in bilingual educational books for children. My role focused primarily on eBook layout design and the creation of artwork for interactive digital learning activities. My responsibilities also included designing marketing collateral, product packaging, promotional artwork, event materials and a range of digital assets for the web."
       showPhones={false}
       showInsights={false}
       toImproveTitle=""
