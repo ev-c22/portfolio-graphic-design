@@ -132,6 +132,7 @@ export default function CaseStudyTemplate({
   extraProjects,
   designIntro,
   hideDesignTitle,
+  hideBriefingTitle,
 }: {
   name: string;
   heroVideo?: HeroVideo;
@@ -185,6 +186,8 @@ export default function CaseStudyTemplate({
   // Body copy straight after the DESIGN heading.
   designIntro?: string;
   hideDesignTitle?: boolean;
+  // true removes only the BRIEFING heading, keeping the section below it.
+  hideBriefingTitle?: boolean;
   // More projects after the main one, each under a horizontal line.
   extraProjects?: { name: string; intro?: string; subtitle: string; text?: string; image?: { src: string; alt: string }; rowImages?: { src: string; alt: string }[]; cover?: { src: string; alt: string }; hideDesignTitle?: boolean; sameHeightRow?: { src: string; alt: string; width: number; height: number }[]; gridImages?: { src: string; alt: string }[] }[];
 }) {
@@ -263,7 +266,7 @@ export default function CaseStudyTemplate({
           {/* Research */}
           {hideBriefing ? null : (
           <section className="flex flex-col gap-10">
-            <SectionTitle>BRIEFING</SectionTitle>
+            {hideBriefingTitle ? null : <SectionTitle>BRIEFING</SectionTitle>}
 
             {briefing ? (
               <p className="md:max-w-[700px]">{briefing}</p>
