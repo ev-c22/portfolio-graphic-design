@@ -199,7 +199,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       functionalitiesImages={[{ src: "/assets/mantra-lingua/ebook-ipad.png", alt: "Mantra Lingua e-book open on an iPad", width: "75%" }]}
       functionalitiesTitle="E-books"
       functionalitiesText="A selection of page layouts designed for an ever-expanding library of bilingual picture books, pairing English with a diverse range of languages."
-      brandingText=""
+      brandingText="Web layout proposal and digital assets for the company's website."
       hideDesignTitle
       hideReflections
       hidePlaceholders
