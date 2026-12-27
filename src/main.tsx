@@ -202,6 +202,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       heroImage={{ src: "/assets/mantra-lingua/hero-kitaboo.png", alt: "High-Frequency Words audio books in the Kitaboo app on an iPad", bg: "#62466B" }}
       hideObjectives
       hideBriefingTitle
+      briefing=""
       meta={{
         Industry: "Publishing",
         "Project type": "Various",
@@ -212,7 +213,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       methods={{
         title: "",
         images: [
-          { src: "/assets/mantra-lingua/ebooklub.jpg", alt: "Mantra Lingua e-booklub banner", width: "725px" },
+          { src: "/assets/mantra-lingua/ebooklub.jpg", alt: "Mantra Lingua e-booklub banner", width: "725px", caption: "Logo for an e-book web library." },
         ],
       }}
       name="Mantra Lingua"
