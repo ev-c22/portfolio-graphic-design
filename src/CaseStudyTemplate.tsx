@@ -432,7 +432,8 @@ export default function CaseStudyTemplate({
             {designSubtitles ? null : (
             <div className="flex flex-col gap-4">
               <Subtitle>{brandingTitle}</Subtitle>
-              <p className="md:max-w-[700px]">{brandingText ?? LOREM}</p>
+              {/* An empty brandingText ("") shows no text. */}
+              {brandingText === "" ? null : <p className="md:max-w-[700px]">{brandingText ?? LOREM}</p>}
               {brandingPortraits ? (
                 <div className="grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-8">
                   {brandingPortraits.map((image) => (
