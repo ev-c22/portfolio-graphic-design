@@ -201,6 +201,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       hidePlaceholders
       heroImage={{ src: "/assets/mantra-lingua/hero-kitaboo.png", alt: "High-Frequency Words audio books in the Kitaboo app on an iPad", bg: "#62466B" }}
       hideObjectives
+      hideBriefingTitle
       meta={{
         Industry: "Publishing",
         "Project type": "Various",
