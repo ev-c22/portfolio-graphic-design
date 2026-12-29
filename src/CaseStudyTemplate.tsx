@@ -1,5 +1,25 @@
-import { Fragment, type ReactNode } from "react";
+import { Fragment, useState, type ReactNode } from "react";
 import SiteFooter from "./SiteFooter";
+
+// A big spread with thumbnails under it; clicking a thumbnail swaps it with the big one.
+function SwapSpread({ images }: { images: { src: string; alt: string }[] }) {
+  const [order, setOrder] = useState(images);
+  const [main, ...rest] = order;
+  const swap = (index: number) => setOrder(order.map((image, i) => (i === 0 ? order[index] : i === index ? main : image)));
+  return (
+    <>
+      {/* The box keeps one shape, so the thumbnails do not move when the spread changes. */}
+      <img alt={main.alt} className="block aspect-[2000/1435] w-full rounded object-contain" src={main.src} />
+      <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
+        {rest.map((image, i) => (
+          <button aria-label={`Show large: ${image.alt}`} className="block cursor-pointer" key={image.src} onClick={() => swap(i + 1)} type="button">
+            <img alt={image.alt} className="block aspect-[1278/780] w-full rounded object-cover" loading="lazy" src={image.src} />
+          </button>
+        ))}
+      </div>
+    </>
+  );
+}
 
 // Placeholder case study page with the same structure as Moonrider.
 // Grey boxes stand in for images and videos, lorem ipsum for the text,
@@ -520,7 +540,8 @@ export default function CaseStudyTemplate({
                   {/* An empty subtitle or text ("") hides it. */}
                   {project.subtitle ? <Subtitle>{project.subtitle}</Subtitle> : null}
                   {project.text === "" ? null : <p className="md:max-w-[700px]">{project.text ?? LOREM}</p>}
-                  {project.image ? <img alt={project.image.alt} className="block w-full rounded" loading="lazy" src={project.image.src} /> : null}
+                  {project.image && project.rowImages ? <SwapSpread images={[project.image, ...project.rowImages]} /> : null}
+                  {project.image && !project.rowImages ? <img alt={project.image.alt} className="block w-full rounded" loading="lazy" src={project.image.src} /> : null}
                   {project.sameHeightRow ? (
                     // Images of different shapes side by side, all the same height.
                     <div className="flex gap-3 md:gap-4">
@@ -537,7 +558,7 @@ export default function CaseStudyTemplate({
                       ))}
                     </div>
                   ) : null}
-                  {project.rowImages ? (
+                  {project.rowImages && !project.image ? (
                     <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
                       {project.rowImages.map((image) => (
                         <img alt={image.alt} className="block w-full rounded" key={image.src} loading="lazy" src={image.src} />
