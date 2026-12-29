@@ -166,7 +166,7 @@ function TilePhotos({ tile, auto = false }: { tile: Tile; auto?: boolean }) {
       {extra.length > 0 ? (
         <div
           aria-hidden={tile.hoverText ? undefined : true}
-          className="absolute inset-0 flex items-center justify-start bg-[#45364B] p-5 text-left whitespace-pre-line font-['Inter','Inter:Regular',Arial,sans-serif] text-[15px] italic leading-[1.3] text-white md:p-6 md:text-[20px]"
+          className="absolute inset-0 flex items-center justify-start bg-[#45364B] p-5 text-left whitespace-pre-line font-['Inter','Inter:Regular',Arial,sans-serif] text-[15px] italic leading-[1.3] text-white md:p-3 md:text-[12px] lg:p-6 lg:text-[20px]"
           style={{ opacity: state === layers.length ? 1 : 0 }}
         >
           {tile.hoverText}
