@@ -34,9 +34,8 @@ const tiles: Tile[] = [
     },
     hoverImages: [
       { file: "painting-2.jpg", style: { objectPosition: "40% 50%" } },
-      { file: "painting-3.jpg", style: { objectPosition: "50% 80%" } },
     ],
-    hoverText: "Analog crafts\nI do",
+    hoverText: "Traditional acrylic painting",
   },
   {
     desktop: "md:col-start-2 md:col-span-2 md:row-start-1",
@@ -100,7 +99,12 @@ const tiles: Tile[] = [
     ],
     hoverText: "My favorite character",
   },
-  { desktop: "md:col-start-6 md:row-start-2" },
+  {
+    desktop: "md:col-start-6 md:row-start-2",
+    mobile: "order-6",
+    image: { file: "painting-3.jpg", alt: "Blue cyanotype print of a lobster", style: { objectPosition: "50% 80%" } },
+    hoverText: "Other analog crafts I do",
+  },
   {
     desktop: "md:col-start-3 md:row-start-3",
     mobile: "order-5",
@@ -110,7 +114,7 @@ const tiles: Tile[] = [
   },
   {
     desktop: "md:col-start-4 md:col-span-3 md:row-start-3",
-    mobile: "order-6 col-span-2",
+    mobile: "order-6",
     image: {
       file: "rio-de-janeiro.jpg",
       alt: "Ipanema beach in Rio de Janeiro",
@@ -140,7 +144,7 @@ function TilePhotos({ tile, auto = false }: { tile: Tile; auto?: boolean }) {
   const active = hovered || auto;
 
   useEffect(() => {
-    if (!active || extra.length === 0) {
+    if (!active || (extra.length === 0 && !tile.hoverText)) {
       setState(0);
       return;
     }
@@ -150,7 +154,7 @@ function TilePhotos({ tile, auto = false }: { tile: Tile; auto?: boolean }) {
       setState((current) => (current <= extra.length ? current + 1 : current));
     }, 650);
     return () => window.clearInterval(timer);
-  }, [active, extra.length]);
+  }, [active, extra.length, tile.hoverText]);
 
   if (!tile.image) return null;
   const layers = [{ file: tile.image.file, style: tile.image.style, caption: tile.image.caption }, ...extra];
@@ -177,7 +181,7 @@ function TilePhotos({ tile, auto = false }: { tile: Tile; auto?: boolean }) {
           {caption}
         </p>
       ) : null}
-      {extra.length > 0 ? (
+      {extra.length > 0 || tile.hoverText ? (
         <div
           aria-hidden={tile.hoverText ? undefined : true}
           className="absolute inset-0 flex items-center justify-start bg-[#45364B] p-5 text-left whitespace-pre-line font-['Inter','Inter:Regular',Arial,sans-serif] text-[16px] italic leading-[1.3] text-white md:p-3 md:text-[12px] lg:p-6 lg:text-[16px]"
@@ -193,7 +197,7 @@ function TilePhotos({ tile, auto = false }: { tile: Tile; auto?: boolean }) {
 const navLink ="rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 
 // Tiles that have a hover sequence, in page order, for the autoplay.
-const interactiveTiles = tiles.flatMap((tile, index) => (tile.hoverImages?.length ? [index] : []));
+const interactiveTiles = tiles.flatMap((tile, index) => (tile.hoverImages?.length || tile.hoverText ? [index] : []));
 
 // Plays each tile's sequence by itself, one tile after another, in a loop:
 // photos every 650ms, then the text frame held for a moment. It pauses while
@@ -265,7 +269,7 @@ export default function AboutPage() {
             className="grid grid-flow-dense auto-rows-[44vw] grid-cols-2 gap-2.5 px-4 pt-4 md:auto-rows-[calc((min(100vw,1440px)-88px)/6)] md:grid-cols-6 md:gap-3 md:px-[14px] md:pt-[14px]">
             {tiles.map((tile, index) => (
               <div
-                className={`relative isolate overflow-hidden rounded ${tile.image ? "" : "border border-[#dde3de]"} ${tile.desktop} ${
+                className={`relative isolate overflow-hidden rounded ${tile.desktop} ${
                   tile.mobile === undefined ? "hidden md:block" : tile.mobile
                 }`}
                 key={index}
