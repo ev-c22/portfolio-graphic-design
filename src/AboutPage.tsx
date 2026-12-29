@@ -103,6 +103,17 @@ const tiles: Tile[] = [
     desktop: "md:col-start-6 md:row-start-2",
     mobile: "order-6",
     image: { file: "painting-3.jpg", alt: "Blue cyanotype print of a lobster", style: { objectPosition: "50% 80%" } },
+    hoverImages: [
+      { file: "craft-1.jpg", style: { objectPosition: "50% 50%" } },
+      { file: "craft-2.jpg", style: { objectPosition: "50% 35%" } },
+      { file: "craft-3.jpg", style: { objectPosition: "50% 45%" } },
+      { file: "craft-4.jpg", style: { objectPosition: "50% 60%" } },
+      { file: "craft-5.jpg", style: { objectPosition: "50% 50%" } },
+      { file: "craft-6.jpg", style: { objectPosition: "40% 50%" } },
+      { file: "craft-7.jpg", style: { objectPosition: "50% 50%" } },
+      { file: "craft-8.jpg", style: { objectPosition: "50% 50%" } },
+      { file: "craft-9.jpg", style: { objectPosition: "50% 30%" } },
+    ],
     hoverText: "Other analog crafts I do",
   },
   {
@@ -220,7 +231,7 @@ function useAutoplay(paused: boolean) {
         setCurrent(null);
         step += 1;
         timer = window.setTimeout(play, 500);
-      }, 3400);
+      }, (tiles[interactiveTiles[step % interactiveTiles.length]].hoverImages?.length ?? 0) * 650 + 2100);
     };
     timer = window.setTimeout(play, 800);
     return () => window.clearTimeout(timer);
