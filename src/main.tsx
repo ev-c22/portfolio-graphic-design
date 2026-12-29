@@ -145,7 +145,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       extraProjects={[
         {
           name: "Tesco Toys",
-          intro: "Layout, retouching and illustration for the British Airways in-flight magazine/catalogue through Cedar communications agency",
+          intro: "Layout for the Tesco Toys catalogue through Cedar Communications Agency. The catalogue also had activities for children, and one of the main difficulties was to adapt each of the many brands to the Tesco look and feel.",
           subtitle: "",
           text: "",
           cover: { src: "/assets/tesco-toys/cover.jpg", alt: "Tesco The Magic of Toys catalogue cover" },
