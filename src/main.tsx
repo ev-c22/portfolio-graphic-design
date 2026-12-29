@@ -173,7 +173,7 @@ const routes: Record<string, () => React.JSX.Element> = {
         },
         {
           name: "The Island of Volcanoes",
-          intro: "Layout, retouching and illustration for the British Airways in-flight magazine/catalogue through Cedar communications agency",
+          intro: "",
           subtitle: "",
           text: "",
           hideDesignTitle: true,
