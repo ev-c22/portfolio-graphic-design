@@ -160,7 +160,7 @@ const routes: Record<string, () => React.JSX.Element> = {
         },
         {
           name: "Tributo aos Mestres",
-          intro: "Layout and hand-drawn portraits for this self-published book.",
+          intro: "Layout and a couple of hand-drawn portraits for this self-published book.",
           subtitle: "",
           text: "",
           hideDesignTitle: true,
