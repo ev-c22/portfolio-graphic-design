@@ -71,9 +71,9 @@ const tiles: Tile[] = [
     desktop: "md:col-start-6 md:row-start-1",
     mobile: "order-3",
     image: {
-      file: "rabo-de-peixe.jpg",
+      file: "rabo-de-peixe-cut.jpg",
       alt: "Detail of the Rabo de Peixe series poster",
-      style: { objectPosition: "50% 30%", transform: "scale(1.55)", transformOrigin: "50% 25%" },
+      style: { objectPosition: "50% 50%" },
     },
     hoverImages: [
       { file: "rabo-de-peixe-2.jpg", style: { objectPosition: "42% 50%" } },
