@@ -167,7 +167,7 @@ function TilePhotos({ tile, auto = false }: { tile: Tile; auto?: boolean }) {
         />
       ))}
       {caption ? (
-        <p className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 to-transparent px-3 pb-3 pt-10 text-center font-['Inter','Inter:Regular',Arial,sans-serif] text-[16px] italic leading-[1.3] text-white lg:pb-5">
+        <p className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 to-transparent px-5 pb-4 pt-10 text-left md:px-3 md:pb-3 lg:px-6 font-['Inter','Inter:Regular',Arial,sans-serif] text-[16px] italic leading-[1.3] text-white lg:pb-5">
           {caption}
         </p>
       ) : null}
