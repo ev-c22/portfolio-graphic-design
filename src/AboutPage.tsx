@@ -114,7 +114,7 @@ const tiles: Tile[] = [
     image: {
       file: "rio-de-janeiro.jpg",
       alt: "Ipanema beach in Rio de Janeiro",
-      style: { objectPosition: "50% 60%" },
+      style: { objectPosition: "50% calc(60% + 16px)" },
     },
     hoverImages: [
       { file: "rio-de-janeiro-2.jpg", style: { objectPosition: "64% 50%" } },
