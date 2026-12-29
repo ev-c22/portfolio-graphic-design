@@ -129,7 +129,7 @@ const routes: Record<string, () => React.JSX.Element> = {
       hideBriefing
       hideMeta
       hideReflections
-      heroImage={{ src: "/assets/high-life/hero-four-covers.jpg", alt: "Covers of High Life Shop, the Tesco toy catalogue, Tributo aos Mestres and The Island of Volcanoes", bg: "#dde3de" }}
+      heroImage={{ src: "/assets/high-life/hero-four-covers-2.jpg", alt: "Covers of High Life Shop, the Tesco toy catalogue, Tributo aos Mestres and The Island of Volcanoes", bg: "#dde3de" }}
       cover={{ src: "/assets/high-life/hero-cover-tight.jpg", alt: "Two issues of High Life Shop, the British Airways in-flight catalogue" }}
       meta={{
         // \n starts a new line in the overview details.
