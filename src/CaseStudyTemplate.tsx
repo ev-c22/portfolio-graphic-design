@@ -124,6 +124,7 @@ export default function CaseStudyTemplate({
   name,
   heroVideo,
   heroImage,
+  cover,
   showPhones = true,
   methods,
   insights,
@@ -158,6 +159,8 @@ export default function CaseStudyTemplate({
   heroVideo?: HeroVideo;
   // Still image for the hero, shown whole on a white background. contained centres it at a capped height on the bg colour.
   heroImage?: { src: string; alt: string; transparent?: boolean; bg?: string; contained?: boolean };
+  // Small cover under the title, the same size as the covers of the extra projects.
+  cover?: { src: string; alt: string };
   showPhones?: boolean;
   methods?: MethodsBlock;
   // Replaces the Insights heading and adds its images in two columns.
@@ -281,6 +284,13 @@ export default function CaseStudyTemplate({
               <h1 className={`${jaro} text-[56px] uppercase leading-[0.9] text-[#dde3de] md:text-[96px]`}>{name}</h1>
               <p className="text-[19px] leading-[1.4] md:max-w-[620px] md:text-[24px]">{intro ?? LOREM_LONG}</p>
             </div>
+            {cover ? (
+              <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
+                <div className="aspect-[1278/780]">
+                  <img alt={cover.alt} className="block h-full w-auto max-w-none rounded" loading="lazy" src={cover.src} />
+                </div>
+              </div>
+            ) : null}
           </section>
 
           {/* Research */}
