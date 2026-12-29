@@ -48,7 +48,7 @@ const tiles: Tile[] = [
     },
     hoverImages: [
       { file: "kyoto-2.jpg", style: { objectPosition: "50% 40%" } },
-      { file: "kyoto-3.jpg", style: { objectPosition: "50% 50%" } },
+      { file: "kyoto-3.jpg", style: { objectPosition: "50% 15%" } },
     ],
     hoverText: "Country I’d love to visit",
   },
