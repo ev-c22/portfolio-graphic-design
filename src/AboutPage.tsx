@@ -105,7 +105,7 @@ const tiles: Tile[] = [
     desktop: "md:col-start-3 md:row-start-3",
     mobile: "order-5",
     image: { file: "procreate-portrait.jpg", alt: "Digital portrait of a man painted in Procreate", style: { objectPosition: "50% 30%" } },
-    hoverImages: [{ file: "procreate-cat.jpg", style: { objectPosition: "50% 40%" } }],
+    hoverImages: [{ file: "procreate-cat.jpg", style: { objectPosition: "50% 40%" } }, { file: "procreate-portrait-2.jpg", style: { objectPosition: "50% 30%" } }],
     hoverText: "My digital paintings with Procreate",
   },
   {
