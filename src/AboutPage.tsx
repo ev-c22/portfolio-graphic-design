@@ -104,8 +104,8 @@ const tiles: Tile[] = [
   {
     desktop: "md:col-start-3 md:row-start-3",
     mobile: "order-5",
-    image: { file: "procreate-portrait.jpg", alt: "Digital portrait of a man painted in Procreate", style: { objectPosition: "50% 30%" } },
-    hoverImages: [{ file: "procreate-cat.jpg", style: { objectPosition: "50% 40%" } }, { file: "procreate-portrait-2.jpg", style: { objectPosition: "50% 30%" } }],
+    image: { file: "procreate-cat.jpg", alt: "Digital painting of a white cat made in Procreate", style: { objectPosition: "50% 40%" } },
+    hoverImages: [{ file: "procreate-portrait.jpg", style: { objectPosition: "50% 30%" } }, { file: "procreate-portrait-2.jpg", style: { objectPosition: "50% 30%" } }],
     hoverText: "My digital paintings with Procreate",
   },
   {
@@ -265,7 +265,7 @@ export default function AboutPage() {
             className="grid grid-flow-dense auto-rows-[44vw] grid-cols-2 gap-2.5 px-4 pt-4 md:auto-rows-[calc((min(100vw,1440px)-88px)/6)] md:grid-cols-6 md:gap-3 md:px-[14px] md:pt-[14px]">
             {tiles.map((tile, index) => (
               <div
-                className={`relative isolate overflow-hidden rounded border border-[#dde3de] ${tile.desktop} ${
+                className={`relative isolate overflow-hidden rounded ${tile.image ? "" : "border border-[#dde3de]"} ${tile.desktop} ${
                   tile.mobile === undefined ? "hidden md:block" : tile.mobile
                 }`}
                 key={index}
