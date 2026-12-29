@@ -10,7 +10,7 @@ const jaro = "font-['Jaro:Regular'] [font-variation-settings:'opsz'_6]";
 const asset = (file: string) => `/assets/about/${file}`;
 
 type Tile = {
-  // Grid placement on desktop (6 columns x 2 rows, as in the design).
+  // Grid placement on desktop (bento: 6 columns x 3 rows of square cells).
   desktop: string;
   // Grid placement on mobile (2 columns); omitted tiles are hidden there.
   mobile?: string;
@@ -19,64 +19,13 @@ type Tile = {
   hoverImages?: { file: string; style: CSSProperties }[];
   // Text for the vintage grape frame that ends the hover sequence; \n starts a new line.
   hoverText?: string;
-  // Fill colour for the plain tiles without a photo.
-  color?: string;
 };
 
 // Crops tuned to match the framing of each photo in the Figma design.
 const tiles: Tile[] = [
   {
-    desktop: "md:col-span-2",
-    mobile: "col-span-2",
-    image: { file: "eva-portrait.jpg", alt: "Portrait of Eva Caldas", style: { objectPosition: "50% 51%" } },
-  },
-  {
-    desktop: "md:row-span-2",
-    mobile: "row-span-2",
-    image: {
-      file: "rabo-de-peixe.jpg",
-      alt: "Detail of the Rabo de Peixe series poster",
-      style: { objectPosition: "50% 30%", transform: "scale(1.55)", transformOrigin: "50% 25%" },
-    },
-    hoverImages: [
-      { file: "rabo-de-peixe-2.jpg", style: { objectPosition: "42% 50%" } },
-      { file: "rabo-de-peixe-3.jpg", style: { objectPosition: "37% 50%" } },
-    ],
-    hoverText: "A show that stayed in my memory:\nRabo de Peixe",
-  },
-  { desktop: "", color: "#8c93a8" },
-  {
-    desktop: "",
-    mobile: "",
-    image: {
-      file: "wednesday.jpg",
-      alt: "Wednesday Addams",
-      style: { objectPosition: "50% 30%", transform: "scale(1.12)", transformOrigin: "50% 100%" },
-    },
-    hoverImages: [
-      { file: "wednesday-2.jpg", style: { objectPosition: "50% 22%" } },
-      { file: "wednesday-3.jpg", style: { objectPosition: "47% 45%" } },
-    ],
-    hoverText: "My favorite character",
-  },
-  {
-    desktop: "",
-    mobile: "",
-    image: {
-      file: "rio-de-janeiro.jpg",
-      alt: "Ipanema beach in Rio de Janeiro",
-      style: { objectPosition: "40% 50%", transform: "scale(1.35)", transformOrigin: "7% 30%" },
-    },
-    hoverImages: [
-      { file: "rio-de-janeiro-2.jpg", style: { objectPosition: "64% 50%" } },
-      { file: "rio-de-janeiro-3.jpg", style: { objectPosition: "43% 50%" } },
-    ],
-    hoverText: "Now learning Portuguese",
-  },
-  { desktop: "", color: "#8c93a8" },
-  {
-    desktop: "",
-    mobile: "",
+    desktop: "md:col-start-1 md:row-start-1",
+    mobile: "order-2",
     image: {
       file: "painting.jpg",
       alt: "Painting of a woman with an octopus by the sea",
@@ -89,8 +38,8 @@ const tiles: Tile[] = [
     hoverText: "Analog crafts\nI do",
   },
   {
-    desktop: "md:col-span-2",
-    mobile: "col-span-2",
+    desktop: "md:col-start-2 md:col-span-2 md:row-start-1",
+    mobile: "order-1 col-span-2",
     image: {
       file: "kyoto.jpg",
       alt: "Temple and red bridge in Kyoto in autumn",
@@ -103,8 +52,8 @@ const tiles: Tile[] = [
     hoverText: "Country I’d love to visit",
   },
   {
-    desktop: "",
-    mobile: "",
+    desktop: "md:col-start-4 md:col-span-2 md:row-start-1 md:row-span-2",
+    mobile: "order-6 col-span-2",
     image: {
       file: "paula-scher.jpg",
       alt: "Graphic designer Paula Scher in front of one of her map paintings",
@@ -115,6 +64,55 @@ const tiles: Tile[] = [
       { file: "paula-scher-3.jpg", style: { objectPosition: "47% 50%" } },
     ],
     hoverText: "People that inspire me",
+  },
+  {
+    desktop: "md:col-start-6 md:row-start-1",
+    mobile: "order-3",
+    image: {
+      file: "rabo-de-peixe.jpg",
+      alt: "Detail of the Rabo de Peixe series poster",
+      style: { objectPosition: "50% 30%", transform: "scale(1.55)", transformOrigin: "50% 25%" },
+    },
+    hoverImages: [
+      { file: "rabo-de-peixe-2.jpg", style: { objectPosition: "42% 50%" } },
+      { file: "rabo-de-peixe-3.jpg", style: { objectPosition: "37% 50%" } },
+    ],
+    hoverText: "A show that stayed in my memory:\nRabo de Peixe",
+  },
+  {
+    desktop: "md:col-start-1 md:col-span-2 md:row-start-2 md:row-span-2",
+    mobile: "order-7 col-span-2 row-span-2",
+    image: { file: "eva-portrait.jpg", alt: "Portrait of Eva Caldas", style: { objectPosition: "50% 51%" } },
+  },
+  {
+    desktop: "md:col-start-3 md:row-start-2",
+    mobile: "order-4",
+    image: {
+      file: "wednesday.jpg",
+      alt: "Wednesday Addams",
+      style: { objectPosition: "50% 30%", transform: "scale(1.12)", transformOrigin: "50% 100%" },
+    },
+    hoverImages: [
+      { file: "wednesday-2.jpg", style: { objectPosition: "50% 22%" } },
+      { file: "wednesday-3.jpg", style: { objectPosition: "47% 45%" } },
+    ],
+    hoverText: "My favorite character",
+  },
+  { desktop: "md:col-start-6 md:row-start-2" },
+  { desktop: "md:col-start-3 md:row-start-3" },
+  {
+    desktop: "md:col-start-4 md:col-span-3 md:row-start-3",
+    mobile: "order-5",
+    image: {
+      file: "rio-de-janeiro.jpg",
+      alt: "Ipanema beach in Rio de Janeiro",
+      style: { objectPosition: "50% 60%" },
+    },
+    hoverImages: [
+      { file: "rio-de-janeiro-2.jpg", style: { objectPosition: "64% 50%" } },
+      { file: "rio-de-janeiro-3.jpg", style: { objectPosition: "43% 50%" } },
+    ],
+    hoverText: "Now learning Portuguese",
   },
 ];
 
@@ -168,7 +166,7 @@ function TilePhotos({ tile, auto = false }: { tile: Tile; auto?: boolean }) {
       {extra.length > 0 ? (
         <div
           aria-hidden={tile.hoverText ? undefined : true}
-          className="absolute inset-0 flex items-center justify-start bg-[#45364B] p-4 text-left whitespace-pre-line font-['Inter','Inter:Regular',Arial,sans-serif] text-[18px] italic leading-[1.3] text-white md:p-6 md:text-[24px]"
+          className="absolute inset-0 flex items-center justify-start bg-[#45364B] p-5 text-left whitespace-pre-line font-['Inter','Inter:Regular',Arial,sans-serif] text-[15px] italic leading-[1.3] text-white md:p-6 md:text-[20px]"
           style={{ opacity: state === layers.length ? 1 : 0 }}
         >
           {tile.hoverText}
@@ -250,14 +248,14 @@ export default function AboutPage() {
           <div
             onMouseEnter={() => setPointerInMosaic(true)}
             onMouseLeave={() => setPointerInMosaic(false)}
-            className="grid grid-flow-dense auto-rows-[44vw] grid-cols-2 gap-2.5 px-4 pt-4 md:auto-rows-[min(21.4vw,308px)] md:grid-cols-6 md:gap-x-[17px] md:gap-y-[18px] md:px-[14px] md:pt-[14px]">
+            className="grid grid-flow-dense auto-rows-[44vw] grid-cols-2 gap-2.5 px-4 pt-4 md:auto-rows-[calc((min(100vw,1440px)-88px)/6)] md:grid-cols-6 md:gap-3 md:px-[14px] md:pt-[14px]">
             {tiles.map((tile, index) => (
               <div
-                className={`relative overflow-hidden rounded ${tile.desktop} ${
+                className={`relative isolate overflow-hidden rounded-[28px] border border-[#dde3de] md:rounded-[min(4vw,58px)] ${tile.desktop} ${
                   tile.mobile === undefined ? "hidden md:block" : tile.mobile
                 }`}
                 key={index}
-                style={{ backgroundColor: tile.color ?? "#000" }}
+                style={{ backgroundColor: tile.image ? "#000" : "transparent" }}
                 aria-hidden={tile.image ? undefined : true}
               >
                 {tile.image ? <TilePhotos auto={autoTile === index} tile={tile} /> : null}
