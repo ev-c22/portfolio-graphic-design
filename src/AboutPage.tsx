@@ -54,7 +54,7 @@ const tiles: Tile[] = [
   },
   {
     desktop: "md:col-start-4 md:col-span-2 md:row-start-1 md:row-span-2",
-    mobile: "order-6 col-span-2",
+    mobile: "order-7 col-span-2",
     image: {
       file: "paula-scher.jpg",
       alt: "Graphic designer Paula Scher in front of one of her map paintings",
@@ -83,7 +83,7 @@ const tiles: Tile[] = [
   },
   {
     desktop: "md:col-start-1 md:col-span-2 md:row-start-2 md:row-span-2",
-    mobile: "order-7 col-span-2 row-span-2",
+    mobile: "order-8 col-span-2 row-span-2",
     image: { file: "eva-portrait.jpg", alt: "Portrait of Eva Caldas", style: { objectPosition: "50% 51%" } },
   },
   {
@@ -101,10 +101,16 @@ const tiles: Tile[] = [
     hoverText: "My favorite character",
   },
   { desktop: "md:col-start-6 md:row-start-2" },
-  { desktop: "md:col-start-3 md:row-start-3" },
+  {
+    desktop: "md:col-start-3 md:row-start-3",
+    mobile: "order-5",
+    image: { file: "procreate-portrait.jpg", alt: "Digital portrait of a man painted in Procreate", style: { objectPosition: "50% 30%" } },
+    hoverImages: [{ file: "procreate-cat.jpg", style: { objectPosition: "50% 40%" } }],
+    hoverText: "My digital paintings with Procreate",
+  },
   {
     desktop: "md:col-start-4 md:col-span-3 md:row-start-3",
-    mobile: "order-5",
+    mobile: "order-6 col-span-2",
     image: {
       file: "rio-de-janeiro.jpg",
       alt: "Ipanema beach in Rio de Janeiro",
