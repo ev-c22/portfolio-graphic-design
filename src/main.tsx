@@ -160,7 +160,7 @@ const routes: Record<string, () => React.JSX.Element> = {
         },
         {
           name: "Tributo aos Mestres",
-          intro: "Layout, retouching and illustration for the British Airways in-flight magazine/catalogue through Cedar communications agency",
+          intro: "Layout and hand-drawn portraits for this self-published book.",
           subtitle: "",
           text: "",
           hideDesignTitle: true,
