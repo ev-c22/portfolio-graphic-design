@@ -14,9 +14,10 @@ type Tile = {
   desktop: string;
   // Grid placement on mobile (2 columns); omitted tiles are hidden there.
   mobile?: string;
-  image?: { file: string; alt: string; style: CSSProperties };
+  image?: { file: string; alt: string; style: CSSProperties; caption?: string };
   // Extra photos shown one after another while the tile is hovered.
-  hoverImages?: { file: string; style: CSSProperties }[];
+  // A caption is written along the bottom while its photo is showing.
+  hoverImages?: { file: string; style: CSSProperties; caption?: string }[];
   // Text for the vintage grape frame that ends the hover sequence; \n starts a new line.
   hoverText?: string;
 };
@@ -57,11 +58,12 @@ const tiles: Tile[] = [
     image: {
       file: "paula-scher.jpg",
       alt: "Graphic designer Paula Scher in front of one of her map paintings",
+      caption: "Paula Scher",
       style: { objectPosition: "20% 50%", transform: "scale(1.15)", transformOrigin: "50% 35%" },
     },
     hoverImages: [
-      { file: "paula-scher-2.jpg", style: { objectPosition: "29% 50%" } },
-      { file: "paula-scher-3.jpg", style: { objectPosition: "47% 50%" } },
+      { file: "paula-scher-2.jpg", style: { objectPosition: "29% 50%" }, caption: "Annie Atkins" },
+      { file: "paula-scher-3.jpg", style: { objectPosition: "47% 50%" }, caption: "Don Norman" },
     ],
     hoverText: "People that inspire me",
   },
@@ -145,7 +147,8 @@ function TilePhotos({ tile, auto = false }: { tile: Tile; auto?: boolean }) {
   }, [active, extra.length]);
 
   if (!tile.image) return null;
-  const layers = [{ file: tile.image.file, style: tile.image.style }, ...extra];
+  const layers = [{ file: tile.image.file, style: tile.image.style, caption: tile.image.caption }, ...extra];
+  const caption = layers[state]?.caption;
 
   return (
     <div
@@ -163,6 +166,11 @@ function TilePhotos({ tile, auto = false }: { tile: Tile; auto?: boolean }) {
           style={{ ...layer.style, opacity: index === state ? 1 : 0 }}
         />
       ))}
+      {caption ? (
+        <p className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 to-transparent px-3 pb-3 pt-10 text-center font-['Inter','Inter:Regular',Arial,sans-serif] text-[15px] italic leading-[1.3] text-white md:text-[12px] lg:pb-5 lg:text-[20px]">
+          {caption}
+        </p>
+      ) : null}
       {extra.length > 0 ? (
         <div
           aria-hidden={tile.hoverText ? undefined : true}
