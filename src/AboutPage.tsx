@@ -138,7 +138,7 @@ const tiles: Tile[] = [
 ];
 
 const paragraphs = [
-  "I believe putting products, services and experiences into the world comes with responsibility. Accessibility and privacy are important parts of how I think about design. I’m especially drawn to areas with social impact, such as education, healthcare, environmental initiatives and public services. And when I’m not designing? I’m probably still making something—drawing, painting, ceramics, jewellery or crochet… or just chilling with Netflix.",
+  "I believe putting products, services and experiences into the world comes with responsibility. Accessibility and privacy are important parts of how I think about design. I’m especially drawn to areas with social impact, such as education, healthcare, environmental initiatives and public services.",
   "I’m a visual thinker who likes turning ideas into something tangible, whether through a sketch, diagram, wireframe or prototype, so others can understand, question and build on them. Having lived in Spain, the UK and Portugal, and worked with colleagues across the US, Hong Kong and India, I’ve learned to embrace different perspectives and ways of doing things. Moving between cultures has made me curious, adaptable and more likely to question assumptions rather than take them for granted. I bring that same mindset to design, combining collaboration and playful ideation with research into what people actually need.",
 ];
 
