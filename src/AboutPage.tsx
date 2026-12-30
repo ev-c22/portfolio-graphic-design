@@ -128,11 +128,11 @@ const tiles: Tile[] = [
     image: {
       file: "rio-de-janeiro.jpg",
       alt: "Ipanema beach in Rio de Janeiro",
-      style: { objectPosition: "50% calc(60% + 16px)" },
+      style: { objectPosition: "50% min(0px, calc(60% + 36px))" },
     },
     hoverImages: [
-      { file: "rio-de-janeiro-2.jpg", style: { objectPosition: "64% 50%" } },
-      { file: "rio-de-janeiro-3.jpg", style: { objectPosition: "43% 50%" } },
+      { file: "rio-de-janeiro-2.jpg", style: { objectPosition: "64% min(0px, calc(50% + 20px))" } },
+      { file: "rio-de-janeiro-3.jpg", style: { objectPosition: "43% min(0px, calc(50% + 20px))" } },
     ],
     hoverText: "Now learning Portuguese",
   },
