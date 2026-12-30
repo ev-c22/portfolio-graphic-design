@@ -144,9 +144,11 @@ const paragraphs = [
 ];
 
 // A tile's photo. Tiles with hoverImages step through them while hovered
-// (second state at once, then one every 650ms), end on a vintage grape
+// (second state at once, then one every STEP_MS, cross-fading), end on a vintage grape
 // frame for hoverText, and go back on leave.
 // `auto` plays the same sequence without a hover, for the page's autoplay.
+const STEP_MS = 1300;
+
 function TilePhotos({ tile, auto = false }: { tile: Tile; auto?: boolean }) {
   const [state, setState] = useState(0);
   const [hovered, setHovered] = useState(false);
@@ -162,13 +164,12 @@ function TilePhotos({ tile, auto = false }: { tile: Tile; auto?: boolean }) {
     const timer = window.setInterval(() => {
       // The last state, extra.length + 1, is the vintage grape frame.
       setState((current) => (current <= extra.length ? current + 1 : current));
-    }, 650);
+    }, STEP_MS);
     return () => window.clearInterval(timer);
   }, [active, extra.length, tile.hoverText]);
 
   if (!tile.image) return null;
   const layers = [{ file: tile.image.file, style: tile.image.style, caption: tile.image.caption }, ...extra];
-  const caption = layers[state]?.caption;
 
   return (
     <div
@@ -180,21 +181,28 @@ function TilePhotos({ tile, auto = false }: { tile: Tile; auto?: boolean }) {
         <img
           alt={index === 0 ? tile.image!.alt : ""}
           aria-hidden={index === 0 ? undefined : true}
-          className="absolute inset-0 size-full object-cover"
+          className="absolute inset-0 size-full object-cover transition-opacity duration-[600ms] ease-in-out motion-reduce:transition-none"
           key={layer.file}
           src={asset(layer.file)}
-          style={{ ...layer.style, opacity: index === state ? 1 : 0 }}
+          style={{ ...layer.style, opacity: index <= state ? 1 : 0 }}
         />
       ))}
-      {caption ? (
-        <p className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 to-transparent px-5 pb-4 pt-10 text-left md:px-3 md:pb-3 lg:px-6 font-['Inter','Inter:Regular',Arial,sans-serif] text-[16px] italic leading-[1.3] text-white lg:pb-5">
-          {caption}
-        </p>
-      ) : null}
+      {layers.map((layer, index) =>
+        layer.caption ? (
+          <p
+            aria-hidden={index === state ? undefined : true}
+            className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 to-transparent px-5 pb-4 pt-10 text-left md:px-3 md:pb-3 lg:px-6 font-['Inter','Inter:Regular',Arial,sans-serif] text-[16px] italic leading-[1.3] text-white lg:pb-5 transition-opacity duration-[600ms] ease-in-out motion-reduce:transition-none"
+            key={layer.file}
+            style={{ opacity: index === state ? 1 : 0 }}
+          >
+            {layer.caption}
+          </p>
+        ) : null,
+      )}
       {extra.length > 0 || tile.hoverText ? (
         <div
           aria-hidden={tile.hoverText ? undefined : true}
-          className="absolute inset-0 flex items-center justify-start bg-[#45364B] p-5 text-left whitespace-pre-line font-['Inter','Inter:Regular',Arial,sans-serif] text-[16px] italic leading-[1.3] text-white md:p-3 md:text-[12px] lg:p-6 lg:text-[16px]"
+          className="absolute inset-0 flex items-center justify-start bg-[#45364B] p-5 text-left whitespace-pre-line font-['Inter','Inter:Regular',Arial,sans-serif] text-[16px] italic leading-[1.3] text-white md:p-3 md:text-[12px] lg:p-6 lg:text-[16px] transition-opacity duration-[600ms] ease-in-out motion-reduce:transition-none"
           style={{ opacity: state === layers.length ? 1 : 0 }}
         >
           {tile.hoverText}
@@ -210,7 +218,7 @@ const navLink ="rounded border px-2 py-0.5 md:px-[11px] md:py-1";
 const interactiveTiles = tiles.flatMap((tile, index) => (tile.hoverImages?.length || tile.hoverText ? [index] : []));
 
 // Plays each tile's sequence by itself, one tile after another, in a loop:
-// photos every 650ms, then the text frame held for a moment. It pauses while
+// photos every STEP_MS, then the text frame held for a moment. It pauses while
 // the pointer is over the mosaic, and stays off for people who ask for
 // reduced motion.
 function useAutoplay(paused: boolean) {
@@ -230,7 +238,7 @@ function useAutoplay(paused: boolean) {
         setCurrent(null);
         step += 1;
         timer = window.setTimeout(play, 500);
-      }, (tiles[interactiveTiles[step % interactiveTiles.length]].hoverImages?.length ?? 0) * 650 + 2100);
+      }, (tiles[interactiveTiles[step % interactiveTiles.length]].hoverImages?.length ?? 0) * STEP_MS + 2600);
     };
     timer = window.setTimeout(play, 800);
     return () => window.clearTimeout(timer);
