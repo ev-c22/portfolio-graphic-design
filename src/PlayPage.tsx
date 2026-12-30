@@ -85,6 +85,7 @@ const portraitImages: GridImage[] = [
   .map((alt, index) => ({ src: `/assets/play/portrait-${index + 1}.jpg`, alt }))
   .concat([
     { src: "/assets/about/procreate-portrait.jpg", alt: "Procreate portrait of a bearded man on a mustard background" },
+    { src: "/assets/about/procreate-cat.jpg", alt: "Procreate portrait of a white cat on a turquoise background" },
     { src: "/assets/about/procreate-portrait-2.jpg", alt: "Procreate portrait of a dark-haired man in a yellow top on an orange background" },
   ]);
 
