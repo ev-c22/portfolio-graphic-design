@@ -81,7 +81,12 @@ const portraitImages: GridImage[] = [
   "Procreate portrait of a smiling man on an orange background",
   "Procreate portrait of a smiling woman on a purple background with leaf shapes",
   "Procreate portrait of a young man in a suit on a yellow-green background",
-].map((alt, index) => ({ src: `/assets/play/portrait-${index + 1}.jpg`, alt }));
+]
+  .map((alt, index) => ({ src: `/assets/play/portrait-${index + 1}.jpg`, alt }))
+  .concat([
+    { src: "/assets/about/procreate-portrait.jpg", alt: "Procreate portrait of a bearded man on a mustard background" },
+    { src: "/assets/about/procreate-portrait-2.jpg", alt: "Procreate portrait of a dark-haired man in a yellow top on an orange background" },
+  ]);
 
 const mermayProject: PlayProject = {
   name: "Mermay\nnext level",
