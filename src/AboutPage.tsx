@@ -118,6 +118,7 @@ const tiles: Tile[] = [
     desktop: "md:col-start-3 md:row-start-3",
     mobile: "order-5",
     image: { file: "book-politics-of-design.jpg", alt: "The Politics of Design, a book by Ruben Pater", style: { objectPosition: "50% 50%" } },
+    hoverImages: [{ file: "book-whatever-you-think.jpg", style: { objectPosition: "50% 50%" } }],
     hoverText: "In my design bookshelf",
   },
   {
