@@ -113,7 +113,7 @@ const tiles: Tile[] = [
       { file: "craft-7.jpg", style: { objectPosition: "50% 50%" } },
       { file: "craft-9.jpg", style: { objectPosition: "50% 30%" } },
     ],
-    hoverText: "Other analog crafts I do",
+    hoverText: "Other analog crafts\nI do",
   },
   {
     desktop: "md:col-start-3 md:row-start-3",
