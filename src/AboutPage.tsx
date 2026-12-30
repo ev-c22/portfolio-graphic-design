@@ -105,7 +105,7 @@ const tiles: Tile[] = [
     image: { file: "painting-3.jpg", alt: "Blue cyanotype print of a lobster", style: { objectPosition: "50% 80%" } },
     hoverImages: [
       { file: "craft-1.jpg", style: { objectPosition: "50% 50%" } },
-      { file: "craft-2-pony.jpg", style: { objectPosition: "50% 50%" } },
+      { file: "craft-2-pony-bright.jpg", style: { objectPosition: "50% 50%" } },
       { file: "craft-3.jpg", style: { objectPosition: "50% 45%" } },
       { file: "craft-4.jpg", style: { objectPosition: "50% 60%" } },
       { file: "craft-5.jpg", style: { objectPosition: "50% 50%" } },
