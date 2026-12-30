@@ -34,6 +34,7 @@ const tiles: Tile[] = [
     },
     hoverImages: [
       { file: "painting-2.jpg", style: { objectPosition: "40% 50%" } },
+      { file: "painting-4.jpg", style: { objectPosition: "50% 50%" } },
     ],
     hoverText: "Traditional acrylic painting",
   },
