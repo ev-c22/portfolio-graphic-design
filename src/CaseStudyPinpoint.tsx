@@ -275,6 +275,19 @@ export default function CaseStudyPinpoint() {
               <img alt="Pinpoint Maths characters" className="h-auto w-[62.91%]" loading="lazy" src={asset("a97db.png")} />
             </div>
 
+            <figure className="mt-4 flex flex-col gap-3 text-left md:mt-6">
+              <video
+                aria-label="Video presentation of the character helpers and their skills"
+                className="block aspect-video w-full rounded bg-[#009a99]"
+                controls
+                playsInline
+                poster={asset("characters-poster.jpg")}
+                preload="metadata"
+                src={asset("video/characters.mp4")}
+              />
+              <figcaption className={captionText}>Video presentation of the character helpers and their skills</figcaption>
+            </figure>
+
             <div className="mt-6 md:mt-0">
               <Subtitle>Packaging</Subtitle>
             </div>
